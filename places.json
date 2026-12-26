@@ -5,7 +5,9 @@
         "lat": 43.2855122,
         "lon": -80.4507012,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 18063533,
@@ -13,7 +15,9 @@
         "lat": 43.6534817,
         "lon": -79.3839347,
         "place": "city",
-        "population": 2731571
+        "population": 2731571,
+        "peak_light": 10.0,
+        "radius_km": 8.263732510191748
     },
     {
         "id": 18136619,
@@ -21,7 +25,9 @@
         "lat": 43.4749611,
         "lon": -80.4127316,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 18996031,
@@ -29,7 +35,9 @@
         "lat": 43.2560802,
         "lon": -79.8728583,
         "place": "city",
-        "population": 569353
+        "population": 569353,
+        "peak_light": 4.565460188344343,
+        "radius_km": 3.7727741782407285
     },
     {
         "id": 18998251,
@@ -37,7 +45,9 @@
         "lat": 43.3600536,
         "lon": -80.3123023,
         "place": "city",
-        "population": 129920
+        "population": 129920,
+        "peak_light": 2.1808799473462046,
+        "radius_km": 1.8022208521710095
     },
     {
         "id": 21596054,
@@ -45,7 +55,9 @@
         "lat": 44.3048009,
         "lon": -78.3199496,
         "place": "city",
-        "population": 81032
+        "population": 81032,
+        "peak_light": 1.7223524707646785,
+        "radius_km": 1.4233060106667152
     },
     {
         "id": 26235714,
@@ -53,7 +65,9 @@
         "lat": 43.1065603,
         "lon": -79.0639039,
         "place": "city",
-        "population": 82184
+        "population": 82184,
+        "peak_light": 1.7345522669136357,
+        "radius_km": 1.4333875958721003
     },
     {
         "id": 26348017,
@@ -61,7 +75,9 @@
         "lat": 43.1579812,
         "lon": -79.2441003,
         "place": "city",
-        "population": 136803
+        "population": 136803,
+        "peak_light": 2.2379045742058428,
+        "radius_km": 1.8493444784571638
     },
     {
         "id": 31962166,
@@ -69,7 +85,9 @@
         "lat": 43.9193171,
         "lon": -80.0973754,
         "place": "town",
-        "population": 27975
+        "population": 27975,
+        "peak_light": 1.0119960116720692,
+        "radius_km": 0.8362864341838865
     },
     {
         "id": 32554332,
@@ -77,7 +95,9 @@
         "lat": 44.327104,
         "lon": -80.1084149,
         "place": "village",
-        "population": 1100
+        "population": 1100,
+        "peak_light": 0.20067353258742174,
+        "radius_km": 0.16583123951777
     },
     {
         "id": 33364832,
@@ -85,7 +105,9 @@
         "lat": 44.0225014,
         "lon": -79.8056098,
         "place": "town",
-        "population": null
+        "population": 25000,
+        "peak_light": 0.9566735298693142,
+        "radius_km": 0.7905694150420949
     },
     {
         "id": 33660446,
@@ -93,7 +115,9 @@
         "lat": 44.1539369,
         "lon": -79.8692321,
         "place": "town",
-        "population": null
+        "population": 25000,
+        "peak_light": 0.9566735298693142,
+        "radius_km": 0.7905694150420949
     },
     {
         "id": 34113175,
@@ -101,7 +125,9 @@
         "lat": 44.0427744,
         "lon": -81.1177723,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 34113188,
@@ -109,7 +135,9 @@
         "lat": 43.9118312,
         "lon": -80.8690127,
         "place": "town",
-        "population": null
+        "population": 25000,
+        "peak_light": 0.9566735298693142,
+        "radius_km": 0.7905694150420949
     },
     {
         "id": 36576733,
@@ -117,7 +145,9 @@
         "lat": 43.5459413,
         "lon": -80.2491727,
         "place": "city",
-        "population": 131794
+        "population": 131794,
+        "peak_light": 2.1965524245902985,
+        "radius_km": 1.8151721681427357
     },
     {
         "id": 61097209,
@@ -125,7 +155,9 @@
         "lat": 44.6092059,
         "lon": -79.4175587,
         "place": "city",
-        "population": 30546
+        "population": 30546,
+        "peak_light": 1.0574769920735172,
+        "radius_km": 0.8738706998177704
     },
     {
         "id": 68669527,
@@ -133,7 +165,9 @@
         "lat": 44.7438271,
         "lon": -81.1408154,
         "place": "town",
-        "population": null
+        "population": 25000,
+        "peak_light": 0.9566735298693142,
+        "radius_km": 0.7905694150420949
     },
     {
         "id": 68674508,
@@ -141,7 +175,9 @@
         "lat": 44.5678105,
         "lon": -80.9430094,
         "place": "city",
-        "population": 21688
+        "population": 21688,
+        "peak_light": 0.8910529361787366,
+        "radius_km": 0.7363423117002037
     },
     {
         "id": 68679784,
@@ -149,7 +185,9 @@
         "lat": 44.6069298,
         "lon": -80.5916531,
         "place": "town",
-        "population": null
+        "population": 25000,
+        "peak_light": 0.9566735298693142,
+        "radius_km": 0.7905694150420949
     },
     {
         "id": 68681074,
@@ -157,7 +195,9 @@
         "lat": 44.5618428,
         "lon": -80.4528539,
         "place": "town",
-        "population": null
+        "population": 25000,
+        "peak_light": 0.9566735298693142,
+        "radius_km": 0.7905694150420949
     },
     {
         "id": 68684871,
@@ -165,7 +205,9 @@
         "lat": 44.4194642,
         "lon": -80.0904451,
         "place": "town",
-        "population": 14151
+        "population": 14151,
+        "peak_light": 0.7197593558736763,
+        "radius_km": 0.5947898788647971
     },
     {
         "id": 68735777,
@@ -173,7 +215,9 @@
         "lat": 44.397939,
         "lon": -80.1945416,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 68743226,
@@ -181,7 +225,9 @@
         "lat": 44.3494984,
         "lon": -80.2529709,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 68743391,
@@ -189,7 +235,9 @@
         "lat": 44.3525518,
         "lon": -80.1801221,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 81435922,
@@ -197,7 +245,9 @@
         "lat": 44.1520712,
         "lon": -81.0279572,
         "place": "town",
-        "population": null
+        "population": 25000,
+        "peak_light": 0.9566735298693142,
+        "radius_km": 0.7905694150420949
     },
     {
         "id": 81439200,
@@ -205,7 +255,9 @@
         "lat": 43.9806979,
         "lon": -80.7338237,
         "place": "town",
-        "population": null
+        "population": 25000,
+        "peak_light": 0.9566735298693142,
+        "radius_km": 0.7905694150420949
     },
     {
         "id": 146305018,
@@ -213,7 +265,9 @@
         "lat": 42.9497266,
         "lon": -79.8585358,
         "place": "town",
-        "population": null
+        "population": 25000,
+        "peak_light": 0.9566735298693142,
+        "radius_km": 0.7905694150420949
     },
     {
         "id": 146305735,
@@ -221,7 +275,9 @@
         "lat": 43.0737943,
         "lon": -79.9519084,
         "place": "town",
-        "population": null
+        "population": 25000,
+        "peak_light": 0.9566735298693142,
+        "radius_km": 0.7905694150420949
     },
     {
         "id": 146315150,
@@ -229,7 +285,9 @@
         "lat": 42.961976,
         "lon": -80.0517133,
         "place": "town",
-        "population": null
+        "population": 25000,
+        "peak_light": 0.9566735298693142,
+        "radius_km": 0.7905694150420949
     },
     {
         "id": 151436648,
@@ -237,7 +295,9 @@
         "lat": 44.078473,
         "lon": -80.203431,
         "place": "town",
-        "population": null
+        "population": 25000,
+        "peak_light": 0.9566735298693142,
+        "radius_km": 0.7905694150420949
     },
     {
         "id": 156782658,
@@ -245,7 +305,9 @@
         "lat": 43.3248924,
         "lon": -79.7966835,
         "place": "city",
-        "population": 186948
+        "population": 186948,
+        "peak_light": 2.616098941050324,
+        "radius_km": 2.1618741869035767
     },
     {
         "id": 156801478,
@@ -253,7 +315,9 @@
         "lat": 43.685832,
         "lon": -79.7599366,
         "place": "city",
-        "population": 656480
+        "population": 656480,
+        "peak_light": 4.902352132934703,
+        "radius_km": 4.0511726697340364
     },
     {
         "id": 156801489,
@@ -261,7 +325,9 @@
         "lat": 43.5884727,
         "lon": -79.643658,
         "place": "city",
-        "population": 717961
+        "population": 717961,
+        "peak_light": 5.126774083381905,
+        "radius_km": 4.2366289665251555
     },
     {
         "id": 157547543,
@@ -269,7 +335,9 @@
         "lat": 43.303115,
         "lon": -77.921124,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 157558458,
@@ -277,7 +345,9 @@
         "lat": 42.9956996,
         "lon": -78.3101563,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 157560787,
@@ -285,7 +355,9 @@
         "lat": 42.961748,
         "lon": -78.870914,
         "place": "town",
-        "population": 15318
+        "population": 15318,
+        "peak_light": 0.7488499168854741,
+        "radius_km": 0.618829540342088
     },
     {
         "id": 157580378,
@@ -293,7 +365,9 @@
         "lat": 42.7489504,
         "lon": -78.00584,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 157585665,
@@ -301,7 +375,9 @@
         "lat": 42.9980144,
         "lon": -78.1875515,
         "place": "town",
-        "population": 15600
+        "population": 15600,
+        "peak_light": 0.7557115372135264,
+        "radius_km": 0.6244997998398398
     },
     {
         "id": 157618936,
@@ -309,7 +385,9 @@
         "lat": 43.226806,
         "lon": -78.027155,
         "place": "village",
-        "population": 1754
+        "population": 1754,
+        "peak_light": 0.25340113036749334,
+        "radius_km": 0.20940391591371924
     },
     {
         "id": 157619262,
@@ -317,7 +395,9 @@
         "lat": 42.8297816,
         "lon": -78.636138,
         "place": "village",
-        "population": 2851
+        "population": 2851,
+        "peak_light": 0.3230668238050885,
+        "radius_km": 0.26697378148424994
     },
     {
         "id": 157622106,
@@ -325,7 +405,9 @@
         "lat": 43.020679,
         "lon": -78.878383,
         "place": "city",
-        "population": 15129
+        "population": 15129,
+        "peak_light": 0.7442157635687192,
+        "radius_km": 0.615
     },
     {
         "id": 157629119,
@@ -333,7 +415,9 @@
         "lat": 42.7768925,
         "lon": -77.8711512,
         "place": "village",
-        "population": 268
+        "population": 268,
+        "peak_light": 0.0990515213528193,
+        "radius_km": 0.0818535277187245
     },
     {
         "id": 157632089,
@@ -341,7 +425,9 @@
         "lat": 42.8642267,
         "lon": -78.2802946,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 157638141,
@@ -349,7 +435,9 @@
         "lat": 43.0797138,
         "lon": -78.0644117,
         "place": "village",
-        "population": 2302
+        "population": 2302,
+        "peak_light": 0.2902995836591239,
+        "radius_km": 0.2398958107179031
     },
     {
         "id": 157638199,
@@ -357,7 +445,9 @@
         "lat": 42.8264498,
         "lon": -78.0897329,
         "place": "village",
-        "population": 377
+        "population": 377,
+        "peak_light": 0.11748013270638322,
+        "radius_km": 0.097082439194738
     },
     {
         "id": 157641815,
@@ -365,7 +455,9 @@
         "lat": 43.1499712,
         "lon": -78.6966691,
         "place": "village",
-        "population": 9355
+        "population": 9355,
+        "peak_light": 0.5852152694846812,
+        "radius_km": 0.4836062447901185
     },
     {
         "id": 158230039,
@@ -373,7 +465,9 @@
         "lat": 42.8864163,
         "lon": -78.8781493,
         "place": "city",
-        "population": 478349
+        "population": 478349,
+        "peak_light": 4.184717917836135,
+        "radius_km": 3.458138950360439
     },
     {
         "id": 158230263,
@@ -381,7 +475,9 @@
         "lat": 43.327135,
         "lon": -78.191081,
         "place": "village",
-        "population": 2835
+        "population": 2835,
+        "peak_light": 0.32215901217899584,
+        "radius_km": 0.2662235902394827
     },
     {
         "id": 158233781,
@@ -389,7 +485,9 @@
         "lat": 43.3473327,
         "lon": -78.5559039,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 158237098,
@@ -397,7 +495,9 @@
         "lat": 42.8400596,
         "lon": -78.5550242,
         "place": "village",
-        "population": 5189
+        "population": 5189,
+        "peak_light": 0.43584853312330024,
+        "radius_km": 0.36017356926904004
     },
     {
         "id": 158239338,
@@ -405,7 +505,9 @@
         "lat": 43.2474804,
         "lon": -79.0501083,
         "place": "village",
-        "population": 1891
+        "population": 1891,
+        "peak_light": 0.2631113105166855,
+        "radius_km": 0.21742814905158897
     },
     {
         "id": 158242904,
@@ -413,7 +515,9 @@
         "lat": 42.7720066,
         "lon": -77.8966709,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 158245426,
@@ -421,7 +525,9 @@
         "lat": 42.7372826,
         "lon": -78.4186302,
         "place": "village",
-        "population": 2367
+        "population": 2367,
+        "peak_light": 0.29436954887321054,
+        "radius_km": 0.24325912110340284
     },
     {
         "id": 158257798,
@@ -429,7 +535,9 @@
         "lat": 42.9011711,
         "lon": -78.2566834,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 158260049,
@@ -437,7 +545,9 @@
         "lat": 42.7256184,
         "lon": -77.8741695,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 158264845,
@@ -445,7 +555,9 @@
         "lat": 42.9975593,
         "lon": -78.4347444,
         "place": "village",
-        "population": 4264
+        "population": 4264,
+        "peak_light": 0.3950957438949271,
+        "radius_km": 0.32649655434629016
     },
     {
         "id": 158272295,
@@ -453,7 +565,9 @@
         "lat": 43.3276844,
         "lon": -78.5547563,
         "place": "village",
-        "population": 575
+        "population": 575,
+        "peak_light": 0.14508672435240283,
+        "radius_km": 0.11989578808281799
     },
     {
         "id": 158272309,
@@ -461,7 +575,9 @@
         "lat": 43.2384575,
         "lon": -78.9097352,
         "place": "village",
-        "population": 1316
+        "population": 1316,
+        "peak_light": 0.219493517304037,
+        "radius_km": 0.18138357147217052
     },
     {
         "id": 158273782,
@@ -469,7 +585,9 @@
         "lat": 43.1975846,
         "lon": -78.5755301,
         "place": "village",
-        "population": 1296
+        "population": 1296,
+        "peak_light": 0.21781924787377147,
+        "radius_km": 0.18
     },
     {
         "id": 158276657,
@@ -477,7 +595,9 @@
         "lat": 43.213671,
         "lon": -77.93918,
         "place": "town",
-        "population": 7104
+        "population": 7104,
+        "peak_light": 0.5099707058455247,
+        "radius_km": 0.42142615011410955
     },
     {
         "id": 158279939,
@@ -485,7 +605,9 @@
         "lat": 43.086997,
         "lon": -78.727859,
         "place": "village",
-        "population": 7035
+        "population": 7035,
+        "peak_light": 0.5074880312978677,
+        "radius_km": 0.4193745342769396
     },
     {
         "id": 158302546,
@@ -493,7 +615,9 @@
         "lat": 43.233116,
         "lon": -77.927513,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 158302927,
@@ -501,7 +625,9 @@
         "lat": 43.327281,
         "lon": -78.03585,
         "place": "village",
-        "population": 2617
+        "population": 2617,
+        "peak_light": 0.3095249161720969,
+        "radius_km": 0.2557831112485732
     },
     {
         "id": 158304282,
@@ -509,7 +635,9 @@
         "lat": 43.1935729,
         "lon": -78.0647444,
         "place": "village",
-        "population": 3315
+        "population": 3315,
+        "peak_light": 0.3483658057114627,
+        "radius_km": 0.2878801834096956
     },
     {
         "id": 158307739,
@@ -517,7 +645,9 @@
         "lat": 42.9637836,
         "lon": -78.7377258,
         "place": "town",
-        "population": 5423
+        "population": 5423,
+        "peak_light": 0.4455675512623164,
+        "radius_km": 0.3682051058852932
     },
     {
         "id": 158325041,
@@ -525,7 +655,9 @@
         "lat": 42.797281,
         "lon": -78.823366,
         "place": "village",
-        "population": 2539
+        "population": 2539,
+        "peak_light": 0.30487730990343553,
+        "radius_km": 0.25194245374688246
     },
     {
         "id": 158329489,
@@ -533,7 +665,9 @@
         "lat": 43.326724,
         "lon": -78.388914,
         "place": "village",
-        "population": 771
+        "population": 771,
+        "peak_light": 0.16800451079209333,
+        "radius_km": 0.1388344337691482
     },
     {
         "id": 158340902,
@@ -541,7 +675,9 @@
         "lat": 43.172555,
         "lon": -79.035878,
         "place": "village",
-        "population": 15944
+        "population": 15944,
+        "peak_light": 0.7639983069731942,
+        "radius_km": 0.6313477647065839
     },
     {
         "id": 158348600,
@@ -549,7 +685,9 @@
         "lat": 42.7461699,
         "lon": -78.9030904,
         "place": "village",
-        "population": 3137
+        "population": 3137,
+        "peak_light": 0.3388839594619344,
+        "radius_km": 0.2800446392988089
     },
     {
         "id": 158353411,
@@ -557,7 +695,9 @@
         "lat": 42.9777982,
         "lon": -77.9921284,
         "place": "town",
-        "population": null
+        "population": 25000,
+        "peak_light": 0.9566735298693142,
+        "radius_km": 0.7905694150420949
     },
     {
         "id": 158364239,
@@ -565,7 +705,9 @@
         "lat": 42.895461,
         "lon": -78.794062,
         "place": "village",
-        "population": 3775
+        "population": 3775,
+        "peak_light": 0.37175107350974074,
+        "radius_km": 0.3072051431861127
     },
     {
         "id": 158381418,
@@ -573,7 +715,9 @@
         "lat": 43.0250593,
         "lon": -78.3977996,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 158382872,
@@ -581,7 +725,9 @@
         "lat": 43.246318,
         "lon": -78.1936501,
         "place": "town",
-        "population": null
+        "population": 25000,
+        "peak_light": 0.9566735298693142,
+        "radius_km": 0.7905694150420949
     },
     {
         "id": 158409352,
@@ -589,7 +735,9 @@
         "lat": 43.069506,
         "lon": -77.883898,
         "place": "town",
-        "population": 5586
+        "population": 5586,
+        "peak_light": 0.4522142244563344,
+        "radius_km": 0.3736977388210959
     },
     {
         "id": 158413529,
@@ -597,7 +745,9 @@
         "lat": 43.0104315,
         "lon": -78.6372467,
         "place": "village",
-        "population": 2605
+        "population": 2605,
+        "peak_light": 0.30881445253553524,
+        "radius_km": 0.2551960031034969
     },
     {
         "id": 158417441,
@@ -605,7 +755,9 @@
         "lat": 43.104228,
         "lon": -77.884454,
         "place": "village",
-        "population": 2091
+        "population": 2091,
+        "peak_light": 0.2766755422219836,
+        "radius_km": 0.22863726730347353
     },
     {
         "id": 158419452,
@@ -613,7 +765,9 @@
         "lat": 42.9731152,
         "lon": -77.8529391,
         "place": "town",
-        "population": 2207
+        "population": 2207,
+        "peak_light": 0.2842463652365686,
+        "radius_km": 0.2348935929309269
     },
     {
         "id": 158426722,
@@ -621,7 +775,9 @@
         "lat": 43.2881104,
         "lon": -77.7928574,
         "place": "town",
-        "population": 6027
+        "population": 6027,
+        "peak_light": 0.4697257289555258,
+        "radius_km": 0.3881687777243296
     },
     {
         "id": 158434252,
@@ -629,7 +785,9 @@
         "lat": 42.9817273,
         "lon": -78.0739023,
         "place": "village",
-        "population": 2424
+        "population": 2424,
+        "peak_light": 0.2978928374051538,
+        "radius_km": 0.24617067250182342
     },
     {
         "id": 158434439,
@@ -637,7 +795,9 @@
         "lat": 43.2126659,
         "lon": -78.4766085,
         "place": "village",
-        "population": 1729
+        "population": 1729,
+        "peak_light": 0.25158876888440546,
+        "radius_km": 0.20790622886291787
     },
     {
         "id": 158441306,
@@ -645,7 +805,9 @@
         "lat": 42.8369405,
         "lon": -78.3980372,
         "place": "village",
-        "population": 3235
+        "population": 3235,
+        "peak_light": 0.3441366255024132,
+        "radius_km": 0.2843853020111975
     },
     {
         "id": 158442230,
@@ -653,7 +815,9 @@
         "lat": 43.0852666,
         "lon": -77.9418857,
         "place": "village",
-        "population": 1208
+        "population": 1208,
+        "peak_light": 0.21029416399369313,
+        "radius_km": 0.17378147196982766
     },
     {
         "id": 158450188,
@@ -661,7 +825,9 @@
         "lat": 42.9783924,
         "lon": -78.7997616,
         "place": "town",
-        "population": 129595
+        "population": 129595,
+        "peak_light": 2.1781504607306172,
+        "radius_km": 1.7999652774428732
     },
     {
         "id": 158452425,
@@ -669,7 +835,9 @@
         "lat": 42.7401871,
         "lon": -78.1325548,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 158486670,
@@ -677,7 +845,9 @@
         "lat": 42.795896,
         "lon": -77.816947,
         "place": "town",
-        "population": 7809
+        "population": 7809,
+        "peak_light": 0.5346769533711047,
+        "radius_km": 0.4418427322023075
     },
     {
         "id": 158494345,
@@ -685,7 +855,9 @@
         "lat": 42.8906149,
         "lon": -78.5778032,
         "place": "village",
-        "population": 2334
+        "population": 2334,
+        "peak_light": 0.29231034073974194,
+        "radius_km": 0.24155744658362327
     },
     {
         "id": 158495940,
@@ -693,7 +865,9 @@
         "lat": 43.286723,
         "lon": -78.710312,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 158496881,
@@ -701,7 +875,9 @@
         "lat": 42.9033917,
         "lon": -78.7547536,
         "place": "town",
-        "population": null
+        "population": 25000,
+        "peak_light": 0.9566735298693142,
+        "radius_km": 0.7905694150420949
     },
     {
         "id": 158502921,
@@ -709,7 +885,9 @@
         "lat": 43.3378796,
         "lon": -78.7148691,
         "place": "village",
-        "population": 1072
+        "population": 1072,
+        "peak_light": 0.1981030427056386,
+        "radius_km": 0.163707055437449
     },
     {
         "id": 158505210,
@@ -717,7 +895,9 @@
         "lat": 42.9923976,
         "lon": -77.8602945,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 158507391,
@@ -725,7 +905,9 @@
         "lat": 43.309778,
         "lon": -78.82615,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 158516151,
@@ -733,7 +915,9 @@
         "lat": 43.136723,
         "lon": -78.8847611,
         "place": "village",
-        "population": 1553
+        "population": 1553,
+        "peak_light": 0.23844020206289115,
+        "radius_km": 0.1970406049523803
     },
     {
         "id": 158516520,
@@ -741,7 +925,9 @@
         "lat": 43.286544,
         "lon": -78.214725,
         "place": "village",
-        "population": 3226
+        "population": 3226,
+        "peak_light": 0.3436575858100579,
+        "radius_km": 0.2839894364232586
     },
     {
         "id": 158542519,
@@ -749,7 +935,9 @@
         "lat": 43.096448,
         "lon": -78.390856,
         "place": "village",
-        "population": 1831
+        "population": 1831,
+        "peak_light": 0.258903502369515,
+        "radius_km": 0.21395092895334666
     },
     {
         "id": 158553960,
@@ -757,7 +945,9 @@
         "lat": 42.9964456,
         "lon": -78.9550397,
         "place": "village",
-        "population": 4805
+        "population": 4805,
+        "peak_light": 0.4194116110184032,
+        "radius_km": 0.34659053651246746
     },
     {
         "id": 158555182,
@@ -765,7 +955,9 @@
         "lat": 42.9020042,
         "lon": -78.3502969,
         "place": "village",
-        "population": 3010
+        "population": 3010,
+        "peak_light": 0.3319533082037513,
+        "radius_km": 0.27431733448690404
     },
     {
         "id": 158569271,
@@ -773,7 +965,9 @@
         "lat": 42.9000596,
         "lon": -78.4919671,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 158579704,
@@ -781,7 +975,9 @@
         "lat": 42.9635834,
         "lon": -78.8042021,
         "place": "town",
-        "population": 15561
+        "population": 15561,
+        "peak_light": 0.7547663066532163,
+        "radius_km": 0.6237186865887537
     },
     {
         "id": 158584708,
@@ -789,7 +985,9 @@
         "lat": 42.8761683,
         "lon": -78.0227582,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 158587871,
@@ -797,7 +995,9 @@
         "lat": 43.18645,
         "lon": -77.803897,
         "place": "town",
-        "population": 3685
+        "population": 3685,
+        "peak_light": 0.3672928714006512,
+        "radius_km": 0.3035210042155238
     },
     {
         "id": 158588958,
@@ -805,7 +1005,9 @@
         "lat": 42.9647806,
         "lon": -78.6775293,
         "place": "town",
-        "population": 5839
+        "population": 5839,
+        "peak_light": 0.4623416205981249,
+        "radius_km": 0.3820667480951463
     },
     {
         "id": 158605845,
@@ -813,7 +1015,9 @@
         "lat": 43.240057,
         "lon": -78.57614,
         "place": "village",
-        "population": 3874
+        "population": 3874,
+        "peak_light": 0.37659414315273815,
+        "radius_km": 0.3112073263919087
     },
     {
         "id": 158609076,
@@ -821,7 +1025,9 @@
         "lat": 43.0407742,
         "lon": -78.8660527,
         "place": "city",
-        "population": 30496
+        "population": 30496,
+        "peak_light": 1.0566111585059796,
+        "radius_km": 0.8731551981177229
     },
     {
         "id": 158610647,
@@ -829,7 +1035,9 @@
         "lat": 42.9768372,
         "lon": -78.5930999,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 158614704,
@@ -837,7 +1045,9 @@
         "lat": 43.0658926,
         "lon": -78.269742,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 158618125,
@@ -845,7 +1055,9 @@
         "lat": 42.7689141,
         "lon": -78.6177611,
         "place": "town",
-        "population": 5998
+        "population": 5998,
+        "peak_light": 0.4685942811443681,
+        "radius_km": 0.38723377951826465
     },
     {
         "id": 158620974,
@@ -853,7 +1065,9 @@
         "lat": 43.077378,
         "lon": -78.187021,
         "place": "village",
-        "population": 558
+        "population": 558,
+        "peak_light": 0.14292587273911725,
+        "radius_km": 0.11811011811017716
     },
     {
         "id": 158645280,
@@ -861,7 +1075,9 @@
         "lat": 43.0983912,
         "lon": -78.6408628,
         "place": "village",
-        "population": 1584
+        "population": 1584,
+        "peak_light": 0.24080823910490604,
+        "radius_km": 0.198997487421324
     },
     {
         "id": 158646014,
@@ -869,7 +1085,9 @@
         "lat": 43.2202828,
         "lon": -78.3866445,
         "place": "town",
-        "population": 6047
+        "population": 6047,
+        "peak_light": 0.47050445251559764,
+        "radius_km": 0.38881229404431134
     },
     {
         "id": 158656063,
@@ -877,7 +1095,9 @@
         "lat": 42.8712284,
         "lon": -77.8852981,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 206408709,
@@ -885,7 +1105,9 @@
         "lat": 44.5372969,
         "lon": -78.5444995,
         "place": "town",
-        "population": null
+        "population": 25000,
+        "peak_light": 0.9566735298693142,
+        "radius_km": 0.7905694150420949
     },
     {
         "id": 209200736,
@@ -893,7 +1115,9 @@
         "lat": 43.1408157,
         "lon": -80.2631733,
         "place": "city",
-        "population": 97496
+        "population": 97496,
+        "peak_light": 1.8892400881985205,
+        "radius_km": 1.5612174736403635
     },
     {
         "id": 235572766,
@@ -901,7 +1125,9 @@
         "lat": 43.7059439,
         "lon": -80.3779366,
         "place": "town",
-        "population": null
+        "population": 25000,
+        "peak_light": 0.9566735298693142,
+        "radius_km": 0.7905694150420949
     },
     {
         "id": 235619882,
@@ -909,7 +1135,9 @@
         "lat": 43.730133,
         "lon": -80.5022187,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 240997338,
@@ -917,7 +1145,9 @@
         "lat": 43.1301111,
         "lon": -80.7562977,
         "place": "city",
-        "population": 40404
+        "population": 40404,
+        "peak_light": 1.21620261970079,
+        "radius_km": 1.0050373127401788
     },
     {
         "id": 240997771,
@@ -925,7 +1155,9 @@
         "lat": 43.037725,
         "lon": -80.88211,
         "place": "town",
-        "population": null
+        "population": 25000,
+        "peak_light": 0.9566735298693142,
+        "radius_km": 0.7905694150420949
     },
     {
         "id": 243794868,
@@ -933,7 +1165,9 @@
         "lat": 44.29874,
         "lon": -81.0952892,
         "place": "town",
-        "population": null
+        "population": 25000,
+        "peak_light": 0.9566735298693142,
+        "radius_km": 0.7905694150420949
     },
     {
         "id": 243794886,
@@ -941,7 +1175,9 @@
         "lat": 44.4775884,
         "lon": -81.1462111,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 248829055,
@@ -949,7 +1185,9 @@
         "lat": 43.4652699,
         "lon": -80.5222961,
         "place": "city",
-        "population": 104986
+        "population": 104986,
+        "peak_light": 1.960466601088893,
+        "radius_km": 1.62007715865634
     },
     {
         "id": 249423125,
@@ -957,7 +1195,9 @@
         "lat": 44.4229397,
         "lon": -78.2723457,
         "place": "town",
-        "population": null
+        "population": 25000,
+        "peak_light": 0.9566735298693142,
+        "radius_km": 0.7905694150420949
     },
     {
         "id": 255467232,
@@ -965,7 +1205,9 @@
         "lat": 44.1143279,
         "lon": -79.5647069,
         "place": "town",
-        "population": null
+        "population": 25000,
+        "peak_light": 0.9566735298693142,
+        "radius_km": 0.7905694150420949
     },
     {
         "id": 255467388,
@@ -973,7 +1215,9 @@
         "lat": 44.1015097,
         "lon": -79.4914772,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 257763652,
@@ -981,7 +1225,9 @@
         "lat": 43.1701096,
         "lon": -80.5267326,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 257763716,
@@ -989,7 +1235,9 @@
         "lat": 43.193234,
         "lon": -80.384281,
         "place": "town",
-        "population": null
+        "population": 25000,
+        "peak_light": 0.9566735298693142,
+        "radius_km": 0.7905694150420949
     },
     {
         "id": 260034778,
@@ -997,7 +1245,9 @@
         "lat": 43.451291,
         "lon": -80.4927815,
         "place": "city",
-        "population": 233222
+        "population": 233222,
+        "peak_light": 2.9219885581107268,
+        "radius_km": 2.414653184206792
     },
     {
         "id": 261616948,
@@ -1005,7 +1255,9 @@
         "lat": 43.1032142,
         "lon": -80.4292701,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 265754321,
@@ -1013,7 +1265,9 @@
         "lat": 44.7688035,
         "lon": -79.9339487,
         "place": "town",
-        "population": 8962
+        "population": 8962,
+        "peak_light": 0.5727910496349929,
+        "radius_km": 0.47333920184155465
     },
     {
         "id": 265755189,
@@ -1021,7 +1275,9 @@
         "lat": 44.750147,
         "lon": -79.885712,
         "place": "town",
-        "population": 16864
+        "population": 16864,
+        "peak_light": 0.7857312932492909,
+        "radius_km": 0.649307323229917
     },
     {
         "id": 265757661,
@@ -1029,7 +1285,9 @@
         "lat": 44.4436908,
         "lon": -79.7281684,
         "place": "village",
-        "population": 3000
+        "population": 3000,
+        "peak_light": 0.3314014319979829,
+        "radius_km": 0.2738612787525831
     },
     {
         "id": 265765199,
@@ -1037,7 +1295,9 @@
         "lat": 44.5837294,
         "lon": -79.8661611,
         "place": "town",
-        "population": null
+        "population": 25000,
+        "peak_light": 0.9566735298693142,
+        "radius_km": 0.7905694150420949
     },
     {
         "id": 265767329,
@@ -1045,7 +1305,9 @@
         "lat": 44.5224813,
         "lon": -80.0203156,
         "place": "town",
-        "population": null
+        "population": 25000,
+        "peak_light": 0.9566735298693142,
+        "radius_km": 0.7905694150420949
     },
     {
         "id": 265972833,
@@ -1053,7 +1315,9 @@
         "lat": 44.2577466,
         "lon": -79.1867761,
         "place": "village",
-        "population": 684
+        "population": 684,
+        "peak_light": 0.15824201490663442,
+        "radius_km": 0.1307669683062202
     },
     {
         "id": 265972834,
@@ -1061,7 +1325,9 @@
         "lat": 44.3145736,
         "lon": -79.2029016,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 266447172,
@@ -1069,7 +1335,9 @@
         "lat": 44.6540067,
         "lon": -79.9264371,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 266449369,
@@ -1077,7 +1345,9 @@
         "lat": 44.796592,
         "lon": -80.0629904,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 267538648,
@@ -1085,7 +1355,9 @@
         "lat": 43.513671,
         "lon": -79.882817,
         "place": "town",
-        "population": 110128
+        "population": 110128,
+        "peak_light": 2.007902541517988,
+        "radius_km": 1.6592769509638832
     },
     {
         "id": 268854252,
@@ -1093,7 +1365,9 @@
         "lat": 43.4871704,
         "lon": -79.9821917,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 274069927,
@@ -1101,7 +1375,9 @@
         "lat": 44.6502303,
         "lon": -79.6765713,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 277325279,
@@ -1109,7 +1385,9 @@
         "lat": 43.5311446,
         "lon": -80.0457409,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 278031207,
@@ -1117,7 +1395,9 @@
         "lat": 43.8975558,
         "lon": -78.8635324,
         "place": "city",
-        "population": 175383
+        "population": 175383,
+        "peak_light": 2.5338885008356753,
+        "radius_km": 2.09393767815568
     },
     {
         "id": 280354309,
@@ -1125,7 +1405,9 @@
         "lat": 43.2453004,
         "lon": -80.2508592,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 290807847,
@@ -1133,7 +1415,9 @@
         "lat": 43.8309446,
         "lon": -80.5355526,
         "place": "town",
-        "population": null
+        "population": 25000,
+        "peak_light": 0.9566735298693142,
+        "radius_km": 0.7905694150420949
     },
     {
         "id": 290866222,
@@ -1141,7 +1425,9 @@
         "lat": 43.08436,
         "lon": -79.0614686,
         "place": "city",
-        "population": 48671
+        "population": 48671,
+        "peak_light": 1.3348390033110729,
+        "radius_km": 1.1030752467533664
     },
     {
         "id": 300476653,
@@ -1149,7 +1435,9 @@
         "lat": 42.773227,
         "lon": -80.983658,
         "place": "town",
-        "population": null
+        "population": 25000,
+        "peak_light": 0.9566735298693142,
+        "radius_km": 0.7905694150420949
     },
     {
         "id": 300476654,
@@ -1157,7 +1445,9 @@
         "lat": 42.9886863,
         "lon": -81.0586953,
         "place": "town",
-        "population": null
+        "population": 25000,
+        "peak_light": 0.9566735298693142,
+        "radius_km": 0.7905694150420949
     },
     {
         "id": 300479055,
@@ -1165,7 +1455,9 @@
         "lat": 42.8544957,
         "lon": -80.4983709,
         "place": "town",
-        "population": 4240
+        "population": 4240,
+        "peak_light": 0.3939822731682776,
+        "radius_km": 0.3255764119219941
     },
     {
         "id": 300479056,
@@ -1173,7 +1465,9 @@
         "lat": 42.8372434,
         "lon": -80.3039146,
         "place": "town",
-        "population": 14777
+        "population": 14777,
+        "peak_light": 0.7355071348438538,
+        "radius_km": 0.6078034221687141
     },
     {
         "id": 300479058,
@@ -1181,7 +1475,9 @@
         "lat": 42.8844706,
         "lon": -80.1139414,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 303883358,
@@ -1189,7 +1485,9 @@
         "lat": 42.987699,
         "lon": -80.59756,
         "place": "town",
-        "population": null
+        "population": 25000,
+        "peak_light": 0.9566735298693142,
+        "radius_km": 0.7905694150420949
     },
     {
         "id": 306805531,
@@ -1197,7 +1495,9 @@
         "lat": 42.884066,
         "lon": -81.0880562,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 308713739,
@@ -1205,7 +1505,9 @@
         "lat": 42.8440174,
         "lon": -80.629735,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 308730709,
@@ -1213,7 +1515,9 @@
         "lat": 42.7845713,
         "lon": -80.2005169,
         "place": "town",
-        "population": null
+        "population": 25000,
+        "peak_light": 0.9566735298693142,
+        "radius_km": 0.7905694150420949
     },
     {
         "id": 308739577,
@@ -1221,7 +1525,9 @@
         "lat": 42.9345071,
         "lon": -80.290768,
         "place": "town",
-        "population": null
+        "population": 25000,
+        "peak_light": 0.9566735298693142,
+        "radius_km": 0.7905694150420949
     },
     {
         "id": 308739578,
@@ -1229,7 +1535,9 @@
         "lat": 43.0252776,
         "lon": -80.3757675,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 309311318,
@@ -1237,7 +1545,9 @@
         "lat": 43.58832,
         "lon": -81.0814443,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 309567520,
@@ -1245,7 +1555,9 @@
         "lat": 44.0778278,
         "lon": -81.0006627,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 309568208,
@@ -1253,7 +1565,9 @@
         "lat": 44.0536677,
         "lon": -80.9256363,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 309579170,
@@ -1261,7 +1575,9 @@
         "lat": 43.8341108,
         "lon": -80.8495763,
         "place": "town",
-        "population": null
+        "population": 25000,
+        "peak_light": 0.9566735298693142,
+        "radius_km": 0.7905694150420949
     },
     {
         "id": 309579936,
@@ -1269,7 +1585,9 @@
         "lat": 43.969337,
         "lon": -80.9787403,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 309640903,
@@ -1277,7 +1595,9 @@
         "lat": 44.1762639,
         "lon": -80.8182299,
         "place": "town",
-        "population": null
+        "population": 25000,
+        "peak_light": 0.9566735298693142,
+        "radius_km": 0.7905694150420949
     },
     {
         "id": 309961538,
@@ -1285,7 +1605,9 @@
         "lat": 43.2594556,
         "lon": -81.1421953,
         "place": "town",
-        "population": null
+        "population": 25000,
+        "peak_light": 0.9566735298693142,
+        "radius_km": 0.7905694150420949
     },
     {
         "id": 310028626,
@@ -1293,7 +1615,9 @@
         "lat": 43.0588881,
         "lon": -80.9963088,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 310162007,
@@ -1301,7 +1625,9 @@
         "lat": 43.3694408,
         "lon": -80.836852,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 310212990,
@@ -1309,7 +1635,9 @@
         "lat": 43.755055,
         "lon": -80.6711337,
         "place": "village",
-        "population": 1900
+        "population": 1900,
+        "peak_light": 0.2637366915110574,
+        "radius_km": 0.2179449471770337
     },
     {
         "id": 310319725,
@@ -1317,7 +1645,9 @@
         "lat": 44.1691536,
         "lon": -80.3965759,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 310357875,
@@ -1325,7 +1655,9 @@
         "lat": 44.2060811,
         "lon": -80.6262588,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 310357876,
@@ -1333,7 +1665,9 @@
         "lat": 44.2610602,
         "lon": -80.5457496,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 310379457,
@@ -1341,7 +1675,9 @@
         "lat": 43.77506,
         "lon": -80.070076,
         "place": "town",
-        "population": null
+        "population": 25000,
+        "peak_light": 0.9566735298693142,
+        "radius_km": 0.7905694150420949
     },
     {
         "id": 310396186,
@@ -1349,7 +1685,9 @@
         "lat": 44.7575559,
         "lon": -80.0523214,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 310903492,
@@ -1357,7 +1695,9 @@
         "lat": 43.09879,
         "lon": -79.5463593,
         "place": "town",
-        "population": null
+        "population": 25000,
+        "peak_light": 0.9566735298693142,
+        "radius_km": 0.7905694150420949
     },
     {
         "id": 316000631,
@@ -1365,7 +1705,9 @@
         "lat": 44.1054151,
         "lon": -78.9425076,
         "place": "town",
-        "population": null
+        "population": 25000,
+        "peak_light": 0.9566735298693142,
+        "radius_km": 0.7905694150420949
     },
     {
         "id": 319069376,
@@ -1373,7 +1715,9 @@
         "lat": 43.9717581,
         "lon": -79.2454446,
         "place": "town",
-        "population": 36753
+        "population": 36753,
+        "peak_light": 1.1599523540885084,
+        "radius_km": 0.9585535978754658
     },
     {
         "id": 319266313,
@@ -1381,7 +1725,9 @@
         "lat": 43.7941544,
         "lon": -79.5268023,
         "place": "city",
-        "population": 323103
+        "population": 323103,
+        "peak_light": 3.439253980188714,
+        "radius_km": 2.8421074926891836
     },
     {
         "id": 319319201,
@@ -1389,7 +1735,9 @@
         "lat": 44.1088502,
         "lon": -79.1226768,
         "place": "town",
-        "population": null
+        "population": 25000,
+        "peak_light": 0.9566735298693142,
+        "radius_km": 0.7905694150420949
     },
     {
         "id": 319350778,
@@ -1397,7 +1745,9 @@
         "lat": 43.9720885,
         "lon": -79.1305232,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 330018794,
@@ -1405,7 +1755,9 @@
         "lat": 43.6669112,
         "lon": -81.0202088,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 388952708,
@@ -1413,7 +1765,9 @@
         "lat": 44.0555816,
         "lon": -78.7948004,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 416209237,
@@ -1421,7 +1775,9 @@
         "lat": 43.6959386,
         "lon": -80.0118739,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 443044779,
@@ -1429,7 +1785,9 @@
         "lat": 42.9922181,
         "lon": -79.2484192,
         "place": "city",
-        "population": 52293
+        "population": 52293,
+        "peak_light": 1.3836158618093741,
+        "radius_km": 1.1433831378851098
     },
     {
         "id": 443194595,
@@ -1437,7 +1795,9 @@
         "lat": 44.1022535,
         "lon": -79.4319883,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 469888902,
@@ -1445,7 +1805,9 @@
         "lat": 43.8505287,
         "lon": -79.0208814,
         "place": "city",
-        "population": 127000
+        "population": 135000,
+        "peak_light": 2.223108389364791,
+        "radius_km": 1.8371173070873834
     },
     {
         "id": 471772461,
@@ -1453,7 +1815,9 @@
         "lat": 43.9595998,
         "lon": -78.1677784,
         "place": "town",
-        "population": null
+        "population": 25000,
+        "peak_light": 0.9566735298693142,
+        "radius_km": 0.7905694150420949
     },
     {
         "id": 472560206,
@@ -1461,7 +1825,9 @@
         "lat": 43.2728524,
         "lon": -80.346798,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 472560241,
@@ -1469,7 +1835,9 @@
         "lat": 43.4715981,
         "lon": -80.1495579,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 472560476,
@@ -1477,7 +1845,9 @@
         "lat": 43.4482878,
         "lon": -80.1171956,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 475681799,
@@ -1485,7 +1855,9 @@
         "lat": 44.001387,
         "lon": -79.682541,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 479696061,
@@ -1493,7 +1865,9 @@
         "lat": 43.5741189,
         "lon": -80.3990989,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 479696063,
@@ -1501,7 +1875,9 @@
         "lat": 43.5345117,
         "lon": -80.390669,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 479696070,
@@ -1509,7 +1885,9 @@
         "lat": 43.6912479,
         "lon": -80.4487514,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 479696095,
@@ -1517,7 +1895,9 @@
         "lat": 43.681148,
         "lon": -80.429581,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 479696105,
@@ -1525,7 +1905,9 @@
         "lat": 43.5749594,
         "lon": -80.3661686,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 479696127,
@@ -1533,7 +1915,9 @@
         "lat": 43.6189078,
         "lon": -80.1442087,
         "place": "town",
-        "population": null
+        "population": 25000,
+        "peak_light": 0.9566735298693142,
+        "radius_km": 0.7905694150420949
     },
     {
         "id": 479845792,
@@ -1541,7 +1925,9 @@
         "lat": 43.4135333,
         "lon": -80.6051477,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 479845802,
@@ -1549,7 +1935,9 @@
         "lat": 43.3784216,
         "lon": -80.7097716,
         "place": "town",
-        "population": null
+        "population": 25000,
+        "peak_light": 0.9566735298693142,
+        "radius_km": 0.7905694150420949
     },
     {
         "id": 479845806,
@@ -1557,7 +1945,9 @@
         "lat": 43.3982436,
         "lon": -80.5454816,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 479845937,
@@ -1565,7 +1955,9 @@
         "lat": 43.4774985,
         "lon": -80.7645006,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 479845945,
@@ -1573,7 +1965,9 @@
         "lat": 43.40378,
         "lon": -80.668923,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 479846073,
@@ -1581,7 +1975,9 @@
         "lat": 43.3032583,
         "lon": -80.6215757,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 479846074,
@@ -1589,7 +1985,9 @@
         "lat": 43.3494762,
         "lon": -80.5361027,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 479846228,
@@ -1597,7 +1995,9 @@
         "lat": 43.3700899,
         "lon": -80.9818016,
         "place": "city",
-        "population": 31465
+        "population": 31465,
+        "peak_light": 1.0732666173549048,
+        "radius_km": 0.8869188237939254
     },
     {
         "id": 479846234,
@@ -1605,7 +2005,9 @@
         "lat": 43.32104,
         "lon": -80.8363123,
         "place": "town",
-        "population": null
+        "population": 25000,
+        "peak_light": 0.9566735298693142,
+        "radius_km": 0.7905694150420949
     },
     {
         "id": 479988237,
@@ -1613,7 +2015,9 @@
         "lat": 43.9117719,
         "lon": -78.7780464,
         "place": "town",
-        "population": null
+        "population": 25000,
+        "peak_light": 0.9566735298693142,
+        "radius_km": 0.7905694150420949
     },
     {
         "id": 480357701,
@@ -1621,7 +2025,9 @@
         "lat": 43.4779701,
         "lon": -81.0740686,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 480357778,
@@ -1629,7 +2035,9 @@
         "lat": 43.406544,
         "lon": -81.0598869,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 483026139,
@@ -1637,7 +2045,9 @@
         "lat": 44.5580152,
         "lon": -78.2061501,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 484070404,
@@ -1645,7 +2055,9 @@
         "lat": 44.7548031,
         "lon": -78.0863813,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 485249535,
@@ -1653,7 +2065,9 @@
         "lat": 43.138983,
         "lon": -81.0301832,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 485249545,
@@ -1661,7 +2075,9 @@
         "lat": 43.1054531,
         "lon": -81.1401989,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 485355347,
@@ -1669,7 +2085,9 @@
         "lat": 44.1017447,
         "lon": -78.6308231,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 488152517,
@@ -1677,7 +2095,9 @@
         "lat": 43.1546467,
         "lon": -80.9005219,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 488152867,
@@ -1685,7 +2105,9 @@
         "lat": 43.0906453,
         "lon": -80.8293773,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 488153459,
@@ -1693,7 +2115,9 @@
         "lat": 43.0237874,
         "lon": -80.653369,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 488153586,
@@ -1701,7 +2125,9 @@
         "lat": 43.2367171,
         "lon": -80.5524206,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 488154719,
@@ -1709,7 +2135,9 @@
         "lat": 43.210261,
         "lon": -80.6966863,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 488154763,
@@ -1717,7 +2145,9 @@
         "lat": 43.0671153,
         "lon": -80.7597124,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 492665871,
@@ -1725,7 +2155,9 @@
         "lat": 43.0775567,
         "lon": -80.3133791,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 493881257,
@@ -1733,7 +2165,9 @@
         "lat": 44.0297559,
         "lon": -78.5345488,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 493881258,
@@ -1741,7 +2175,9 @@
         "lat": 44.0562004,
         "lon": -78.3999099,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 494980085,
@@ -1749,7 +2185,9 @@
         "lat": 43.5329613,
         "lon": -80.5546355,
         "place": "village",
-        "population": 1959
+        "population": 1959,
+        "peak_light": 0.2678002458215728,
+        "radius_km": 0.22130295976330727
     },
     {
         "id": 494980308,
@@ -1757,7 +2195,9 @@
         "lat": 43.5412599,
         "lon": -80.5048699,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 494980364,
@@ -1765,7 +2205,9 @@
         "lat": 43.5815263,
         "lon": -80.7283604,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 494980412,
@@ -1773,7 +2215,9 @@
         "lat": 43.5205415,
         "lon": -80.6193536,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 494980523,
@@ -1781,7 +2225,9 @@
         "lat": 43.731593,
         "lon": -80.952882,
         "place": "town",
-        "population": null
+        "population": 25000,
+        "peak_light": 0.9566735298693142,
+        "radius_km": 0.7905694150420949
     },
     {
         "id": 494980804,
@@ -1789,7 +2235,9 @@
         "lat": 43.5658442,
         "lon": -80.9221724,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 494981069,
@@ -1797,7 +2245,9 @@
         "lat": 43.5230932,
         "lon": -80.6520331,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 499186000,
@@ -1805,7 +2255,9 @@
         "lat": 43.8711909,
         "lon": -81.1092278,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 499186817,
@@ -1813,7 +2265,9 @@
         "lat": 43.8693298,
         "lon": -81.0307695,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 502741671,
@@ -1821,7 +2275,9 @@
         "lat": 44.2144316,
         "lon": -78.7243914,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 504293282,
@@ -1829,7 +2285,9 @@
         "lat": 44.009773,
         "lon": -78.7137569,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 506857187,
@@ -1837,7 +2295,9 @@
         "lat": 44.1511443,
         "lon": -78.4475977,
         "place": "village",
-        "population": 1739
+        "population": 1739,
+        "peak_light": 0.2523152756490812,
+        "radius_km": 0.20850659461993043
     },
     {
         "id": 506857188,
@@ -1845,7 +2305,9 @@
         "lat": 44.0154372,
         "lon": -78.7704573,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 506857189,
@@ -1853,7 +2315,9 @@
         "lat": 44.1562462,
         "lon": -78.8277103,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 506857190,
@@ -1861,7 +2325,9 @@
         "lat": 44.088843,
         "lon": -78.3210131,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 558610387,
@@ -1869,7 +2335,9 @@
         "lat": 43.5000403,
         "lon": -79.9507144,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 558610494,
@@ -1877,7 +2345,9 @@
         "lat": 43.668012,
         "lon": -79.9270154,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 558715505,
@@ -1885,7 +2355,9 @@
         "lat": 43.99973,
         "lon": -79.467545,
         "place": "town",
-        "population": null
+        "population": 25000,
+        "peak_light": 0.9566735298693142,
+        "radius_km": 0.7905694150420949
     },
     {
         "id": 558715688,
@@ -1893,7 +2365,9 @@
         "lat": 43.835765,
         "lon": -79.090576,
         "place": "city",
-        "population": 91771
+        "population": 91771,
+        "peak_light": 1.832932557206076,
+        "radius_km": 1.5146864361972745
     },
     {
         "id": 558723889,
@@ -1901,7 +2375,9 @@
         "lat": 43.7964281,
         "lon": -79.9334822,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 558723900,
@@ -1909,7 +2385,9 @@
         "lat": 43.8700931,
         "lon": -79.8670564,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 558723936,
@@ -1917,7 +2395,9 @@
         "lat": 43.9022127,
         "lon": -79.652722,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 558723974,
@@ -1925,7 +2405,9 @@
         "lat": 43.9501519,
         "lon": -79.8361523,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 558747955,
@@ -1933,7 +2415,9 @@
         "lat": 43.4245024,
         "lon": -79.9386937,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 558748122,
@@ -1941,7 +2425,9 @@
         "lat": 43.447436,
         "lon": -79.666672,
         "place": "city",
-        "population": 214000
+        "population": 135000,
+        "peak_light": 2.223108389364791,
+        "radius_km": 1.8371173070873834
     },
     {
         "id": 595715677,
@@ -1949,7 +2435,9 @@
         "lat": 43.9736944,
         "lon": -78.7836962,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 600247814,
@@ -1957,7 +2445,9 @@
         "lat": 43.844184,
         "lon": -79.628906,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 602173885,
@@ -1965,7 +2455,9 @@
         "lat": 44.263396,
         "lon": -79.0662,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 602173910,
@@ -1973,7 +2465,9 @@
         "lat": 44.2002539,
         "lon": -78.9452435,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 766216202,
@@ -1981,7 +2475,9 @@
         "lat": 44.7520736,
         "lon": -79.3331786,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 766216203,
@@ -1989,7 +2485,9 @@
         "lat": 44.5467964,
         "lon": -79.1762435,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 766216204,
@@ -1997,7 +2495,9 @@
         "lat": 44.1521742,
         "lon": -79.0149394,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 766216205,
@@ -2005,7 +2505,9 @@
         "lat": 44.4296227,
         "lon": -79.1550193,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 766219038,
@@ -2013,7 +2515,9 @@
         "lat": 44.1074003,
         "lon": -78.8200172,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 825311839,
@@ -2021,7 +2525,9 @@
         "lat": 43.6,
         "lon": -80.557654,
         "place": "town",
-        "population": null
+        "population": 25000,
+        "peak_light": 0.9566735298693142,
+        "radius_km": 0.7905694150420949
     },
     {
         "id": 904767751,
@@ -2029,7 +2535,9 @@
         "lat": 43.9174838,
         "lon": -78.5888307,
         "place": "town",
-        "population": null
+        "population": 25000,
+        "peak_light": 0.9566735298693142,
+        "radius_km": 0.7905694150420949
     },
     {
         "id": 904775434,
@@ -2037,7 +2545,9 @@
         "lat": 43.975028,
         "lon": -78.616447,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 904793161,
@@ -2045,7 +2555,9 @@
         "lat": 43.9717503,
         "lon": -78.7469382,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 905015352,
@@ -2053,7 +2565,9 @@
         "lat": 43.87982,
         "lon": -78.9421751,
         "place": "city",
-        "population": 128377
+        "population": 128377,
+        "peak_light": 2.167890611740844,
+        "radius_km": 1.7914868126782288
     },
     {
         "id": 1128905178,
@@ -2061,7 +2575,9 @@
         "lat": 43.9920499,
         "lon": -78.0258598,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 1128918641,
@@ -2069,7 +2585,9 @@
         "lat": 43.9515755,
         "lon": -78.2939704,
         "place": "town",
-        "population": null
+        "population": 25000,
+        "peak_light": 0.9566735298693142,
+        "radius_km": 0.7905694150420949
     },
     {
         "id": 1133347635,
@@ -2077,7 +2595,9 @@
         "lat": 43.1931661,
         "lon": -79.560677,
         "place": "town",
-        "population": 28883
+        "population": 28883,
+        "peak_light": 1.0282883215017808,
+        "radius_km": 0.8497499632244769
     },
     {
         "id": 1352977544,
@@ -2085,7 +2605,9 @@
         "lat": 43.075408,
         "lon": -79.208336,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 1352977550,
@@ -2093,7 +2615,9 @@
         "lat": 43.0446069,
         "lon": -79.284524,
         "place": "town",
-        "population": null
+        "population": 25000,
+        "peak_light": 0.9566735298693142,
+        "radius_km": 0.7905694150420949
     },
     {
         "id": 1378089210,
@@ -2101,7 +2625,9 @@
         "lat": 44.2992653,
         "lon": -78.5585004,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 1395471198,
@@ -2109,7 +2635,9 @@
         "lat": 44.5370301,
         "lon": -78.7363805,
         "place": "town",
-        "population": null
+        "population": 25000,
+        "peak_light": 0.9566735298693142,
+        "radius_km": 0.7905694150420949
     },
     {
         "id": 1397056248,
@@ -2117,7 +2645,9 @@
         "lat": 44.78324,
         "lon": -78.652472,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 1613626128,
@@ -2125,7 +2655,9 @@
         "lat": 43.1654577,
         "lon": -79.4751839,
         "place": "town",
-        "population": 13323
+        "population": 13323,
+        "peak_light": 0.698384781798489,
+        "radius_km": 0.5771265025971343
     },
     {
         "id": 1613626156,
@@ -2133,7 +2665,9 @@
         "lat": 43.1510757,
         "lon": -79.3923803,
         "place": "village",
-        "population": 4395
+        "population": 4395,
+        "peak_light": 0.4011189622492428,
+        "radius_km": 0.33147398087934443
     },
     {
         "id": 1621038692,
@@ -2141,7 +2675,9 @@
         "lat": 44.1331908,
         "lon": -81.1485894,
         "place": "town",
-        "population": null
+        "population": 25000,
+        "peak_light": 0.9566735298693142,
+        "radius_km": 0.7905694150420949
     },
     {
         "id": 1621042340,
@@ -2149,7 +2685,9 @@
         "lat": 43.879548,
         "lon": -79.73826,
         "place": "town",
-        "population": null
+        "population": 25000,
+        "peak_light": 0.9566735298693142,
+        "radius_km": 0.7905694150420949
     },
     {
         "id": 1621148113,
@@ -2157,7 +2695,9 @@
         "lat": 44.056258,
         "lon": -79.461708,
         "place": "city",
-        "population": 88000
+        "population": 135000,
+        "peak_light": 2.223108389364791,
+        "radius_km": 1.8371173070873834
     },
     {
         "id": 1642265827,
@@ -2165,7 +2705,9 @@
         "lat": 43.1447001,
         "lon": -79.368751,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 1666222311,
@@ -2173,7 +2715,9 @@
         "lat": 42.8862392,
         "lon": -79.2513905,
         "place": "town",
-        "population": 18424
+        "population": 18424,
+        "peak_light": 0.821269540369644,
+        "radius_km": 0.6786751800382861
     },
     {
         "id": 1702057542,
@@ -2181,7 +2725,9 @@
         "lat": 43.8563707,
         "lon": -79.3376825,
         "place": "city",
-        "population": 338503
+        "population": 338503,
+        "peak_light": 3.520262216622438,
+        "radius_km": 2.9090505323902507
     },
     {
         "id": 1718016550,
@@ -2189,7 +2735,9 @@
         "lat": 43.3109069,
         "lon": -80.2591014,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 1751924960,
@@ -2197,7 +2745,9 @@
         "lat": 44.4300653,
         "lon": -78.1374746,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 1811401483,
@@ -2205,7 +2755,9 @@
         "lat": 44.0372021,
         "lon": -79.1961269,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 1824576988,
@@ -2213,7 +2765,9 @@
         "lat": 44.4600381,
         "lon": -80.2077708,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 1829281751,
@@ -2221,7 +2775,9 @@
         "lat": 42.91308,
         "lon": -78.918611,
         "place": "town",
-        "population": null
+        "population": 25000,
+        "peak_light": 0.9566735298693142,
+        "radius_km": 0.7905694150420949
     },
     {
         "id": 1829283475,
@@ -2229,7 +2785,9 @@
         "lat": 43.2556116,
         "lon": -79.0723264,
         "place": "town",
-        "population": null
+        "population": 25000,
+        "peak_light": 0.9566735298693142,
+        "radius_km": 0.7905694150420949
     },
     {
         "id": 1838508012,
@@ -2237,7 +2795,9 @@
         "lat": 44.005493,
         "lon": -79.5734086,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 1857859801,
@@ -2245,7 +2805,9 @@
         "lat": 44.0183887,
         "lon": -78.1474808,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 1871744630,
@@ -2253,7 +2815,9 @@
         "lat": 44.4743642,
         "lon": -78.6625679,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 1876352019,
@@ -2261,7 +2825,9 @@
         "lat": 44.3094777,
         "lon": -77.9569688,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 1876356788,
@@ -2269,7 +2835,9 @@
         "lat": 44.3818091,
         "lon": -77.9798045,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 1880326663,
@@ -2277,7 +2845,9 @@
         "lat": 42.9059168,
         "lon": -79.6188457,
         "place": "town",
-        "population": 12000
+        "population": 12000,
+        "peak_light": 0.6628028639959658,
+        "radius_km": 0.5477225575051662
     },
     {
         "id": 1887728810,
@@ -2285,7 +2855,9 @@
         "lat": 43.5095128,
         "lon": -80.4624378,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 1890671204,
@@ -2293,7 +2865,9 @@
         "lat": 42.7419289,
         "lon": -80.5776754,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 1891042737,
@@ -2301,7 +2875,9 @@
         "lat": 44.4332227,
         "lon": -77.8872927,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 1894112068,
@@ -2309,7 +2885,9 @@
         "lat": 44.6149623,
         "lon": -81.0903863,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 1894112255,
@@ -2317,7 +2895,9 @@
         "lat": 44.6333212,
         "lon": -81.1340179,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 1909353852,
@@ -2325,7 +2905,9 @@
         "lat": 44.3502068,
         "lon": -79.038628,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 1925298045,
@@ -2333,7 +2915,9 @@
         "lat": 44.224421,
         "lon": -78.4787424,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 2024605298,
@@ -2341,7 +2925,9 @@
         "lat": 42.8658766,
         "lon": -79.0612474,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 2026722938,
@@ -2349,7 +2935,9 @@
         "lat": 43.1249127,
         "lon": -79.2005935,
         "place": "city",
-        "population": 18801
+        "population": 18801,
+        "peak_light": 0.8296295797039035,
+        "radius_km": 0.6855836929215864
     },
     {
         "id": 2039430893,
@@ -2357,7 +2945,9 @@
         "lat": 44.1825847,
         "lon": -78.5667944,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 2078573582,
@@ -2365,7 +2955,9 @@
         "lat": 44.3983286,
         "lon": -78.9893904,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 2092468999,
@@ -2373,7 +2965,9 @@
         "lat": 44.310301,
         "lon": -79.365311,
         "place": "town",
-        "population": null
+        "population": 25000,
+        "peak_light": 0.9566735298693142,
+        "radius_km": 0.7905694150420949
     },
     {
         "id": 2108156367,
@@ -2381,7 +2975,9 @@
         "lat": 42.9075901,
         "lon": -80.9329478,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 2108156369,
@@ -2389,7 +2985,9 @@
         "lat": 42.9448049,
         "lon": -80.9425469,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 2111573114,
@@ -2397,7 +2995,9 @@
         "lat": 42.9264946,
         "lon": -80.6034181,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 2111699270,
@@ -2405,7 +3005,9 @@
         "lat": 42.8013637,
         "lon": -80.5096506,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 2111699275,
@@ -2413,7 +3015,9 @@
         "lat": 42.859494,
         "lon": -80.7265015,
         "place": "town",
-        "population": null
+        "population": 25000,
+        "peak_light": 0.9566735298693142,
+        "radius_km": 0.7905694150420949
     },
     {
         "id": 2163968240,
@@ -2421,7 +3025,9 @@
         "lat": 44.5487289,
         "lon": -80.4657729,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 2252665104,
@@ -2429,7 +3035,9 @@
         "lat": 44.3330158,
         "lon": -78.8800697,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 2274277410,
@@ -2437,7 +3045,9 @@
         "lat": 43.0687351,
         "lon": -80.1179909,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 2276440492,
@@ -2445,7 +3055,9 @@
         "lat": 44.658576,
         "lon": -78.798191,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 2277595038,
@@ -2453,7 +3065,9 @@
         "lat": 43.929489,
         "lon": -79.5252267,
         "place": "town",
-        "population": 8396
+        "population": 8396,
+        "peak_light": 0.5544086125648102,
+        "radius_km": 0.4581484475582123
     },
     {
         "id": 2281630168,
@@ -2461,7 +3075,9 @@
         "lat": 43.8991217,
         "lon": -80.3152465,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 2321395561,
@@ -2469,7 +3085,9 @@
         "lat": 44.488673,
         "lon": -78.2343645,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 2332482721,
@@ -2477,7 +3095,9 @@
         "lat": 44.0050196,
         "lon": -77.8879789,
         "place": "village",
-        "population": 6073
+        "population": 6073,
+        "peak_light": 0.4715148704436212,
+        "radius_km": 0.3896472763923803
     },
     {
         "id": 2441592791,
@@ -2485,7 +3105,9 @@
         "lat": 44.7275039,
         "lon": -78.8115223,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 2838825256,
@@ -2493,7 +3115,9 @@
         "lat": 44.1897548,
         "lon": -79.7017017,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 2854105792,
@@ -2501,7 +3125,9 @@
         "lat": 44.2396166,
         "lon": -79.4686558,
         "place": "town",
-        "population": null
+        "population": 25000,
+        "peak_light": 0.9566735298693142,
+        "radius_km": 0.7905694150420949
     },
     {
         "id": 2880263289,
@@ -2509,7 +3135,9 @@
         "lat": 44.1697961,
         "lon": -80.0392466,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 2914566439,
@@ -2517,7 +3145,9 @@
         "lat": 44.1368646,
         "lon": -79.3085305,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 2922158254,
@@ -2525,7 +3155,9 @@
         "lat": 44.3247413,
         "lon": -79.8882346,
         "place": "town",
-        "population": 12640
+        "population": 12640,
+        "peak_light": 0.680248026190243,
+        "radius_km": 0.5621387729022078
     },
     {
         "id": 2971831838,
@@ -2533,7 +3165,9 @@
         "lat": 43.7904083,
         "lon": -80.1439887,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 2995760907,
@@ -2541,7 +3175,9 @@
         "lat": 43.9390023,
         "lon": -78.4925208,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 3030900641,
@@ -2549,7 +3185,9 @@
         "lat": 44.0789618,
         "lon": -79.784557,
         "place": "town",
-        "population": null
+        "population": 25000,
+        "peak_light": 0.9566735298693142,
+        "radius_km": 0.7905694150420949
     },
     {
         "id": 3051839178,
@@ -2557,7 +3195,9 @@
         "lat": 44.31869,
         "lon": -80.648575,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 3051863288,
@@ -2565,7 +3205,9 @@
         "lat": 44.4560807,
         "lon": -80.8978758,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 3202300366,
@@ -2573,7 +3215,9 @@
         "lat": 44.8620123,
         "lon": -77.8353088,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 3737840736,
@@ -2581,7 +3225,9 @@
         "lat": 42.8924249,
         "lon": -79.6265717,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 3792450377,
@@ -2589,7 +3235,9 @@
         "lat": 43.8801166,
         "lon": -79.4392925,
         "place": "city",
-        "population": 202022
+        "population": 202022,
+        "peak_light": 2.7195251936275087,
+        "radius_km": 2.247342875486516
     },
     {
         "id": 3797629493,
@@ -2597,7 +3245,9 @@
         "lat": 44.0378717,
         "lon": -79.2972448,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 3813859883,
@@ -2605,7 +3255,9 @@
         "lat": 42.8820503,
         "lon": -79.0490304,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 3952955826,
@@ -2613,7 +3265,9 @@
         "lat": 44.7509745,
         "lon": -79.7751626,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 3952955828,
@@ -2621,7 +3275,9 @@
         "lat": 44.754404,
         "lon": -79.710969,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 3957525586,
@@ -2629,7 +3285,9 @@
         "lat": 44.2415629,
         "lon": -78.1620568,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 3986925292,
@@ -2637,7 +3295,9 @@
         "lat": 42.9005956,
         "lon": -78.669997,
         "place": "town",
-        "population": null
+        "population": 25000,
+        "peak_light": 0.9566735298693142,
+        "radius_km": 0.7905694150420949
     },
     {
         "id": 3986925904,
@@ -2645,7 +3305,9 @@
         "lat": 42.9022047,
         "lon": -78.6956723,
         "place": "town",
-        "population": 15178
+        "population": 15178,
+        "peak_light": 0.7454199771001357,
+        "radius_km": 0.615995129850878
     },
     {
         "id": 3986930465,
@@ -2653,7 +3315,9 @@
         "lat": 42.7670376,
         "lon": -78.7435517,
         "place": "village",
-        "population": 29686
+        "population": 29686,
+        "peak_light": 1.042484472217291,
+        "radius_km": 0.8614812824432113
     },
     {
         "id": 4075244047,
@@ -2661,7 +3325,9 @@
         "lat": 44.2708998,
         "lon": -79.7221475,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 4226806156,
@@ -2669,7 +3335,9 @@
         "lat": 44.5027226,
         "lon": -80.2172379,
         "place": "town",
-        "population": null
+        "population": 25000,
+        "peak_light": 0.9566735298693142,
+        "radius_km": 0.7905694150420949
     },
     {
         "id": 4265468876,
@@ -2677,7 +3345,9 @@
         "lat": 44.4099602,
         "lon": -78.4317746,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 4561012156,
@@ -2685,7 +3355,9 @@
         "lat": 44.2014304,
         "lon": -77.885828,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 4561012159,
@@ -2693,7 +3365,9 @@
         "lat": 44.3085912,
         "lon": -77.798084,
         "place": "town",
-        "population": null
+        "population": 25000,
+        "peak_light": 0.9566735298693142,
+        "radius_km": 0.7905694150420949
     },
     {
         "id": 4604411453,
@@ -2701,7 +3375,9 @@
         "lat": 44.6489484,
         "lon": -79.3502086,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 4680784316,
@@ -2709,7 +3385,9 @@
         "lat": 44.6412546,
         "lon": -79.8238244,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 4818274941,
@@ -2717,7 +3395,9 @@
         "lat": 43.7620442,
         "lon": -80.7456869,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 4935688958,
@@ -2725,7 +3405,9 @@
         "lat": 44.0205641,
         "lon": -78.747763,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 4973121214,
@@ -2733,7 +3415,9 @@
         "lat": 44.3793451,
         "lon": -78.3849347,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 4986768461,
@@ -2741,7 +3425,9 @@
         "lat": 44.1190704,
         "lon": -78.2333716,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 4986768467,
@@ -2749,7 +3435,9 @@
         "lat": 44.1404478,
         "lon": -78.1821844,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 4986768468,
@@ -2757,7 +3445,9 @@
         "lat": 44.0367385,
         "lon": -78.2189843,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 4988883621,
@@ -2765,7 +3455,9 @@
         "lat": 44.4620117,
         "lon": -78.372838,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 5065155125,
@@ -2773,7 +3465,9 @@
         "lat": 42.9238093,
         "lon": -79.3764231,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 5254833774,
@@ -2781,7 +3475,9 @@
         "lat": 44.3588331,
         "lon": -79.9711384,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 6180141851,
@@ -2789,7 +3485,9 @@
         "lat": 43.6512888,
         "lon": -79.9142216,
         "place": "town",
-        "population": 61161
+        "population": 61161,
+        "peak_light": 1.496342606637833,
+        "radius_km": 1.2365375044858122
     },
     {
         "id": 6180141852,
@@ -2797,7 +3495,9 @@
         "lat": 44.3596825,
         "lon": -78.7421729,
         "place": "city",
-        "population": 75423
+        "population": 75423,
+        "peak_light": 1.661673350103809,
+        "radius_km": 1.3731624084572078
     },
     {
         "id": 6182594237,
@@ -2805,7 +3505,9 @@
         "lat": 44.3893208,
         "lon": -79.6901302,
         "place": "city",
-        "population": 197059
+        "population": 197059,
+        "peak_light": 2.6859126869843504,
+        "radius_km": 2.219566399096905
     },
     {
         "id": 6188963725,
@@ -2813,7 +3515,9 @@
         "lat": 44.3150892,
         "lon": -79.5461073,
         "place": "town",
-        "population": 36566
+        "population": 36566,
+        "peak_light": 1.1569976605074372,
+        "radius_km": 0.9561119181351104
     },
     {
         "id": 6188963729,
@@ -2821,7 +3525,9 @@
         "lat": 43.9462199,
         "lon": -80.1042319,
         "place": "village",
-        "population": 8609
+        "population": 8609,
+        "peak_light": 0.5613970254946941,
+        "radius_km": 0.46392348507054476
     },
     {
         "id": 6212193842,
@@ -2829,7 +3535,9 @@
         "lat": 44.3551266,
         "lon": -78.7369939,
         "place": "town",
-        "population": null
+        "population": 25000,
+        "peak_light": 0.9566735298693142,
+        "radius_km": 0.7905694150420949
     },
     {
         "id": 6441527928,
@@ -2837,7 +3545,9 @@
         "lat": 44.4516503,
         "lon": -78.642599,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 6445914839,
@@ -2845,7 +3555,9 @@
         "lat": 44.7097402,
         "lon": -79.6439762,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 6445914840,
@@ -2853,7 +3565,9 @@
         "lat": 44.5801918,
         "lon": -79.7609219,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 6446970297,
@@ -2861,7 +3575,9 @@
         "lat": 44.3244031,
         "lon": -79.6192879,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 6447078960,
@@ -2869,7 +3585,9 @@
         "lat": 44.6398819,
         "lon": -79.544827,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 6447079298,
@@ -2877,7 +3595,9 @@
         "lat": 44.4429839,
         "lon": -79.8423725,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 6448551492,
@@ -2885,7 +3605,9 @@
         "lat": 44.1351339,
         "lon": -79.211061,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 6518476385,
@@ -2893,7 +3615,9 @@
         "lat": 43.2214498,
         "lon": -79.1229367,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 6635137593,
@@ -2901,7 +3625,9 @@
         "lat": 43.1642061,
         "lon": -79.0546024,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 6641178037,
@@ -2909,7 +3635,9 @@
         "lat": 42.9432982,
         "lon": -79.4399527,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 6646940071,
@@ -2917,7 +3645,9 @@
         "lat": 42.944708,
         "lon": -79.0548733,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 6646950785,
@@ -2925,7 +3655,9 @@
         "lat": 43.1583943,
         "lon": -79.1022787,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 6646978823,
@@ -2933,7 +3665,9 @@
         "lat": 43.0248374,
         "lon": -79.3610045,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 6691399345,
@@ -2941,7 +3675,9 @@
         "lat": 44.3095758,
         "lon": -80.3967878,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 6693596198,
@@ -2949,7 +3685,9 @@
         "lat": 44.3982966,
         "lon": -80.9899986,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 6720104520,
@@ -2957,7 +3695,9 @@
         "lat": 42.8296825,
         "lon": -80.9357348,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 6967949910,
@@ -2965,7 +3705,9 @@
         "lat": 43.9122995,
         "lon": -78.6891675,
         "place": "town",
-        "population": 40000
+        "population": 40000,
+        "peak_light": 1.2101069326320637,
+        "radius_km": 1.0
     },
     {
         "id": 7161311073,
@@ -2973,7 +3715,9 @@
         "lat": 44.251842,
         "lon": -79.6011096,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 7708051342,
@@ -2981,7 +3725,9 @@
         "lat": 44.7464284,
         "lon": -79.8075467,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 7893421170,
@@ -2989,7 +3735,9 @@
         "lat": 43.1687104,
         "lon": -78.696567,
         "place": "town",
-        "population": 20876
+        "population": 20876,
+        "peak_light": 0.8742132758475718,
+        "radius_km": 0.7224264668462804
     },
     {
         "id": 8564399977,
@@ -2997,7 +3745,9 @@
         "lat": 44.6024745,
         "lon": -79.3653434,
         "place": "town",
-        "population": 1649
+        "population": 1649,
+        "peak_light": 0.24569939163938195,
+        "radius_km": 0.20303940504246953
     },
     {
         "id": 9032819767,
@@ -3005,7 +3755,9 @@
         "lat": 44.6953166,
         "lon": -79.8843764,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 9176795067,
@@ -3013,7 +3765,9 @@
         "lat": 42.8395833,
         "lon": -78.7541466,
         "place": "town",
-        "population": 45500
+        "population": 45500,
+        "peak_light": 1.290623152515775,
+        "radius_km": 1.066536450385077
     },
     {
         "id": 9194104758,
@@ -3021,7 +3775,9 @@
         "lat": 43.0183219,
         "lon": -78.9636394,
         "place": "town",
-        "population": 21389
+        "population": 21389,
+        "peak_light": 0.8848894016369652,
+        "radius_km": 0.7312489316231512
     },
     {
         "id": 9432577221,
@@ -3029,7 +3785,9 @@
         "lat": 42.9808457,
         "lon": -78.8652223,
         "place": "town",
-        "population": null
+        "population": 25000,
+        "peak_light": 0.9566735298693142,
+        "radius_km": 0.7905694150420949
     },
     {
         "id": 9580966707,
@@ -3037,7 +3795,9 @@
         "lat": 44.1390697,
         "lon": -78.7939513,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 9896487738,
@@ -3045,7 +3805,9 @@
         "lat": 42.785031,
         "lon": -78.626552,
         "place": "village",
-        "population": 1748
+        "population": 1748,
+        "peak_light": 0.2529673478005862,
+        "radius_km": 0.20904544960366875
     },
     {
         "id": 9923584198,
@@ -3053,7 +3815,9 @@
         "lat": 43.0208924,
         "lon": -78.4953015,
         "place": "village",
-        "population": 2888
+        "population": 2888,
+        "peak_light": 0.32515643084949425,
+        "radius_km": 0.26870057685088805
     },
     {
         "id": 9925929775,
@@ -3061,7 +3825,9 @@
         "lat": 42.8257735,
         "lon": -78.823648,
         "place": "town",
-        "population": 19949
+        "population": 19949,
+        "peak_light": 0.8545831362406326,
+        "radius_km": 0.7062046445613339
     },
     {
         "id": 11883940923,
@@ -3069,7 +3835,9 @@
         "lat": 44.4842771,
         "lon": -79.8234992,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 12437065072,
@@ -3077,7 +3845,9 @@
         "lat": 44.4127349,
         "lon": -79.5826523,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 12467716449,
@@ -3085,7 +3855,9 @@
         "lat": 44.5021126,
         "lon": -80.424789,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 12840818290,
@@ -3093,7 +3865,9 @@
         "lat": 42.9384964,
         "lon": -80.2038188,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     },
     {
         "id": 14169937043,
@@ -3101,6 +3875,8 @@
         "lat": 44.3791685,
         "lon": -80.8716542,
         "place": "village",
-        "population": null
+        "population": 2500,
+        "peak_light": 0.3025267331580159,
+        "radius_km": 0.25
     }
 ]

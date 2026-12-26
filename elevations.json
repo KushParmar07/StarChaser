@@ -7,7 +7,8 @@
         "center_long": -80.618301,
         "center_lat": 43.243903,
         "elevation": 299.0,
-        "land": true
+        "land": true,
+        "light_score": 0.045304584882629305
     },
     "1": {
         "lat_min": 43.221708,
@@ -17,7 +18,8 @@
         "center_long": -80.556011,
         "center_lat": 43.243903,
         "elevation": 308.0,
-        "land": true
+        "land": true,
+        "light_score": 0.789975508597465
     },
     "2": {
         "lat_min": 43.221708,
@@ -27,7 +29,8 @@
         "center_long": -80.493722,
         "center_lat": 43.243903,
         "elevation": 301.0,
-        "land": true
+        "land": true,
+        "light_score": 0.06114887418986433
     },
     "3": {
         "lat_min": 43.221708,
@@ -37,7 +40,8 @@
         "center_long": -80.431433,
         "center_lat": 43.243903,
         "elevation": 293.0,
-        "land": true
+        "land": true,
+        "light_score": 0.07403611659740053
     },
     "4": {
         "lat_min": 43.221708,
@@ -47,7 +51,8 @@
         "center_long": -80.369145,
         "center_lat": 43.243903,
         "elevation": 274.0,
-        "land": true
+        "land": true,
+        "light_score": 0.09264176065449715
     },
     "5": {
         "lat_min": 43.221708,
@@ -57,7 +62,8 @@
         "center_long": -80.306855,
         "center_lat": 43.243903,
         "elevation": 284.0,
-        "land": true
+        "land": true,
+        "light_score": 0.10074429940921374
     },
     "6": {
         "lat_min": 43.221708,
@@ -67,7 +73,8 @@
         "center_long": -80.244566,
         "center_lat": 43.243903,
         "elevation": 213.0,
-        "land": true
+        "land": true,
+        "light_score": 1.0265215138531552
     },
     "7": {
         "lat_min": 43.221708,
@@ -77,7 +84,8 @@
         "center_long": -80.182277,
         "center_lat": 43.243903,
         "elevation": 226.0,
-        "land": true
+        "land": true,
+        "light_score": 0.11993227342786968
     },
     "8": {
         "lat_min": 43.221708,
@@ -87,7 +95,8 @@
         "center_long": -80.119989,
         "center_lat": 43.243903,
         "elevation": 233.0,
-        "land": true
+        "land": true,
+        "light_score": 0.14872020305685693
     },
     "9": {
         "lat_min": 43.221708,
@@ -97,7 +106,8 @@
         "center_long": -80.057699,
         "center_lat": 43.243903,
         "elevation": 234.0,
-        "land": true
+        "land": true,
+        "light_score": 0.22143602740827042
     },
     "10": {
         "lat_min": 43.221708,
@@ -107,7 +117,8 @@
         "center_long": -79.99541,
         "center_lat": 43.243903,
         "elevation": 156.0,
-        "land": true
+        "land": true,
+        "light_score": 0.4479702226968415
     },
     "11": {
         "lat_min": 43.221708,
@@ -117,7 +128,8 @@
         "center_long": -79.933121,
         "center_lat": 43.243903,
         "elevation": 196.0,
-        "land": true
+        "land": true,
+        "light_score": 2.586286158075151
     },
     "12": {
         "lat_min": 43.221708,
@@ -127,7 +139,8 @@
         "center_long": -79.870833,
         "center_lat": 43.243903,
         "elevation": 198.0,
-        "land": true
+        "land": true,
+        "light_score": 9.413604255220923
     },
     "13": {
         "lat_min": 43.221708,
@@ -137,7 +150,8 @@
         "center_long": -79.808543,
         "center_lat": 43.243903,
         "elevation": 93.0,
-        "land": true
+        "land": true,
+        "light_score": 2.345247919069905
     },
     "14": {
         "lat_min": 43.221708,
@@ -147,7 +161,8 @@
         "center_long": -79.746254,
         "center_lat": 43.243903,
         "elevation": 79.0,
-        "land": true
+        "land": true,
+        "light_score": 0.5234005951316946
     },
     "15": {
         "lat_min": 43.221708,
@@ -247,7 +262,8 @@
         "center_long": -79.123365,
         "center_lat": 43.243903,
         "elevation": 83.0,
-        "land": true
+        "land": true,
+        "light_score": 0.26355675186889543
     },
     "25": {
         "lat_min": 43.221708,
@@ -257,7 +273,8 @@
         "center_long": -79.061075,
         "center_lat": 43.243903,
         "elevation": 104.0,
-        "land": true
+        "land": true,
+        "light_score": 2.5254060585622353
     },
     "26": {
         "lat_min": 43.221708,
@@ -267,7 +284,8 @@
         "center_long": -78.998786,
         "center_lat": 43.243903,
         "elevation": 96.0,
-        "land": true
+        "land": true,
+        "light_score": 0.13081453428620338
     },
     "27": {
         "lat_min": 43.221708,
@@ -277,7 +295,8 @@
         "center_long": -78.936498,
         "center_lat": 43.243903,
         "elevation": 95.0,
-        "land": true
+        "land": true,
+        "light_score": 0.2160209884383094
     },
     "28": {
         "lat_min": 43.221708,
@@ -287,7 +306,8 @@
         "center_long": -78.874209,
         "center_lat": 43.243903,
         "elevation": 100.0,
-        "land": true
+        "land": true,
+        "light_score": 0.11828101862164518
     },
     "29": {
         "lat_min": 43.221708,
@@ -297,7 +317,8 @@
         "center_long": -78.811919,
         "center_lat": 43.243903,
         "elevation": 108.0,
-        "land": true
+        "land": true,
+        "light_score": 0.08544326861723897
     },
     "30": {
         "lat_min": 43.221708,
@@ -307,7 +328,8 @@
         "center_long": -78.74963,
         "center_lat": 43.243903,
         "elevation": 112.0,
-        "land": true
+        "land": true,
+        "light_score": 0.07611479558740908
     },
     "31": {
         "lat_min": 43.221708,
@@ -317,7 +339,8 @@
         "center_long": -78.687342,
         "center_lat": 43.243903,
         "elevation": 112.0,
-        "land": true
+        "land": true,
+        "light_score": 0.06767422035809835
     },
     "32": {
         "lat_min": 43.221708,
@@ -327,7 +350,8 @@
         "center_long": -78.625053,
         "center_lat": 43.243903,
         "elevation": 122.0,
-        "land": true
+        "land": true,
+        "light_score": 0.06022500290213399
     },
     "33": {
         "lat_min": 43.221708,
@@ -337,7 +361,8 @@
         "center_long": -78.562763,
         "center_lat": 43.243903,
         "elevation": 115.0,
-        "land": true
+        "land": true,
+        "light_score": 0.6109642733564749
     },
     "34": {
         "lat_min": 43.221708,
@@ -347,7 +372,8 @@
         "center_long": -78.500474,
         "center_lat": 43.243903,
         "elevation": 119.0,
-        "land": true
+        "land": true,
+        "light_score": 0.046077386695338875
     },
     "35": {
         "lat_min": 43.221708,
@@ -357,7 +383,8 @@
         "center_long": -78.438186,
         "center_lat": 43.243903,
         "elevation": 133.0,
-        "land": true
+        "land": true,
+        "light_score": 0.04728281146828593
     },
     "36": {
         "lat_min": 43.221708,
@@ -367,7 +394,8 @@
         "center_long": -78.375897,
         "center_lat": 43.243903,
         "elevation": 147.0,
-        "land": true
+        "land": true,
+        "light_score": 0.4810681974413972
     },
     "37": {
         "lat_min": 43.221708,
@@ -377,7 +405,8 @@
         "center_long": -78.313607,
         "center_lat": 43.243903,
         "elevation": 157.0,
-        "land": true
+        "land": true,
+        "light_score": 0.03304354065333085
     },
     "38": {
         "lat_min": 43.266097,
@@ -387,7 +416,8 @@
         "center_long": -80.618301,
         "center_lat": 43.288291,
         "elevation": 315.0,
-        "land": true
+        "land": true,
+        "light_score": 0.33857527080315986
     },
     "39": {
         "lat_min": 43.266097,
@@ -397,7 +427,8 @@
         "center_long": -80.556011,
         "center_lat": 43.288291,
         "elevation": 297.0,
-        "land": true
+        "land": true,
+        "light_score": 0.06324717541388998
     },
     "40": {
         "lat_min": 43.266097,
@@ -407,7 +438,8 @@
         "center_long": -80.493722,
         "center_lat": 43.288291,
         "elevation": 328.0,
-        "land": true
+        "land": true,
+        "light_score": 0.07890211456900735
     },
     "41": {
         "lat_min": 43.266097,
@@ -417,7 +449,8 @@
         "center_long": -80.431433,
         "center_lat": 43.288291,
         "elevation": 313.0,
-        "land": true
+        "land": true,
+        "light_score": 0.41651652573937614
     },
     "42": {
         "lat_min": 43.266097,
@@ -427,7 +460,8 @@
         "center_long": -80.369145,
         "center_lat": 43.288291,
         "elevation": 304.0,
-        "land": true
+        "land": true,
+        "light_score": 0.20574216466019993
     },
     "43": {
         "lat_min": 43.266097,
@@ -437,7 +471,8 @@
         "center_long": -80.306855,
         "center_lat": 43.288291,
         "elevation": 295.0,
-        "land": true
+        "land": true,
+        "light_score": 0.2472077255541949
     },
     "44": {
         "lat_min": 43.266097,
@@ -447,7 +482,8 @@
         "center_long": -80.244566,
         "center_lat": 43.288291,
         "elevation": 234.0,
-        "land": true
+        "land": true,
+        "light_score": 0.17693088342469945
     },
     "45": {
         "lat_min": 43.266097,
@@ -457,7 +493,8 @@
         "center_long": -80.182277,
         "center_lat": 43.288291,
         "elevation": 243.0,
-        "land": true
+        "land": true,
+        "light_score": 0.12887577617877455
     },
     "46": {
         "lat_min": 43.266097,
@@ -467,7 +504,8 @@
         "center_long": -80.119989,
         "center_lat": 43.288291,
         "elevation": 236.0,
-        "land": true
+        "land": true,
+        "light_score": 0.15608168785760926
     },
     "47": {
         "lat_min": 43.266097,
@@ -477,7 +515,8 @@
         "center_long": -80.057699,
         "center_lat": 43.288291,
         "elevation": 242.0,
-        "land": true
+        "land": true,
+        "light_score": 0.22615394836516253
     },
     "48": {
         "lat_min": 43.266097,
@@ -487,7 +526,8 @@
         "center_long": -79.99541,
         "center_lat": 43.288291,
         "elevation": 250.0,
-        "land": true
+        "land": true,
+        "light_score": 0.4230398395432362
     },
     "49": {
         "lat_min": 43.266097,
@@ -497,7 +537,8 @@
         "center_long": -79.933121,
         "center_lat": 43.288291,
         "elevation": 164.0,
-        "land": true
+        "land": true,
+        "light_score": 1.6883691541344068
     },
     "50": {
         "lat_min": 43.266097,
@@ -507,7 +548,8 @@
         "center_long": -79.870833,
         "center_lat": 43.288291,
         "elevation": 109.0,
-        "land": true
+        "land": true,
+        "light_score": 5.197333255712472
     },
     "51": {
         "lat_min": 43.266097,
@@ -657,7 +699,8 @@
         "center_long": -78.936498,
         "center_lat": 43.288291,
         "elevation": 80.0,
-        "land": true
+        "land": true,
+        "light_score": 0.11943671370246756
     },
     "66": {
         "lat_min": 43.266097,
@@ -667,7 +710,8 @@
         "center_long": -78.874209,
         "center_lat": 43.288291,
         "elevation": 91.0,
-        "land": true
+        "land": true,
+        "light_score": 0.10369834219487446
     },
     "67": {
         "lat_min": 43.266097,
@@ -677,7 +721,8 @@
         "center_long": -78.811919,
         "center_lat": 43.288291,
         "elevation": 103.0,
-        "land": true
+        "land": true,
+        "light_score": 0.13469385295097958
     },
     "68": {
         "lat_min": 43.266097,
@@ -687,7 +732,8 @@
         "center_long": -78.74963,
         "center_lat": 43.288291,
         "elevation": 121.0,
-        "land": true
+        "land": true,
+        "light_score": 0.09012698344740996
     },
     "69": {
         "lat_min": 43.266097,
@@ -697,7 +743,8 @@
         "center_long": -78.687342,
         "center_lat": 43.288291,
         "elevation": 109.0,
-        "land": true
+        "land": true,
+        "light_score": 0.28298500762779655
     },
     "70": {
         "lat_min": 43.266097,
@@ -707,7 +754,8 @@
         "center_long": -78.625053,
         "center_lat": 43.288291,
         "elevation": 113.0,
-        "land": true
+        "land": true,
+        "light_score": 0.060260209513107996
     },
     "71": {
         "lat_min": 43.266097,
@@ -717,7 +765,8 @@
         "center_long": -78.562763,
         "center_lat": 43.288291,
         "elevation": 116.0,
-        "land": true
+        "land": true,
+        "light_score": 0.05300322112698743
     },
     "72": {
         "lat_min": 43.266097,
@@ -727,7 +776,8 @@
         "center_long": -78.500474,
         "center_lat": 43.288291,
         "elevation": 108.0,
-        "land": true
+        "land": true,
+        "light_score": 0.046233782132505195
     },
     "73": {
         "lat_min": 43.266097,
@@ -737,7 +787,8 @@
         "center_long": -78.438186,
         "center_lat": 43.288291,
         "elevation": 109.0,
-        "land": true
+        "land": true,
+        "light_score": 0.040844996716242025
     },
     "74": {
         "lat_min": 43.266097,
@@ -747,7 +798,8 @@
         "center_long": -78.375897,
         "center_lat": 43.288291,
         "elevation": 135.0,
-        "land": true
+        "land": true,
+        "light_score": 0.03666641856871992
     },
     "75": {
         "lat_min": 43.266097,
@@ -757,7 +809,8 @@
         "center_long": -78.313607,
         "center_lat": 43.288291,
         "elevation": 120.0,
-        "land": true
+        "land": true,
+        "light_score": 0.03320524479591446
     },
     "76": {
         "lat_min": 43.310486,
@@ -767,7 +820,8 @@
         "center_long": -80.618301,
         "center_lat": 43.33268,
         "elevation": 331.0,
-        "land": true
+        "land": true,
+        "light_score": 0.07647242433765329
     },
     "77": {
         "lat_min": 43.310486,
@@ -777,7 +831,8 @@
         "center_long": -80.556011,
         "center_lat": 43.33268,
         "elevation": 334.0,
-        "land": true
+        "land": true,
+        "light_score": 0.15411161138245216
     },
     "78": {
         "lat_min": 43.310486,
@@ -787,7 +842,8 @@
         "center_long": -80.493722,
         "center_lat": 43.33268,
         "elevation": 324.0,
-        "land": true
+        "land": true,
+        "light_score": 0.10497374819057763
     },
     "79": {
         "lat_min": 43.310486,
@@ -797,7 +853,8 @@
         "center_long": -80.431433,
         "center_lat": 43.33268,
         "elevation": 311.0,
-        "land": true
+        "land": true,
+        "light_score": 0.13092623507018683
     },
     "80": {
         "lat_min": 43.310486,
@@ -807,7 +864,8 @@
         "center_long": -80.369145,
         "center_lat": 43.33268,
         "elevation": 334.0,
-        "land": true
+        "land": true,
+        "light_score": 1.1040572354108895
     },
     "81": {
         "lat_min": 43.310486,
@@ -817,7 +875,8 @@
         "center_long": -80.306855,
         "center_lat": 43.33268,
         "elevation": 286.0,
-        "land": true
+        "land": true,
+        "light_score": 3.809267822394756
     },
     "82": {
         "lat_min": 43.310486,
@@ -827,7 +886,8 @@
         "center_long": -80.244566,
         "center_lat": 43.33268,
         "elevation": 273.0,
-        "land": true
+        "land": true,
+        "light_score": 0.7435385118763824
     },
     "83": {
         "lat_min": 43.310486,
@@ -837,7 +897,8 @@
         "center_long": -80.182277,
         "center_lat": 43.33268,
         "elevation": 256.0,
-        "land": true
+        "land": true,
+        "light_score": 0.14385880746652327
     },
     "84": {
         "lat_min": 43.310486,
@@ -847,7 +908,8 @@
         "center_long": -80.119989,
         "center_lat": 43.33268,
         "elevation": 266.0,
-        "land": true
+        "land": true,
+        "light_score": 0.1576214421235041
     },
     "85": {
         "lat_min": 43.310486,
@@ -857,7 +919,8 @@
         "center_long": -80.057699,
         "center_lat": 43.33268,
         "elevation": 256.0,
-        "land": true
+        "land": true,
+        "light_score": 0.20970750020627188
     },
     "86": {
         "lat_min": 43.310486,
@@ -867,7 +930,8 @@
         "center_long": -79.99541,
         "center_lat": 43.33268,
         "elevation": 253.0,
-        "land": true
+        "land": true,
+        "light_score": 0.31924939762256144
     },
     "87": {
         "lat_min": 43.310486,
@@ -877,7 +941,8 @@
         "center_long": -79.933121,
         "center_lat": 43.33268,
         "elevation": 242.0,
-        "land": true
+        "land": true,
+        "light_score": 0.5468076443100182
     },
     "88": {
         "lat_min": 43.310486,
@@ -887,7 +952,8 @@
         "center_long": -79.870833,
         "center_lat": 43.33268,
         "elevation": 237.0,
-        "land": true
+        "land": true,
+        "light_score": 1.4737853610410678
     },
     "89": {
         "lat_min": 43.310486,
@@ -897,7 +963,8 @@
         "center_long": -79.808543,
         "center_lat": 43.33268,
         "elevation": 93.0,
-        "land": true
+        "land": true,
+        "light_score": 7.725789520868324
     },
     "90": {
         "lat_min": 43.310486,
@@ -1067,7 +1134,8 @@
         "center_long": -78.74963,
         "center_lat": 43.33268,
         "elevation": 86.0,
-        "land": true
+        "land": true,
+        "light_score": 0.10950175187553027
     },
     "107": {
         "lat_min": 43.310486,
@@ -1077,7 +1145,8 @@
         "center_long": -78.687342,
         "center_lat": 43.33268,
         "elevation": 93.0,
-        "land": true
+        "land": true,
+        "light_score": 0.16780735709441763
     },
     "108": {
         "lat_min": 43.310486,
@@ -1087,7 +1156,8 @@
         "center_long": -78.625053,
         "center_lat": 43.33268,
         "elevation": 95.0,
-        "land": true
+        "land": true,
+        "light_score": 0.06276941953740309
     },
     "109": {
         "lat_min": 43.310486,
@@ -1097,7 +1167,8 @@
         "center_long": -78.562763,
         "center_lat": 43.33268,
         "elevation": 102.0,
-        "land": true
+        "land": true,
+        "light_score": 1.0495721438555659
     },
     "110": {
         "lat_min": 43.310486,
@@ -1107,7 +1178,8 @@
         "center_long": -78.500474,
         "center_lat": 43.33268,
         "elevation": 110.0,
-        "land": true
+        "land": true,
+        "light_score": 0.048105238666089636
     },
     "111": {
         "lat_min": 43.310486,
@@ -1117,7 +1189,8 @@
         "center_long": -78.438186,
         "center_lat": 43.33268,
         "elevation": 102.0,
-        "land": true
+        "land": true,
+        "light_score": 0.04273451886016606
     },
     "112": {
         "lat_min": 43.310486,
@@ -1127,7 +1200,8 @@
         "center_long": -78.375897,
         "center_lat": 43.33268,
         "elevation": 97.0,
-        "land": true
+        "land": true,
+        "light_score": 0.5406633422402269
     },
     "113": {
         "lat_min": 43.310486,
@@ -1137,7 +1211,8 @@
         "center_long": -78.313607,
         "center_lat": 43.33268,
         "elevation": 106.0,
-        "land": true
+        "land": true,
+        "light_score": 0.03339923929550247
     },
     "114": {
         "lat_min": 43.354875,
@@ -1147,7 +1222,8 @@
         "center_long": -80.618301,
         "center_lat": 43.37707,
         "elevation": 351.0,
-        "land": true
+        "land": true,
+        "light_score": 0.09538699022209692
     },
     "115": {
         "lat_min": 43.354875,
@@ -1157,7 +1233,8 @@
         "center_long": -80.556011,
         "center_lat": 43.37707,
         "elevation": 356.0,
-        "land": true
+        "land": true,
+        "light_score": 0.2427876288052739
     },
     "116": {
         "lat_min": 43.354875,
@@ -1167,7 +1244,8 @@
         "center_long": -80.493722,
         "center_lat": 43.37707,
         "elevation": 335.0,
-        "land": true
+        "land": true,
+        "light_score": 0.29529743225424177
     },
     "117": {
         "lat_min": 43.354875,
@@ -1177,7 +1255,8 @@
         "center_long": -80.431433,
         "center_lat": 43.37707,
         "elevation": 314.0,
-        "land": true
+        "land": true,
+        "light_score": 0.2155060439294558
     },
     "118": {
         "lat_min": 43.354875,
@@ -1187,7 +1266,8 @@
         "center_long": -80.369145,
         "center_lat": 43.37707,
         "elevation": 308.0,
-        "land": true
+        "land": true,
+        "light_score": 1.5431762654364716
     },
     "119": {
         "lat_min": 43.354875,
@@ -1197,7 +1277,8 @@
         "center_long": -80.306855,
         "center_lat": 43.37707,
         "elevation": 286.0,
-        "land": true
+        "land": true,
+        "light_score": 5.672976725342083
     },
     "120": {
         "lat_min": 43.354875,
@@ -1207,7 +1288,8 @@
         "center_long": -80.244566,
         "center_lat": 43.37707,
         "elevation": 305.0,
-        "land": true
+        "land": true,
+        "light_score": 0.9480917142991745
     },
     "121": {
         "lat_min": 43.354875,
@@ -1217,7 +1299,8 @@
         "center_long": -80.182277,
         "center_lat": 43.37707,
         "elevation": 277.0,
-        "land": true
+        "land": true,
+        "light_score": 0.1508662868197026
     },
     "122": {
         "lat_min": 43.354875,
@@ -1227,7 +1310,8 @@
         "center_long": -80.119989,
         "center_lat": 43.37707,
         "elevation": 273.0,
-        "land": true
+        "land": true,
+        "light_score": 0.1567569863459984
     },
     "123": {
         "lat_min": 43.354875,
@@ -1237,7 +1321,8 @@
         "center_long": -80.057699,
         "center_lat": 43.37707,
         "elevation": 273.0,
-        "land": true
+        "land": true,
+        "light_score": 0.19347601382163163
     },
     "124": {
         "lat_min": 43.354875,
@@ -1247,7 +1332,8 @@
         "center_long": -79.99541,
         "center_lat": 43.37707,
         "elevation": 262.0,
-        "land": true
+        "land": true,
+        "light_score": 0.2559127326612756
     },
     "125": {
         "lat_min": 43.354875,
@@ -1257,7 +1343,8 @@
         "center_long": -79.933121,
         "center_lat": 43.37707,
         "elevation": 269.0,
-        "land": true
+        "land": true,
+        "light_score": 0.3449144835430843
     },
     "126": {
         "lat_min": 43.354875,
@@ -1267,7 +1354,8 @@
         "center_long": -79.870833,
         "center_lat": 43.37707,
         "elevation": 263.0,
-        "land": true
+        "land": true,
+        "light_score": 0.5281601895760666
     },
     "127": {
         "lat_min": 43.354875,
@@ -1277,7 +1365,8 @@
         "center_long": -79.808543,
         "center_lat": 43.37707,
         "elevation": 146.0,
-        "land": true
+        "land": true,
+        "light_score": 1.2566792414314154
     },
     "128": {
         "lat_min": 43.354875,
@@ -1287,7 +1376,8 @@
         "center_long": -79.746254,
         "center_lat": 43.37707,
         "elevation": 96.0,
-        "land": true
+        "land": true,
+        "light_score": 0.7792061924819442
     },
     "129": {
         "lat_min": 43.354875,
@@ -1527,7 +1617,8 @@
         "center_long": -80.618301,
         "center_lat": 43.421458,
         "elevation": 377.0,
-        "land": true
+        "land": true,
+        "light_score": 0.6025177278803401
     },
     "153": {
         "lat_min": 43.399264,
@@ -1537,7 +1628,8 @@
         "center_long": -80.556011,
         "center_lat": 43.421458,
         "elevation": 377.0,
-        "land": true
+        "land": true,
+        "light_score": 1.8556083271717008
     },
     "154": {
         "lat_min": 43.399264,
@@ -1547,7 +1639,8 @@
         "center_long": -80.493722,
         "center_lat": 43.421458,
         "elevation": 344.0,
-        "land": true
+        "land": true,
+        "light_score": 4.91175910891416
     },
     "155": {
         "lat_min": 43.399264,
@@ -1557,7 +1650,8 @@
         "center_long": -80.431433,
         "center_lat": 43.421458,
         "elevation": 320.0,
-        "land": true
+        "land": true,
+        "light_score": 1.0550893865371282
     },
     "156": {
         "lat_min": 43.399264,
@@ -1567,7 +1661,8 @@
         "center_long": -80.369145,
         "center_lat": 43.421458,
         "elevation": 314.0,
-        "land": true
+        "land": true,
+        "light_score": 0.28759809499876304
     },
     "157": {
         "lat_min": 43.399264,
@@ -1577,7 +1672,8 @@
         "center_long": -80.306855,
         "center_lat": 43.421458,
         "elevation": 323.0,
-        "land": true
+        "land": true,
+        "light_score": 0.50970247398362
     },
     "158": {
         "lat_min": 43.399264,
@@ -1587,7 +1683,8 @@
         "center_long": -80.244566,
         "center_lat": 43.421458,
         "elevation": 317.0,
-        "land": true
+        "land": true,
+        "light_score": 0.20751978882309186
     },
     "159": {
         "lat_min": 43.399264,
@@ -1597,7 +1694,8 @@
         "center_long": -80.182277,
         "center_lat": 43.421458,
         "elevation": 314.0,
-        "land": true
+        "land": true,
+        "light_score": 0.14598340350225208
     },
     "160": {
         "lat_min": 43.399264,
@@ -1607,7 +1705,8 @@
         "center_long": -80.119989,
         "center_lat": 43.421458,
         "elevation": 303.0,
-        "land": true
+        "land": true,
+        "light_score": 0.17665296972318206
     },
     "161": {
         "lat_min": 43.399264,
@@ -1617,7 +1716,8 @@
         "center_long": -80.057699,
         "center_lat": 43.421458,
         "elevation": 286.0,
-        "land": true
+        "land": true,
+        "light_score": 0.18711083928246794
     },
     "162": {
         "lat_min": 43.399264,
@@ -1627,7 +1727,8 @@
         "center_long": -79.99541,
         "center_lat": 43.421458,
         "elevation": 291.0,
-        "land": true
+        "land": true,
+        "light_score": 0.2344501830388202
     },
     "163": {
         "lat_min": 43.399264,
@@ -1637,7 +1738,8 @@
         "center_long": -79.933121,
         "center_lat": 43.421458,
         "elevation": 250.0,
-        "land": true
+        "land": true,
+        "light_score": 1.1977027703547052
     },
     "164": {
         "lat_min": 43.399264,
@@ -1647,7 +1749,8 @@
         "center_long": -79.870833,
         "center_lat": 43.421458,
         "elevation": 307.0,
-        "land": true
+        "land": true,
+        "light_score": 0.367079033221374
     },
     "165": {
         "lat_min": 43.399264,
@@ -1657,7 +1760,8 @@
         "center_long": -79.808543,
         "center_lat": 43.421458,
         "elevation": 163.0,
-        "land": true
+        "land": true,
+        "light_score": 0.4359031797932864
     },
     "166": {
         "lat_min": 43.399264,
@@ -1667,7 +1771,8 @@
         "center_long": -79.746254,
         "center_lat": 43.421458,
         "elevation": 124.0,
-        "land": true
+        "land": true,
+        "light_score": 0.7885284158116439
     },
     "167": {
         "lat_min": 43.399264,
@@ -1907,7 +2012,8 @@
         "center_long": -80.618301,
         "center_lat": 43.465847,
         "elevation": 373.0,
-        "land": true
+        "land": true,
+        "light_score": 0.2998954791863674
     },
     "191": {
         "lat_min": 43.443653,
@@ -1917,7 +2023,8 @@
         "center_long": -80.556011,
         "center_lat": 43.465847,
         "elevation": 345.0,
-        "land": true
+        "land": true,
+        "light_score": 5.506978810106155
     },
     "192": {
         "lat_min": 43.443653,
@@ -1927,7 +2034,8 @@
         "center_long": -80.493722,
         "center_lat": 43.465847,
         "elevation": 340.0,
-        "land": true
+        "land": true,
+        "light_score": 11.777674880496667
     },
     "193": {
         "lat_min": 43.443653,
@@ -1937,7 +2045,8 @@
         "center_long": -80.431433,
         "center_lat": 43.465847,
         "elevation": 315.0,
-        "land": true
+        "land": true,
+        "light_score": 1.9896067717771313
     },
     "194": {
         "lat_min": 43.443653,
@@ -1947,7 +2056,8 @@
         "center_long": -80.369145,
         "center_lat": 43.465847,
         "elevation": 319.0,
-        "land": true
+        "land": true,
+        "light_score": 0.1955110806564577
     },
     "195": {
         "lat_min": 43.443653,
@@ -1957,7 +2067,8 @@
         "center_long": -80.306855,
         "center_lat": 43.465847,
         "elevation": 331.0,
-        "land": true
+        "land": true,
+        "light_score": 0.16871181858948905
     },
     "196": {
         "lat_min": 43.443653,
@@ -1967,7 +2078,8 @@
         "center_long": -80.244566,
         "center_lat": 43.465847,
         "elevation": 325.0,
-        "land": true
+        "land": true,
+        "light_score": 0.2028219814757855
     },
     "197": {
         "lat_min": 43.443653,
@@ -1977,7 +2089,8 @@
         "center_long": -80.182277,
         "center_lat": 43.465847,
         "elevation": 331.0,
-        "land": true
+        "land": true,
+        "light_score": 0.20126328108822839
     },
     "198": {
         "lat_min": 43.443653,
@@ -1987,7 +2100,8 @@
         "center_long": -80.119989,
         "center_lat": 43.465847,
         "elevation": 328.0,
-        "land": true
+        "land": true,
+        "light_score": 0.4115253391649833
     },
     "199": {
         "lat_min": 43.443653,
@@ -1997,7 +2111,8 @@
         "center_long": -80.057699,
         "center_lat": 43.465847,
         "elevation": 300.0,
-        "land": true
+        "land": true,
+        "light_score": 0.1903357054955206
     },
     "200": {
         "lat_min": 43.443653,
@@ -2007,7 +2122,8 @@
         "center_long": -79.99541,
         "center_lat": 43.465847,
         "elevation": 309.0,
-        "land": true
+        "land": true,
+        "light_score": 0.2909695410992986
     },
     "201": {
         "lat_min": 43.443653,
@@ -2017,7 +2133,8 @@
         "center_long": -79.933121,
         "center_lat": 43.465847,
         "elevation": 241.0,
-        "land": true
+        "land": true,
+        "light_score": 0.33413045514696016
     },
     "202": {
         "lat_min": 43.443653,
@@ -2027,7 +2144,8 @@
         "center_long": -79.870833,
         "center_lat": 43.465847,
         "elevation": 184.0,
-        "land": true
+        "land": true,
+        "light_score": 0.44343491328837686
     },
     "203": {
         "lat_min": 43.443653,
@@ -2037,7 +2155,8 @@
         "center_long": -79.808543,
         "center_lat": 43.465847,
         "elevation": 177.0,
-        "land": true
+        "land": true,
+        "light_score": 0.48439309171794925
     },
     "204": {
         "lat_min": 43.443653,
@@ -2047,7 +2166,8 @@
         "center_long": -79.746254,
         "center_lat": 43.465847,
         "elevation": 160.0,
-        "land": true
+        "land": true,
+        "light_score": 0.9748150518194809
     },
     "205": {
         "lat_min": 43.443653,
@@ -2057,7 +2177,8 @@
         "center_long": -79.683965,
         "center_lat": 43.465847,
         "elevation": 115.0,
-        "land": true
+        "land": true,
+        "light_score": 5.355622474603954
     },
     "206": {
         "lat_min": 43.443653,
@@ -2287,7 +2408,8 @@
         "center_long": -80.618301,
         "center_lat": 43.510237,
         "elevation": 360.0,
-        "land": true
+        "land": true,
+        "light_score": 0.7228767011836617
     },
     "229": {
         "lat_min": 43.488042,
@@ -2297,7 +2419,8 @@
         "center_long": -80.556011,
         "center_lat": 43.510237,
         "elevation": 341.0,
-        "land": true
+        "land": true,
+        "light_score": 1.1761650511653088
     },
     "230": {
         "lat_min": 43.488042,
@@ -2307,7 +2430,8 @@
         "center_long": -80.493722,
         "center_lat": 43.510237,
         "elevation": 307.0,
-        "land": true
+        "land": true,
+        "light_score": 1.7198939920301823
     },
     "231": {
         "lat_min": 43.488042,
@@ -2317,7 +2441,8 @@
         "center_long": -80.431433,
         "center_lat": 43.510237,
         "elevation": 335.0,
-        "land": true
+        "land": true,
+        "light_score": 0.41709941322438593
     },
     "232": {
         "lat_min": 43.488042,
@@ -2327,7 +2452,8 @@
         "center_long": -80.369145,
         "center_lat": 43.510237,
         "elevation": 331.0,
-        "land": true
+        "land": true,
+        "light_score": 0.17683993192685526
     },
     "233": {
         "lat_min": 43.488042,
@@ -2337,7 +2463,8 @@
         "center_long": -80.306855,
         "center_lat": 43.510237,
         "elevation": 331.0,
-        "land": true
+        "land": true,
+        "light_score": 0.786840955783916
     },
     "234": {
         "lat_min": 43.488042,
@@ -2347,7 +2474,8 @@
         "center_long": -80.244566,
         "center_lat": 43.510237,
         "elevation": 322.0,
-        "land": true
+        "land": true,
+        "light_score": 2.577732248285633
     },
     "235": {
         "lat_min": 43.488042,
@@ -2357,7 +2485,8 @@
         "center_long": -80.182277,
         "center_lat": 43.510237,
         "elevation": 340.0,
-        "land": true
+        "land": true,
+        "light_score": 0.5680511796678669
     },
     "236": {
         "lat_min": 43.488042,
@@ -2367,7 +2496,8 @@
         "center_long": -80.119989,
         "center_lat": 43.510237,
         "elevation": 339.0,
-        "land": true
+        "land": true,
+        "light_score": 0.17667425017302082
     },
     "237": {
         "lat_min": 43.488042,
@@ -2377,7 +2507,8 @@
         "center_long": -80.057699,
         "center_lat": 43.510237,
         "elevation": 322.0,
-        "land": true
+        "land": true,
+        "light_score": 0.2592702448648134
     },
     "238": {
         "lat_min": 43.488042,
@@ -2387,7 +2518,8 @@
         "center_long": -79.99541,
         "center_lat": 43.510237,
         "elevation": 340.0,
-        "land": true
+        "land": true,
+        "light_score": 0.29459429560346334
     },
     "239": {
         "lat_min": 43.488042,
@@ -2397,7 +2529,8 @@
         "center_long": -79.933121,
         "center_lat": 43.510237,
         "elevation": 241.0,
-        "land": true
+        "land": true,
+        "light_score": 0.7528008626067967
     },
     "240": {
         "lat_min": 43.488042,
@@ -2407,7 +2540,8 @@
         "center_long": -79.870833,
         "center_lat": 43.510237,
         "elevation": 198.0,
-        "land": true
+        "land": true,
+        "light_score": 4.011342490893115
     },
     "241": {
         "lat_min": 43.488042,
@@ -2417,7 +2551,8 @@
         "center_long": -79.808543,
         "center_lat": 43.510237,
         "elevation": 192.0,
-        "land": true
+        "land": true,
+        "light_score": 0.6156917915144356
     },
     "242": {
         "lat_min": 43.488042,
@@ -2427,7 +2562,8 @@
         "center_long": -79.746254,
         "center_lat": 43.510237,
         "elevation": 190.0,
-        "land": true
+        "land": true,
+        "light_score": 0.8309185747504633
     },
     "243": {
         "lat_min": 43.488042,
@@ -2437,7 +2573,8 @@
         "center_long": -79.683965,
         "center_lat": 43.510237,
         "elevation": 165.0,
-        "land": true
+        "land": true,
+        "light_score": 1.448934512271716
     },
     "244": {
         "lat_min": 43.488042,
@@ -2447,7 +2584,8 @@
         "center_long": -79.621677,
         "center_lat": 43.510237,
         "elevation": 96.0,
-        "land": true
+        "land": true,
+        "light_score": 1.5156544495294157
     },
     "245": {
         "lat_min": 43.488042,
@@ -2667,7 +2805,8 @@
         "center_long": -80.618301,
         "center_lat": 43.554626,
         "elevation": 364.0,
-        "land": true
+        "land": true,
+        "light_score": 0.08468221850289522
     },
     "267": {
         "lat_min": 43.532431,
@@ -2677,7 +2816,8 @@
         "center_long": -80.556011,
         "center_lat": 43.554626,
         "elevation": 351.0,
-        "land": true
+        "land": true,
+        "light_score": 0.20803369510613254
     },
     "268": {
         "lat_min": 43.532431,
@@ -2687,7 +2827,8 @@
         "center_long": -80.493722,
         "center_lat": 43.554626,
         "elevation": 317.0,
-        "land": true
+        "land": true,
+        "light_score": 0.4082778162936872
     },
     "269": {
         "lat_min": 43.532431,
@@ -2697,7 +2838,8 @@
         "center_long": -80.431433,
         "center_lat": 43.554626,
         "elevation": 341.0,
-        "land": true
+        "land": true,
+        "light_score": 0.1365952588150294
     },
     "270": {
         "lat_min": 43.532431,
@@ -2707,7 +2849,8 @@
         "center_long": -80.369145,
         "center_lat": 43.554626,
         "elevation": 344.0,
-        "land": true
+        "land": true,
+        "light_score": 0.29201577178624033
     },
     "271": {
         "lat_min": 43.532431,
@@ -2717,7 +2860,8 @@
         "center_long": -80.306855,
         "center_lat": 43.554626,
         "elevation": 342.0,
-        "land": true
+        "land": true,
+        "light_score": 1.7353669365544777
     },
     "272": {
         "lat_min": 43.532431,
@@ -2727,7 +2871,8 @@
         "center_long": -80.244566,
         "center_lat": 43.554626,
         "elevation": 342.0,
-        "land": true
+        "land": true,
+        "light_score": 7.266925280820864
     },
     "273": {
         "lat_min": 43.532431,
@@ -2737,7 +2882,8 @@
         "center_long": -80.182277,
         "center_lat": 43.554626,
         "elevation": 330.0,
-        "land": true
+        "land": true,
+        "light_score": 1.1704572418569668
     },
     "274": {
         "lat_min": 43.532431,
@@ -2747,7 +2893,8 @@
         "center_long": -80.119989,
         "center_lat": 43.554626,
         "elevation": 343.0,
-        "land": true
+        "land": true,
+        "light_score": 0.1888807034626954
     },
     "275": {
         "lat_min": 43.532431,
@@ -2757,7 +2904,8 @@
         "center_long": -80.057699,
         "center_lat": 43.554626,
         "elevation": 359.0,
-        "land": true
+        "land": true,
+        "light_score": 0.23939027779264582
     },
     "276": {
         "lat_min": 43.532431,
@@ -2767,7 +2915,8 @@
         "center_long": -79.99541,
         "center_lat": 43.554626,
         "elevation": 338.0,
-        "land": true
+        "land": true,
+        "light_score": 0.27162260080225076
     },
     "277": {
         "lat_min": 43.532431,
@@ -2777,7 +2926,8 @@
         "center_long": -79.933121,
         "center_lat": 43.554626,
         "elevation": 235.0,
-        "land": true
+        "land": true,
+        "light_score": 0.4077086550366236
     },
     "278": {
         "lat_min": 43.532431,
@@ -2787,7 +2937,8 @@
         "center_long": -79.870833,
         "center_lat": 43.554626,
         "elevation": 202.0,
-        "land": true
+        "land": true,
+        "light_score": 0.6167097022082721
     },
     "279": {
         "lat_min": 43.532431,
@@ -2797,7 +2948,8 @@
         "center_long": -79.808543,
         "center_lat": 43.554626,
         "elevation": 190.0,
-        "land": true
+        "land": true,
+        "light_score": 0.7428601738796109
     },
     "280": {
         "lat_min": 43.532431,
@@ -2807,7 +2959,8 @@
         "center_long": -79.746254,
         "center_lat": 43.554626,
         "elevation": 192.0,
-        "land": true
+        "land": true,
+        "light_score": 1.216669171222509
     },
     "281": {
         "lat_min": 43.532431,
@@ -2817,7 +2970,8 @@
         "center_long": -79.683965,
         "center_lat": 43.554626,
         "elevation": 145.0,
-        "land": true
+        "land": true,
+        "light_score": 3.7206393541201854
     },
     "282": {
         "lat_min": 43.532431,
@@ -2827,7 +2981,8 @@
         "center_long": -79.621677,
         "center_lat": 43.554626,
         "elevation": 97.0,
-        "land": true
+        "land": true,
+        "light_score": 5.138365814140215
     },
     "283": {
         "lat_min": 43.532431,
@@ -3047,7 +3202,8 @@
         "center_long": -80.618301,
         "center_lat": 43.599014,
         "elevation": 363.0,
-        "land": true
+        "land": true,
+        "light_score": 0.07718809488342811
     },
     "305": {
         "lat_min": 43.57682,
@@ -3057,7 +3213,8 @@
         "center_long": -80.556011,
         "center_lat": 43.599014,
         "elevation": 360.0,
-        "land": true
+        "land": true,
+        "light_score": 3.9540573638734977
     },
     "306": {
         "lat_min": 43.57682,
@@ -3067,7 +3224,8 @@
         "center_long": -80.493722,
         "center_lat": 43.599014,
         "elevation": 357.0,
-        "land": true
+        "land": true,
+        "light_score": 0.09711967336576453
     },
     "307": {
         "lat_min": 43.57682,
@@ -3077,7 +3235,8 @@
         "center_long": -80.431433,
         "center_lat": 43.599014,
         "elevation": 349.0,
-        "land": true
+        "land": true,
+        "light_score": 0.0972059925230135
     },
     "308": {
         "lat_min": 43.57682,
@@ -3087,7 +3246,8 @@
         "center_long": -80.369145,
         "center_lat": 43.599014,
         "elevation": 361.0,
-        "land": true
+        "land": true,
+        "light_score": 0.15581171567921862
     },
     "309": {
         "lat_min": 43.57682,
@@ -3097,7 +3257,8 @@
         "center_long": -80.306855,
         "center_lat": 43.599014,
         "elevation": 359.0,
-        "land": true
+        "land": true,
+        "light_score": 0.32940638338719513
     },
     "310": {
         "lat_min": 43.57682,
@@ -3107,7 +3268,8 @@
         "center_long": -80.244566,
         "center_lat": 43.599014,
         "elevation": 345.0,
-        "land": true
+        "land": true,
+        "light_score": 0.884581751485617
     },
     "311": {
         "lat_min": 43.57682,
@@ -3117,7 +3279,8 @@
         "center_long": -80.182277,
         "center_lat": 43.599014,
         "elevation": 348.0,
-        "land": true
+        "land": true,
+        "light_score": 0.3879781363080539
     },
     "312": {
         "lat_min": 43.57682,
@@ -3127,7 +3290,8 @@
         "center_long": -80.119989,
         "center_lat": 43.599014,
         "elevation": 352.0,
-        "land": true
+        "land": true,
+        "light_score": 0.5476149761613051
     },
     "313": {
         "lat_min": 43.57682,
@@ -3137,7 +3301,8 @@
         "center_long": -80.057699,
         "center_lat": 43.599014,
         "elevation": 369.0,
-        "land": true
+        "land": true,
+        "light_score": 0.21322298451728908
     },
     "314": {
         "lat_min": 43.57682,
@@ -3147,7 +3312,8 @@
         "center_long": -79.99541,
         "center_lat": 43.599014,
         "elevation": 350.0,
-        "land": true
+        "land": true,
+        "light_score": 0.2858545186800366
     },
     "315": {
         "lat_min": 43.57682,
@@ -3157,7 +3323,8 @@
         "center_long": -79.933121,
         "center_lat": 43.599014,
         "elevation": 280.0,
-        "land": true
+        "land": true,
+        "light_score": 0.4234601522020807
     },
     "316": {
         "lat_min": 43.57682,
@@ -3167,7 +3334,8 @@
         "center_long": -79.870833,
         "center_lat": 43.599014,
         "elevation": 236.0,
-        "land": true
+        "land": true,
+        "light_score": 0.6266288632777774
     },
     "317": {
         "lat_min": 43.57682,
@@ -3177,7 +3345,8 @@
         "center_long": -79.808543,
         "center_lat": 43.599014,
         "elevation": 215.0,
-        "land": true
+        "land": true,
+        "light_score": 0.9786662255162879
     },
     "318": {
         "lat_min": 43.57682,
@@ -3187,7 +3356,8 @@
         "center_long": -79.746254,
         "center_lat": 43.599014,
         "elevation": 176.0,
-        "land": true
+        "land": true,
+        "light_score": 1.6797688427748036
     },
     "319": {
         "lat_min": 43.57682,
@@ -3197,7 +3367,8 @@
         "center_long": -79.683965,
         "center_lat": 43.599014,
         "elevation": 178.0,
-        "land": true
+        "land": true,
+        "light_score": 6.496924071378974
     },
     "320": {
         "lat_min": 43.57682,
@@ -3207,7 +3378,8 @@
         "center_long": -79.621677,
         "center_lat": 43.599014,
         "elevation": 139.0,
-        "land": true
+        "land": true,
+        "light_score": 9.531891958378251
     },
     "321": {
         "lat_min": 43.57682,
@@ -3217,7 +3389,8 @@
         "center_long": -79.559387,
         "center_lat": 43.599014,
         "elevation": 108.0,
-        "land": true
+        "land": true,
+        "light_score": 3.030213865147538
     },
     "322": {
         "lat_min": 43.57682,
@@ -3427,7 +3600,8 @@
         "center_long": -80.618301,
         "center_lat": 43.643404,
         "elevation": 393.0,
-        "land": true
+        "land": true,
+        "light_score": 0.05467775309778448
     },
     "343": {
         "lat_min": 43.621209,
@@ -3437,7 +3611,8 @@
         "center_long": -80.556011,
         "center_lat": 43.643404,
         "elevation": 379.0,
-        "land": true
+        "land": true,
+        "light_score": 0.07800691567772235
     },
     "344": {
         "lat_min": 43.621209,
@@ -3447,7 +3622,8 @@
         "center_long": -80.493722,
         "center_lat": 43.643404,
         "elevation": 383.0,
-        "land": true
+        "land": true,
+        "light_score": 0.07249285707701934
     },
     "345": {
         "lat_min": 43.621209,
@@ -3457,7 +3633,8 @@
         "center_long": -80.431433,
         "center_lat": 43.643404,
         "elevation": 355.0,
-        "land": true
+        "land": true,
+        "light_score": 0.0813280253123081
     },
     "346": {
         "lat_min": 43.621209,
@@ -3467,7 +3644,8 @@
         "center_long": -80.369145,
         "center_lat": 43.643404,
         "elevation": 363.0,
-        "land": true
+        "land": true,
+        "light_score": 0.09375092449896685
     },
     "347": {
         "lat_min": 43.621209,
@@ -3477,7 +3655,8 @@
         "center_long": -80.306855,
         "center_lat": 43.643404,
         "elevation": 385.0,
-        "land": true
+        "land": true,
+        "light_score": 0.11055527905104176
     },
     "348": {
         "lat_min": 43.621209,
@@ -3487,7 +3666,8 @@
         "center_long": -80.244566,
         "center_lat": 43.643404,
         "elevation": 376.0,
-        "land": true
+        "land": true,
+        "light_score": 0.1323644576516063
     },
     "349": {
         "lat_min": 43.621209,
@@ -3497,7 +3677,8 @@
         "center_long": -80.182277,
         "center_lat": 43.643404,
         "elevation": 367.0,
-        "land": true
+        "land": true,
+        "light_score": 0.20125328403791898
     },
     "350": {
         "lat_min": 43.621209,
@@ -3507,7 +3688,8 @@
         "center_long": -80.119989,
         "center_lat": 43.643404,
         "elevation": 395.0,
-        "land": true
+        "land": true,
+        "light_score": 0.37030866376774724
     },
     "351": {
         "lat_min": 43.621209,
@@ -3517,7 +3699,8 @@
         "center_long": -80.057699,
         "center_lat": 43.643404,
         "elevation": 379.0,
-        "land": true
+        "land": true,
+        "light_score": 0.21371247988012573
     },
     "352": {
         "lat_min": 43.621209,
@@ -3527,7 +3710,8 @@
         "center_long": -79.99541,
         "center_lat": 43.643404,
         "elevation": 347.0,
-        "land": true
+        "land": true,
+        "light_score": 0.3039558737673405
     },
     "353": {
         "lat_min": 43.621209,
@@ -3537,7 +3721,8 @@
         "center_long": -79.933121,
         "center_lat": 43.643404,
         "elevation": 263.0,
-        "land": true
+        "land": true,
+        "light_score": 2.226333693664747
     },
     "354": {
         "lat_min": 43.621209,
@@ -3547,7 +3732,8 @@
         "center_long": -79.870833,
         "center_lat": 43.643404,
         "elevation": 229.0,
-        "land": true
+        "land": true,
+        "light_score": 0.9806670688248299
     },
     "355": {
         "lat_min": 43.621209,
@@ -3557,7 +3743,8 @@
         "center_long": -79.808543,
         "center_lat": 43.643404,
         "elevation": 193.0,
-        "land": true
+        "land": true,
+        "light_score": 2.21799759214435
     },
     "356": {
         "lat_min": 43.621209,
@@ -3567,7 +3754,8 @@
         "center_long": -79.746254,
         "center_lat": 43.643404,
         "elevation": 201.0,
-        "land": true
+        "land": true,
+        "light_score": 3.910905589279421
     },
     "357": {
         "lat_min": 43.621209,
@@ -3577,7 +3765,8 @@
         "center_long": -79.683965,
         "center_lat": 43.643404,
         "elevation": 198.0,
-        "land": true
+        "land": true,
+        "light_score": 2.8339497170319055
     },
     "358": {
         "lat_min": 43.621209,
@@ -3587,7 +3776,8 @@
         "center_long": -79.621677,
         "center_lat": 43.643404,
         "elevation": 159.0,
-        "land": true
+        "land": true,
+        "light_score": 2.9873764506954417
     },
     "359": {
         "lat_min": 43.621209,
@@ -3597,7 +3787,8 @@
         "center_long": -79.559387,
         "center_lat": 43.643404,
         "elevation": 143.0,
-        "land": true
+        "land": true,
+        "light_score": 2.631310462217333
     },
     "360": {
         "lat_min": 43.621209,
@@ -3607,7 +3798,8 @@
         "center_long": -79.497098,
         "center_lat": 43.643404,
         "elevation": 107.0,
-        "land": true
+        "land": true,
+        "light_score": 4.104557049169355
     },
     "361": {
         "lat_min": 43.621209,
@@ -3617,7 +3809,8 @@
         "center_long": -79.43481,
         "center_lat": 43.643404,
         "elevation": 101.0,
-        "land": true
+        "land": true,
+        "light_score": 9.654976940651153
     },
     "362": {
         "lat_min": 43.621209,
@@ -3627,7 +3820,8 @@
         "center_long": -79.372521,
         "center_lat": 43.643404,
         "elevation": 84.0,
-        "land": true
+        "land": true,
+        "light_score": 15.056979242822388
     },
     "363": {
         "lat_min": 43.621209,
@@ -3807,7 +4001,8 @@
         "center_long": -80.618301,
         "center_lat": 43.687793,
         "elevation": 424.0,
-        "land": true
+        "land": true,
+        "light_score": 0.04665877814236738
     },
     "381": {
         "lat_min": 43.665598,
@@ -3817,7 +4012,8 @@
         "center_long": -80.556011,
         "center_lat": 43.687793,
         "elevation": 431.0,
-        "land": true
+        "land": true,
+        "light_score": 0.0541875590832859
     },
     "382": {
         "lat_min": 43.665598,
@@ -3827,7 +4023,8 @@
         "center_long": -80.493722,
         "center_lat": 43.687793,
         "elevation": 410.0,
-        "land": true
+        "land": true,
+        "light_score": 0.06570838332965316
     },
     "383": {
         "lat_min": 43.665598,
@@ -3837,7 +4034,8 @@
         "center_long": -80.431433,
         "center_lat": 43.687793,
         "elevation": 404.0,
-        "land": true
+        "land": true,
+        "light_score": 1.2821764173916514
     },
     "384": {
         "lat_min": 43.665598,
@@ -3847,7 +4045,8 @@
         "center_long": -80.369145,
         "center_lat": 43.687793,
         "elevation": 412.0,
-        "land": true
+        "land": true,
+        "light_score": 1.1026823106397352
     },
     "385": {
         "lat_min": 43.665598,
@@ -3857,7 +4056,8 @@
         "center_long": -80.306855,
         "center_lat": 43.687793,
         "elevation": 426.0,
-        "land": true
+        "land": true,
+        "light_score": 0.09762814134787438
     },
     "386": {
         "lat_min": 43.665598,
@@ -3867,7 +4067,8 @@
         "center_long": -80.244566,
         "center_lat": 43.687793,
         "elevation": 391.0,
-        "land": true
+        "land": true,
+        "light_score": 0.10941793017035947
     },
     "387": {
         "lat_min": 43.665598,
@@ -3877,7 +4078,8 @@
         "center_long": -80.182277,
         "center_lat": 43.687793,
         "elevation": 390.0,
-        "land": true
+        "land": true,
+        "light_score": 0.13020401573065765
     },
     "388": {
         "lat_min": 43.665598,
@@ -3887,7 +4089,8 @@
         "center_long": -80.119989,
         "center_lat": 43.687793,
         "elevation": 380.0,
-        "land": true
+        "land": true,
+        "light_score": 0.15986306140722098
     },
     "389": {
         "lat_min": 43.665598,
@@ -3897,7 +4100,8 @@
         "center_long": -80.057699,
         "center_lat": 43.687793,
         "elevation": 414.0,
-        "land": true
+        "land": true,
+        "light_score": 0.20811231860073703
     },
     "390": {
         "lat_min": 43.665598,
@@ -3907,7 +4111,8 @@
         "center_long": -79.99541,
         "center_lat": 43.687793,
         "elevation": 362.0,
-        "land": true
+        "land": true,
+        "light_score": 0.6147327069218392
     },
     "391": {
         "lat_min": 43.665598,
@@ -3917,7 +4122,8 @@
         "center_long": -79.933121,
         "center_lat": 43.687793,
         "elevation": 267.0,
-        "land": true
+        "land": true,
+        "light_score": 0.6270514706457476
     },
     "392": {
         "lat_min": 43.665598,
@@ -3927,7 +4133,8 @@
         "center_long": -79.870833,
         "center_lat": 43.687793,
         "elevation": 261.0,
-        "land": true
+        "land": true,
+        "light_score": 0.9344469106045428
     },
     "393": {
         "lat_min": 43.665598,
@@ -3937,7 +4144,8 @@
         "center_long": -79.808543,
         "center_lat": 43.687793,
         "elevation": 236.0,
-        "land": true
+        "land": true,
+        "light_score": 4.91208583087321
     },
     "394": {
         "lat_min": 43.665598,
@@ -3947,7 +4155,8 @@
         "center_long": -79.746254,
         "center_lat": 43.687793,
         "elevation": 218.0,
-        "land": true
+        "land": true,
+        "light_score": 10.69352332183785
     },
     "395": {
         "lat_min": 43.665598,
@@ -3957,7 +4166,8 @@
         "center_long": -79.683965,
         "center_lat": 43.687793,
         "elevation": 179.0,
-        "land": true
+        "land": true,
+        "light_score": 2.705648157221622
     },
     "396": {
         "lat_min": 43.665598,
@@ -3967,7 +4177,8 @@
         "center_long": -79.621677,
         "center_lat": 43.687793,
         "elevation": 171.0,
-        "land": true
+        "land": true,
+        "light_score": 1.771983174136975
     },
     "397": {
         "lat_min": 43.665598,
@@ -3977,7 +4188,8 @@
         "center_long": -79.559387,
         "center_lat": 43.687793,
         "elevation": 161.0,
-        "land": true
+        "land": true,
+        "light_score": 2.245997680475163
     },
     "398": {
         "lat_min": 43.665598,
@@ -3987,7 +4199,8 @@
         "center_long": -79.497098,
         "center_lat": 43.687793,
         "elevation": 121.0,
-        "land": true
+        "land": true,
+        "light_score": 3.6916078932603402
     },
     "399": {
         "lat_min": 43.665598,
@@ -3997,7 +4210,8 @@
         "center_long": -79.43481,
         "center_lat": 43.687793,
         "elevation": 164.0,
-        "land": true
+        "land": true,
+        "light_score": 7.346477107201518
     },
     "400": {
         "lat_min": 43.665598,
@@ -4007,7 +4221,8 @@
         "center_long": -79.372521,
         "center_lat": 43.687793,
         "elevation": 144.0,
-        "land": true
+        "land": true,
+        "light_score": 10.23262869290168
     },
     "401": {
         "lat_min": 43.665598,
@@ -4017,7 +4232,8 @@
         "center_long": -79.310231,
         "center_lat": 43.687793,
         "elevation": 133.0,
-        "land": true
+        "land": true,
+        "light_score": 5.4569695379616485
     },
     "402": {
         "lat_min": 43.665598,
@@ -4187,7 +4403,8 @@
         "center_long": -80.618301,
         "center_lat": 43.732181,
         "elevation": 439.0,
-        "land": true
+        "land": true,
+        "light_score": 0.043004723716089585
     },
     "419": {
         "lat_min": 43.709987,
@@ -4197,7 +4414,8 @@
         "center_long": -80.556011,
         "center_lat": 43.732181,
         "elevation": 470.0,
-        "land": true
+        "land": true,
+        "light_score": 0.04977590477179208
     },
     "420": {
         "lat_min": 43.709987,
@@ -4207,7 +4425,8 @@
         "center_long": -80.493722,
         "center_lat": 43.732181,
         "elevation": 446.0,
-        "land": true
+        "land": true,
+        "light_score": 0.8699503733388991
     },
     "421": {
         "lat_min": 43.709987,
@@ -4217,7 +4436,8 @@
         "center_long": -80.431433,
         "center_lat": 43.732181,
         "elevation": 421.0,
-        "land": true
+        "land": true,
+        "light_score": 0.07458492698018684
     },
     "422": {
         "lat_min": 43.709987,
@@ -4227,7 +4447,8 @@
         "center_long": -80.369145,
         "center_lat": 43.732181,
         "elevation": 427.0,
-        "land": true
+        "land": true,
+        "light_score": 0.4181449323693147
     },
     "423": {
         "lat_min": 43.709987,
@@ -4237,7 +4458,8 @@
         "center_long": -80.306855,
         "center_lat": 43.732181,
         "elevation": 425.0,
-        "land": true
+        "land": true,
+        "light_score": 0.08825354233833836
     },
     "424": {
         "lat_min": 43.709987,
@@ -4247,7 +4469,8 @@
         "center_long": -80.244566,
         "center_lat": 43.732181,
         "elevation": 425.0,
-        "land": true
+        "land": true,
+        "light_score": 0.09975506358405763
     },
     "425": {
         "lat_min": 43.709987,
@@ -4257,7 +4480,8 @@
         "center_long": -80.182277,
         "center_lat": 43.732181,
         "elevation": 429.0,
-        "land": true
+        "land": true,
+        "light_score": 0.12003146900154721
     },
     "426": {
         "lat_min": 43.709987,
@@ -4267,7 +4491,8 @@
         "center_long": -80.119989,
         "center_lat": 43.732181,
         "elevation": 393.0,
-        "land": true
+        "land": true,
+        "light_score": 0.1521215256048789
     },
     "427": {
         "lat_min": 43.709987,
@@ -4277,7 +4502,8 @@
         "center_long": -80.057699,
         "center_lat": 43.732181,
         "elevation": 420.0,
-        "land": true
+        "land": true,
+        "light_score": 0.20766672915610374
     },
     "428": {
         "lat_min": 43.709987,
@@ -4287,7 +4513,8 @@
         "center_long": -79.99541,
         "center_lat": 43.732181,
         "elevation": 384.0,
-        "land": true
+        "land": true,
+        "light_score": 0.2661450872854574
     },
     "429": {
         "lat_min": 43.709987,
@@ -4297,7 +4524,8 @@
         "center_long": -79.933121,
         "center_lat": 43.732181,
         "elevation": 277.0,
-        "land": true
+        "land": true,
+        "light_score": 0.39796630629807267
     },
     "430": {
         "lat_min": 43.709987,
@@ -4307,7 +4535,8 @@
         "center_long": -79.870833,
         "center_lat": 43.732181,
         "elevation": 266.0,
-        "land": true
+        "land": true,
+        "light_score": 0.6957224920307951
     },
     "431": {
         "lat_min": 43.709987,
@@ -4317,7 +4546,8 @@
         "center_long": -79.808543,
         "center_lat": 43.732181,
         "elevation": 251.0,
-        "land": true
+        "land": true,
+        "light_score": 1.834802511142813
     },
     "432": {
         "lat_min": 43.709987,
@@ -4327,7 +4557,8 @@
         "center_long": -79.746254,
         "center_lat": 43.732181,
         "elevation": 232.0,
-        "land": true
+        "land": true,
+        "light_score": 3.021074102435182
     },
     "433": {
         "lat_min": 43.709987,
@@ -4337,7 +4568,8 @@
         "center_long": -79.683965,
         "center_lat": 43.732181,
         "elevation": 187.0,
-        "land": true
+        "land": true,
+        "light_score": 1.559161923171346
     },
     "434": {
         "lat_min": 43.709987,
@@ -4347,7 +4579,8 @@
         "center_long": -79.621677,
         "center_lat": 43.732181,
         "elevation": 158.0,
-        "land": true
+        "land": true,
+        "light_score": 1.4236170272947954
     },
     "435": {
         "lat_min": 43.709987,
@@ -4357,7 +4590,8 @@
         "center_long": -79.559387,
         "center_lat": 43.732181,
         "elevation": 152.0,
-        "land": true
+        "land": true,
+        "light_score": 2.1125947885298277
     },
     "436": {
         "lat_min": 43.709987,
@@ -4367,7 +4601,8 @@
         "center_long": -79.497098,
         "center_lat": 43.732181,
         "elevation": 169.0,
-        "land": true
+        "land": true,
+        "light_score": 2.947142658263376
     },
     "437": {
         "lat_min": 43.709987,
@@ -4377,7 +4612,8 @@
         "center_long": -79.43481,
         "center_lat": 43.732181,
         "elevation": 186.0,
-        "land": true
+        "land": true,
+        "light_score": 3.7625915544412796
     },
     "438": {
         "lat_min": 43.709987,
@@ -4387,7 +4623,8 @@
         "center_long": -79.372521,
         "center_lat": 43.732181,
         "elevation": 163.0,
-        "land": true
+        "land": true,
+        "light_score": 4.158533180879389
     },
     "439": {
         "lat_min": 43.709987,
@@ -4397,7 +4634,8 @@
         "center_long": -79.310231,
         "center_lat": 43.732181,
         "elevation": 147.0,
-        "land": true
+        "land": true,
+        "light_score": 3.1637100614362126
     },
     "440": {
         "lat_min": 43.709987,
@@ -4407,7 +4645,8 @@
         "center_long": -79.247942,
         "center_lat": 43.732181,
         "elevation": 166.0,
-        "land": true
+        "land": true,
+        "light_score": 1.978538103029297
     },
     "441": {
         "lat_min": 43.709987,
@@ -4567,7 +4806,8 @@
         "center_long": -80.618301,
         "center_lat": 43.776571,
         "elevation": 433.0,
-        "land": true
+        "land": true,
+        "light_score": 0.04148343772543895
     },
     "457": {
         "lat_min": 43.754376,
@@ -4577,7 +4817,8 @@
         "center_long": -80.556011,
         "center_lat": 43.776571,
         "elevation": 465.0,
-        "land": true
+        "land": true,
+        "light_score": 0.049900445778007604
     },
     "458": {
         "lat_min": 43.754376,
@@ -4587,7 +4828,8 @@
         "center_long": -80.493722,
         "center_lat": 43.776571,
         "elevation": 481.0,
-        "land": true
+        "land": true,
+        "light_score": 0.05514524850919914
     },
     "459": {
         "lat_min": 43.754376,
@@ -4597,7 +4839,8 @@
         "center_long": -80.431433,
         "center_lat": 43.776571,
         "elevation": 458.0,
-        "land": true
+        "land": true,
+        "light_score": 0.060723357484344556
     },
     "460": {
         "lat_min": 43.754376,
@@ -4607,7 +4850,8 @@
         "center_long": -80.369145,
         "center_lat": 43.776571,
         "elevation": 439.0,
-        "land": true
+        "land": true,
+        "light_score": 0.06935396075273574
     },
     "461": {
         "lat_min": 43.754376,
@@ -4617,7 +4861,8 @@
         "center_long": -80.306855,
         "center_lat": 43.776571,
         "elevation": 453.0,
-        "land": true
+        "land": true,
+        "light_score": 0.07885381707339494
     },
     "462": {
         "lat_min": 43.754376,
@@ -4627,7 +4872,8 @@
         "center_long": -80.244566,
         "center_lat": 43.776571,
         "elevation": 452.0,
-        "land": true
+        "land": true,
+        "light_score": 0.09215101591556034
     },
     "463": {
         "lat_min": 43.754376,
@@ -4637,7 +4883,8 @@
         "center_long": -80.182277,
         "center_lat": 43.776571,
         "elevation": 471.0,
-        "land": true
+        "land": true,
+        "light_score": 0.1172825514569509
     },
     "464": {
         "lat_min": 43.754376,
@@ -4647,7 +4894,8 @@
         "center_long": -80.119989,
         "center_lat": 43.776571,
         "elevation": 421.0,
-        "land": true
+        "land": true,
+        "light_score": 0.2723510192564138
     },
     "465": {
         "lat_min": 43.754376,
@@ -4657,7 +4905,8 @@
         "center_long": -80.057699,
         "center_lat": 43.776571,
         "elevation": 400.0,
-        "land": true
+        "land": true,
+        "light_score": 2.785301610481357
     },
     "466": {
         "lat_min": 43.754376,
@@ -4667,7 +4916,8 @@
         "center_long": -79.99541,
         "center_lat": 43.776571,
         "elevation": 434.0,
-        "land": true
+        "land": true,
+        "light_score": 0.23455180586728583
     },
     "467": {
         "lat_min": 43.754376,
@@ -4677,7 +4927,8 @@
         "center_long": -79.933121,
         "center_lat": 43.776571,
         "elevation": 304.0,
-        "land": true
+        "land": true,
+        "light_score": 0.43628057103319157
     },
     "468": {
         "lat_min": 43.754376,
@@ -4687,7 +4938,8 @@
         "center_long": -79.870833,
         "center_lat": 43.776571,
         "elevation": 283.0,
-        "land": true
+        "land": true,
+        "light_score": 0.4707391687818256
     },
     "469": {
         "lat_min": 43.754376,
@@ -4697,7 +4949,8 @@
         "center_long": -79.808543,
         "center_lat": 43.776571,
         "elevation": 262.0,
-        "land": true
+        "land": true,
+        "light_score": 0.692523309147298
     },
     "470": {
         "lat_min": 43.754376,
@@ -4707,7 +4960,8 @@
         "center_long": -79.746254,
         "center_lat": 43.776571,
         "elevation": 225.0,
-        "land": true
+        "land": true,
+        "light_score": 0.8692297118264632
     },
     "471": {
         "lat_min": 43.754376,
@@ -4717,7 +4971,8 @@
         "center_long": -79.683965,
         "center_lat": 43.776571,
         "elevation": 194.0,
-        "land": true
+        "land": true,
+        "light_score": 0.9317568155794496
     },
     "472": {
         "lat_min": 43.754376,
@@ -4727,7 +4982,8 @@
         "center_long": -79.621677,
         "center_lat": 43.776571,
         "elevation": 179.0,
-        "land": true
+        "land": true,
+        "light_score": 1.29727700974271
     },
     "473": {
         "lat_min": 43.754376,
@@ -4737,7 +4993,8 @@
         "center_long": -79.559387,
         "center_lat": 43.776571,
         "elevation": 172.0,
-        "land": true
+        "land": true,
+        "light_score": 5.4613780459823005
     },
     "474": {
         "lat_min": 43.754376,
@@ -4747,7 +5004,8 @@
         "center_long": -79.497098,
         "center_lat": 43.776571,
         "elevation": 202.0,
-        "land": true
+        "land": true,
+        "light_score": 6.1920643681099214
     },
     "475": {
         "lat_min": 43.754376,
@@ -4757,7 +5015,8 @@
         "center_long": -79.43481,
         "center_lat": 43.776571,
         "elevation": 194.0,
-        "land": true
+        "land": true,
+        "light_score": 2.4258761584200266
     },
     "476": {
         "lat_min": 43.754376,
@@ -4767,7 +5026,8 @@
         "center_long": -79.372521,
         "center_lat": 43.776571,
         "elevation": 155.0,
-        "land": true
+        "land": true,
+        "light_score": 2.3052092368813906
     },
     "477": {
         "lat_min": 43.754376,
@@ -4777,7 +5037,8 @@
         "center_long": -79.310231,
         "center_lat": 43.776571,
         "elevation": 185.0,
-        "land": true
+        "land": true,
+        "light_score": 1.96875369611724
     },
     "478": {
         "lat_min": 43.754376,
@@ -4787,7 +5048,8 @@
         "center_long": -79.247942,
         "center_lat": 43.776571,
         "elevation": 165.0,
-        "land": true
+        "land": true,
+        "light_score": 1.3900871322951496
     },
     "479": {
         "lat_min": 43.754376,
@@ -4797,7 +5059,8 @@
         "center_long": -79.185654,
         "center_lat": 43.776571,
         "elevation": 131.0,
-        "land": true
+        "land": true,
+        "light_score": 0.9639518729307066
     },
     "480": {
         "lat_min": 43.754376,
@@ -4947,7 +5210,8 @@
         "center_long": -80.618301,
         "center_lat": 43.82096,
         "elevation": 429.0,
-        "land": true
+        "land": true,
+        "light_score": 0.04151008801269315
     },
     "495": {
         "lat_min": 43.798765,
@@ -4957,7 +5221,8 @@
         "center_long": -80.556011,
         "center_lat": 43.82096,
         "elevation": 447.0,
-        "land": true
+        "land": true,
+        "light_score": 1.2457218719553815
     },
     "496": {
         "lat_min": 43.798765,
@@ -4967,7 +5232,8 @@
         "center_long": -80.493722,
         "center_lat": 43.82096,
         "elevation": 461.0,
-        "land": true
+        "land": true,
+        "light_score": 0.2004666134669533
     },
     "497": {
         "lat_min": 43.798765,
@@ -4977,7 +5243,8 @@
         "center_long": -80.431433,
         "center_lat": 43.82096,
         "elevation": 468.0,
-        "land": true
+        "land": true,
+        "light_score": 0.05651550998024417
     },
     "498": {
         "lat_min": 43.798765,
@@ -4987,7 +5254,8 @@
         "center_long": -80.369145,
         "center_lat": 43.82096,
         "elevation": 471.0,
-        "land": true
+        "land": true,
+        "light_score": 0.0629699977641155
     },
     "499": {
         "lat_min": 43.798765,
@@ -4997,7 +5265,8 @@
         "center_long": -80.306855,
         "center_lat": 43.82096,
         "elevation": 464.0,
-        "land": true
+        "land": true,
+        "light_score": 0.07251949066393416
     },
     "500": {
         "lat_min": 43.798765,
@@ -5007,7 +5276,8 @@
         "center_long": -80.244566,
         "center_lat": 43.82096,
         "elevation": 476.0,
-        "land": true
+        "land": true,
+        "light_score": 0.08524613840076521
     },
     "501": {
         "lat_min": 43.798765,
@@ -5017,7 +5287,8 @@
         "center_long": -80.182277,
         "center_lat": 43.82096,
         "elevation": 489.0,
-        "land": true
+        "land": true,
+        "light_score": 0.10296934173019606
     },
     "502": {
         "lat_min": 43.798765,
@@ -5027,7 +5298,8 @@
         "center_long": -80.119989,
         "center_lat": 43.82096,
         "elevation": 460.0,
-        "land": true
+        "land": true,
+        "light_score": 0.12976852518096701
     },
     "503": {
         "lat_min": 43.798765,
@@ -5037,7 +5309,8 @@
         "center_long": -80.057699,
         "center_lat": 43.82096,
         "elevation": 412.0,
-        "land": true
+        "land": true,
+        "light_score": 0.1652274554081051
     },
     "504": {
         "lat_min": 43.798765,
@@ -5047,7 +5320,8 @@
         "center_long": -79.99541,
         "center_lat": 43.82096,
         "elevation": 390.0,
-        "land": true
+        "land": true,
+        "light_score": 0.19831367051836926
     },
     "505": {
         "lat_min": 43.798765,
@@ -5057,7 +5331,8 @@
         "center_long": -79.933121,
         "center_lat": 43.82096,
         "elevation": 279.0,
-        "land": true
+        "land": true,
+        "light_score": 0.29358710792615816
     },
     "506": {
         "lat_min": 43.798765,
@@ -5067,7 +5342,8 @@
         "center_long": -79.870833,
         "center_lat": 43.82096,
         "elevation": 297.0,
-        "land": true
+        "land": true,
+        "light_score": 0.33895806748351226
     },
     "507": {
         "lat_min": 43.798765,
@@ -5077,7 +5353,8 @@
         "center_long": -79.808543,
         "center_lat": 43.82096,
         "elevation": 265.0,
-        "land": true
+        "land": true,
+        "light_score": 0.44081746368148944
     },
     "508": {
         "lat_min": 43.798765,
@@ -5087,7 +5364,8 @@
         "center_long": -79.746254,
         "center_lat": 43.82096,
         "elevation": 239.0,
-        "land": true
+        "land": true,
+        "light_score": 0.5450357749331566
     },
     "509": {
         "lat_min": 43.798765,
@@ -5097,7 +5375,8 @@
         "center_long": -79.683965,
         "center_lat": 43.82096,
         "elevation": 214.0,
-        "land": true
+        "land": true,
+        "light_score": 0.6592622163347427
     },
     "510": {
         "lat_min": 43.798765,
@@ -5107,7 +5386,8 @@
         "center_long": -79.621677,
         "center_lat": 43.82096,
         "elevation": 198.0,
-        "land": true
+        "land": true,
+        "light_score": 1.036162685024194
     },
     "511": {
         "lat_min": 43.798765,
@@ -5117,7 +5397,8 @@
         "center_long": -79.559387,
         "center_lat": 43.82096,
         "elevation": 215.0,
-        "land": true
+        "land": true,
+        "light_score": 3.9919832404430307
     },
     "512": {
         "lat_min": 43.798765,
@@ -5127,7 +5408,8 @@
         "center_long": -79.497098,
         "center_lat": 43.82096,
         "elevation": 204.0,
-        "land": true
+        "land": true,
+        "light_score": 4.5826941793043545
     },
     "513": {
         "lat_min": 43.798765,
@@ -5137,7 +5419,8 @@
         "center_long": -79.43481,
         "center_lat": 43.82096,
         "elevation": 175.0,
-        "land": true
+        "land": true,
+        "light_score": 2.229389759369631
     },
     "514": {
         "lat_min": 43.798765,
@@ -5147,7 +5430,8 @@
         "center_long": -79.372521,
         "center_lat": 43.82096,
         "elevation": 172.0,
-        "land": true
+        "land": true,
+        "light_score": 3.419034535538677
     },
     "515": {
         "lat_min": 43.798765,
@@ -5157,7 +5441,8 @@
         "center_long": -79.310231,
         "center_lat": 43.82096,
         "elevation": 193.0,
-        "land": true
+        "land": true,
+        "light_score": 3.52302988436558
     },
     "516": {
         "lat_min": 43.798765,
@@ -5167,7 +5452,8 @@
         "center_long": -79.247942,
         "center_lat": 43.82096,
         "elevation": 180.0,
-        "land": true
+        "land": true,
+        "light_score": 1.1783499089144938
     },
     "517": {
         "lat_min": 43.798765,
@@ -5177,7 +5463,8 @@
         "center_long": -79.185654,
         "center_lat": 43.82096,
         "elevation": 161.0,
-        "land": true
+        "land": true,
+        "light_score": 0.8982389936295488
     },
     "518": {
         "lat_min": 43.798765,
@@ -5187,7 +5474,8 @@
         "center_long": -79.123365,
         "center_lat": 43.82096,
         "elevation": 112.0,
-        "land": true
+        "land": true,
+        "light_score": 4.125919286017666
     },
     "519": {
         "lat_min": 43.798765,
@@ -5197,7 +5485,8 @@
         "center_long": -79.061075,
         "center_lat": 43.82096,
         "elevation": 92.0,
-        "land": true
+        "land": true,
+        "light_score": 6.019335331690569
     },
     "520": {
         "lat_min": 43.798765,
@@ -5327,7 +5616,8 @@
         "center_long": -80.618301,
         "center_lat": 43.865348,
         "elevation": 446.0,
-        "land": true
+        "land": true,
+        "light_score": 0.03847249684545177
     },
     "533": {
         "lat_min": 43.843154,
@@ -5337,7 +5627,8 @@
         "center_long": -80.556011,
         "center_lat": 43.865348,
         "elevation": 464.0,
-        "land": true
+        "land": true,
+        "light_score": 0.09300300872310231
     },
     "534": {
         "lat_min": 43.843154,
@@ -5347,7 +5638,8 @@
         "center_long": -80.493722,
         "center_lat": 43.865348,
         "elevation": 477.0,
-        "land": true
+        "land": true,
+        "light_score": 0.0576031232588546
     },
     "535": {
         "lat_min": 43.843154,
@@ -5357,7 +5649,8 @@
         "center_long": -80.431433,
         "center_lat": 43.865348,
         "elevation": 475.0,
-        "land": true
+        "land": true,
+        "light_score": 0.052270586733390155
     },
     "536": {
         "lat_min": 43.843154,
@@ -5367,7 +5660,8 @@
         "center_long": -80.369145,
         "center_lat": 43.865348,
         "elevation": 481.0,
-        "land": true
+        "land": true,
+        "light_score": 0.058445113743199856
     },
     "537": {
         "lat_min": 43.843154,
@@ -5377,7 +5671,8 @@
         "center_long": -80.306855,
         "center_lat": 43.865348,
         "elevation": 471.0,
-        "land": true
+        "land": true,
+        "light_score": 0.06900998266099645
     },
     "538": {
         "lat_min": 43.843154,
@@ -5387,7 +5682,8 @@
         "center_long": -80.244566,
         "center_lat": 43.865348,
         "elevation": 473.0,
-        "land": true
+        "land": true,
+        "light_score": 0.07888023638205775
     },
     "539": {
         "lat_min": 43.843154,
@@ -5397,7 +5693,8 @@
         "center_long": -80.182277,
         "center_lat": 43.865348,
         "elevation": 486.0,
-        "land": true
+        "land": true,
+        "light_score": 0.09489186376022489
     },
     "540": {
         "lat_min": 43.843154,
@@ -5407,7 +5704,8 @@
         "center_long": -80.119989,
         "center_lat": 43.865348,
         "elevation": 458.0,
-        "land": true
+        "land": true,
+        "light_score": 0.11782393251085892
     },
     "541": {
         "lat_min": 43.843154,
@@ -5417,7 +5715,8 @@
         "center_long": -80.057699,
         "center_lat": 43.865348,
         "elevation": 394.0,
-        "land": true
+        "land": true,
+        "light_score": 0.14070904174528034
     },
     "542": {
         "lat_min": 43.843154,
@@ -5427,7 +5726,8 @@
         "center_long": -79.99541,
         "center_lat": 43.865348,
         "elevation": 435.0,
-        "land": true
+        "land": true,
+        "light_score": 0.16847400648667574
     },
     "543": {
         "lat_min": 43.843154,
@@ -5437,7 +5737,8 @@
         "center_long": -79.933121,
         "center_lat": 43.865348,
         "elevation": 393.0,
-        "land": true
+        "land": true,
+        "light_score": 0.20849265363458908
     },
     "544": {
         "lat_min": 43.843154,
@@ -5447,7 +5748,8 @@
         "center_long": -79.870833,
         "center_lat": 43.865348,
         "elevation": 302.0,
-        "land": true
+        "land": true,
+        "light_score": 1.1359014589765861
     },
     "545": {
         "lat_min": 43.843154,
@@ -5457,7 +5759,8 @@
         "center_long": -79.808543,
         "center_lat": 43.865348,
         "elevation": 308.0,
-        "land": true
+        "land": true,
+        "light_score": 0.32773202452225203
     },
     "546": {
         "lat_min": 43.843154,
@@ -5467,7 +5770,8 @@
         "center_long": -79.746254,
         "center_lat": 43.865348,
         "elevation": 260.0,
-        "land": true
+        "land": true,
+        "light_score": 1.9526623238656127
     },
     "547": {
         "lat_min": 43.843154,
@@ -5477,7 +5781,8 @@
         "center_long": -79.683965,
         "center_lat": 43.865348,
         "elevation": 234.0,
-        "land": true
+        "land": true,
+        "light_score": 0.5058875270361629
     },
     "548": {
         "lat_min": 43.843154,
@@ -5487,7 +5792,8 @@
         "center_long": -79.621677,
         "center_lat": 43.865348,
         "elevation": 224.0,
-        "land": true
+        "land": true,
+        "light_score": 0.6994723792830538
     },
     "549": {
         "lat_min": 43.843154,
@@ -5497,7 +5803,8 @@
         "center_long": -79.559387,
         "center_lat": 43.865348,
         "elevation": 249.0,
-        "land": true
+        "land": true,
+        "light_score": 0.942347327185914
     },
     "550": {
         "lat_min": 43.843154,
@@ -5507,7 +5814,8 @@
         "center_long": -79.497098,
         "center_lat": 43.865348,
         "elevation": 251.0,
-        "land": true
+        "land": true,
+        "light_score": 2.622647548226363
     },
     "551": {
         "lat_min": 43.843154,
@@ -5517,7 +5825,8 @@
         "center_long": -79.43481,
         "center_lat": 43.865348,
         "elevation": 213.0,
-        "land": true
+        "land": true,
+        "light_score": 7.762820712600537
     },
     "552": {
         "lat_min": 43.843154,
@@ -5527,7 +5836,8 @@
         "center_long": -79.372521,
         "center_lat": 43.865348,
         "elevation": 193.0,
-        "land": true
+        "land": true,
+        "light_score": 6.726965202620697
     },
     "553": {
         "lat_min": 43.843154,
@@ -5537,7 +5847,8 @@
         "center_long": -79.310231,
         "center_lat": 43.865348,
         "elevation": 177.0,
-        "land": true
+        "land": true,
+        "light_score": 6.726326817386156
     },
     "554": {
         "lat_min": 43.843154,
@@ -5547,7 +5858,8 @@
         "center_long": -79.247942,
         "center_lat": 43.865348,
         "elevation": 171.0,
-        "land": true
+        "land": true,
+        "light_score": 1.1217901390729699
     },
     "555": {
         "lat_min": 43.843154,
@@ -5557,7 +5869,8 @@
         "center_long": -79.185654,
         "center_lat": 43.865348,
         "elevation": 190.0,
-        "land": true
+        "land": true,
+        "light_score": 0.6859168091228229
     },
     "556": {
         "lat_min": 43.843154,
@@ -5567,7 +5880,8 @@
         "center_long": -79.123365,
         "center_lat": 43.865348,
         "elevation": 166.0,
-        "land": true
+        "land": true,
+        "light_score": 2.646221958384063
     },
     "557": {
         "lat_min": 43.843154,
@@ -5577,7 +5891,8 @@
         "center_long": -79.061075,
         "center_lat": 43.865348,
         "elevation": 99.0,
-        "land": true
+        "land": true,
+        "light_score": 5.603222527466207
     },
     "558": {
         "lat_min": 43.843154,
@@ -5587,7 +5902,8 @@
         "center_long": -78.998786,
         "center_lat": 43.865348,
         "elevation": 92.0,
-        "land": true
+        "land": true,
+        "light_score": 6.760587779806574
     },
     "559": {
         "lat_min": 43.843154,
@@ -5597,7 +5913,8 @@
         "center_long": -78.936498,
         "center_lat": 43.865348,
         "elevation": 86.0,
-        "land": true
+        "land": true,
+        "light_score": 7.019477121659762
     },
     "560": {
         "lat_min": 43.843154,
@@ -5607,7 +5924,8 @@
         "center_long": -78.874209,
         "center_lat": 43.865348,
         "elevation": 102.0,
-        "land": true
+        "land": true,
+        "light_score": 4.087382588893261
     },
     "561": {
         "lat_min": 43.843154,
@@ -5707,7 +6025,8 @@
         "center_long": -80.618301,
         "center_lat": 43.909738,
         "elevation": 454.0,
-        "land": true
+        "land": true,
+        "light_score": 0.03517485206719486
     },
     "571": {
         "lat_min": 43.887543,
@@ -5717,7 +6036,8 @@
         "center_long": -80.556011,
         "center_lat": 43.909738,
         "elevation": 466.0,
-        "land": true
+        "land": true,
+        "light_score": 0.03930973190065978
     },
     "572": {
         "lat_min": 43.887543,
@@ -5727,7 +6047,8 @@
         "center_long": -80.493722,
         "center_lat": 43.909738,
         "elevation": 482.0,
-        "land": true
+        "land": true,
+        "light_score": 0.04342672987108401
     },
     "573": {
         "lat_min": 43.887543,
@@ -5737,7 +6058,8 @@
         "center_long": -80.431433,
         "center_lat": 43.909738,
         "elevation": 486.0,
-        "land": true
+        "land": true,
+        "light_score": 0.047981525955971015
     },
     "574": {
         "lat_min": 43.887543,
@@ -5747,7 +6069,8 @@
         "center_long": -80.369145,
         "center_lat": 43.909738,
         "elevation": 490.0,
-        "land": true
+        "land": true,
+        "light_score": 0.05447354388609911
     },
     "575": {
         "lat_min": 43.887543,
@@ -5757,7 +6080,8 @@
         "center_long": -80.306855,
         "center_lat": 43.909738,
         "elevation": 463.0,
-        "land": true
+        "land": true,
+        "light_score": 0.5067271220357388
     },
     "576": {
         "lat_min": 43.887543,
@@ -5767,7 +6091,8 @@
         "center_long": -80.244566,
         "center_lat": 43.909738,
         "elevation": 477.0,
-        "land": true
+        "land": true,
+        "light_score": 0.07289328771626974
     },
     "577": {
         "lat_min": 43.887543,
@@ -5777,7 +6102,8 @@
         "center_long": -80.182277,
         "center_lat": 43.909738,
         "elevation": 482.0,
-        "land": true
+        "land": true,
+        "light_score": 0.08912302920751619
     },
     "578": {
         "lat_min": 43.887543,
@@ -5787,7 +6113,8 @@
         "center_long": -80.119989,
         "center_lat": 43.909738,
         "elevation": 465.0,
-        "land": true
+        "land": true,
+        "light_score": 1.180008555237163
     },
     "579": {
         "lat_min": 43.887543,
@@ -5797,7 +6124,8 @@
         "center_long": -80.057699,
         "center_lat": 43.909738,
         "elevation": 411.0,
-        "land": true
+        "land": true,
+        "light_score": 0.3289169008133916
     },
     "580": {
         "lat_min": 43.887543,
@@ -5807,7 +6135,8 @@
         "center_long": -79.99541,
         "center_lat": 43.909738,
         "elevation": 461.0,
-        "land": true
+        "land": true,
+        "light_score": 0.14532609877116123
     },
     "581": {
         "lat_min": 43.887543,
@@ -5817,7 +6146,8 @@
         "center_long": -79.933121,
         "center_lat": 43.909738,
         "elevation": 443.0,
-        "land": true
+        "land": true,
+        "light_score": 0.1729000771524136
     },
     "582": {
         "lat_min": 43.887543,
@@ -5827,7 +6157,8 @@
         "center_long": -79.870833,
         "center_lat": 43.909738,
         "elevation": 337.0,
-        "land": true
+        "land": true,
+        "light_score": 0.20953637401685257
     },
     "583": {
         "lat_min": 43.887543,
@@ -5837,7 +6168,8 @@
         "center_long": -79.808543,
         "center_lat": 43.909738,
         "elevation": 259.0,
-        "land": true
+        "land": true,
+        "light_score": 0.2549585725565349
     },
     "584": {
         "lat_min": 43.887543,
@@ -5847,7 +6179,8 @@
         "center_long": -79.746254,
         "center_lat": 43.909738,
         "elevation": 255.0,
-        "land": true
+        "land": true,
+        "light_score": 0.4842723009151569
     },
     "585": {
         "lat_min": 43.887543,
@@ -5857,7 +6190,8 @@
         "center_long": -79.683965,
         "center_lat": 43.909738,
         "elevation": 270.0,
-        "land": true
+        "land": true,
+        "light_score": 0.4151819858296979
     },
     "586": {
         "lat_min": 43.887543,
@@ -5867,7 +6201,8 @@
         "center_long": -79.621677,
         "center_lat": 43.909738,
         "elevation": 240.0,
-        "land": true
+        "land": true,
+        "light_score": 0.4907105081302588
     },
     "587": {
         "lat_min": 43.887543,
@@ -5877,7 +6212,8 @@
         "center_long": -79.559387,
         "center_lat": 43.909738,
         "elevation": 275.0,
-        "land": true
+        "land": true,
+        "light_score": 0.7073609810595081
     },
     "588": {
         "lat_min": 43.887543,
@@ -5887,7 +6223,8 @@
         "center_long": -79.497098,
         "center_lat": 43.909738,
         "elevation": 318.0,
-        "land": true
+        "land": true,
+        "light_score": 1.8493178185526966
     },
     "589": {
         "lat_min": 43.887543,
@@ -5897,7 +6234,8 @@
         "center_long": -79.43481,
         "center_lat": 43.909738,
         "elevation": 263.0,
-        "land": true
+        "land": true,
+        "light_score": 4.347385844054381
     },
     "590": {
         "lat_min": 43.887543,
@@ -5907,7 +6245,8 @@
         "center_long": -79.372521,
         "center_lat": 43.909738,
         "elevation": 241.0,
-        "land": true
+        "land": true,
+        "light_score": 1.9640916769053782
     },
     "591": {
         "lat_min": 43.887543,
@@ -5917,7 +6256,8 @@
         "center_long": -79.310231,
         "center_lat": 43.909738,
         "elevation": 215.0,
-        "land": true
+        "land": true,
+        "light_score": 1.4073289163854672
     },
     "592": {
         "lat_min": 43.887543,
@@ -5927,7 +6267,8 @@
         "center_long": -79.247942,
         "center_lat": 43.909738,
         "elevation": 212.0,
-        "land": true
+        "land": true,
+        "light_score": 0.638463056070529
     },
     "593": {
         "lat_min": 43.887543,
@@ -5937,7 +6278,8 @@
         "center_long": -79.185654,
         "center_lat": 43.909738,
         "elevation": 195.0,
-        "land": true
+        "land": true,
+        "light_score": 0.4573313409154861
     },
     "594": {
         "lat_min": 43.887543,
@@ -5947,7 +6289,8 @@
         "center_long": -79.123365,
         "center_lat": 43.909738,
         "elevation": 208.0,
-        "land": true
+        "land": true,
+        "light_score": 0.4510083313550005
     },
     "595": {
         "lat_min": 43.887543,
@@ -5957,7 +6300,8 @@
         "center_long": -79.061075,
         "center_lat": 43.909738,
         "elevation": 170.0,
-        "land": true
+        "land": true,
+        "light_score": 0.6627480824042769
     },
     "596": {
         "lat_min": 43.887543,
@@ -5967,7 +6311,8 @@
         "center_long": -78.998786,
         "center_lat": 43.909738,
         "elevation": 119.0,
-        "land": true
+        "land": true,
+        "light_score": 1.603151166954984
     },
     "597": {
         "lat_min": 43.887543,
@@ -5977,7 +6322,8 @@
         "center_long": -78.936498,
         "center_lat": 43.909738,
         "elevation": 120.0,
-        "land": true
+        "land": true,
+        "light_score": 4.311575203233481
     },
     "598": {
         "lat_min": 43.887543,
@@ -5987,7 +6333,8 @@
         "center_long": -78.874209,
         "center_lat": 43.909738,
         "elevation": 122.0,
-        "land": true
+        "land": true,
+        "light_score": 7.241487409777031
     },
     "599": {
         "lat_min": 43.887543,
@@ -5997,7 +6344,8 @@
         "center_long": -78.811919,
         "center_lat": 43.909738,
         "elevation": 128.0,
-        "land": true
+        "land": true,
+        "light_score": 2.8074872044522796
     },
     "600": {
         "lat_min": 43.887543,
@@ -6007,7 +6355,8 @@
         "center_long": -78.74963,
         "center_lat": 43.909738,
         "elevation": 136.0,
-        "land": true
+        "land": true,
+        "light_score": 1.0924080530631632
     },
     "601": {
         "lat_min": 43.887543,
@@ -6017,7 +6366,8 @@
         "center_long": -78.687342,
         "center_lat": 43.909738,
         "elevation": 102.0,
-        "land": true
+        "land": true,
+        "light_score": 4.105884575254734
     },
     "602": {
         "lat_min": 43.887543,
@@ -6027,7 +6377,8 @@
         "center_long": -78.625053,
         "center_lat": 43.909738,
         "elevation": 110.0,
-        "land": true
+        "land": true,
+        "light_score": 0.43760924266672463
     },
     "603": {
         "lat_min": 43.887543,
@@ -6037,7 +6388,8 @@
         "center_long": -78.562763,
         "center_lat": 43.909738,
         "elevation": 115.0,
-        "land": true
+        "land": true,
+        "light_score": 0.9659010881193427
     },
     "604": {
         "lat_min": 43.887543,
@@ -6047,7 +6399,8 @@
         "center_long": -78.500474,
         "center_lat": 43.909738,
         "elevation": 131.0,
-        "land": true
+        "land": true,
+        "light_score": 0.06704572341599165
     },
     "605": {
         "lat_min": 43.887543,
@@ -6087,7 +6440,8 @@
         "center_long": -80.618301,
         "center_lat": 43.954127,
         "elevation": 464.0,
-        "land": true
+        "land": true,
+        "light_score": 0.03342250148880629
     },
     "609": {
         "lat_min": 43.931932,
@@ -6097,7 +6451,8 @@
         "center_long": -80.556011,
         "center_lat": 43.954127,
         "elevation": 484.0,
-        "land": true
+        "land": true,
+        "light_score": 0.03589980618537753
     },
     "610": {
         "lat_min": 43.931932,
@@ -6107,7 +6462,8 @@
         "center_long": -80.493722,
         "center_lat": 43.954127,
         "elevation": 498.0,
-        "land": true
+        "land": true,
+        "light_score": 0.03970715377074965
     },
     "611": {
         "lat_min": 43.931932,
@@ -6117,7 +6473,8 @@
         "center_long": -80.431433,
         "center_lat": 43.954127,
         "elevation": 480.0,
-        "land": true
+        "land": true,
+        "light_score": 0.044415991914412034
     },
     "612": {
         "lat_min": 43.931932,
@@ -6127,7 +6484,8 @@
         "center_long": -80.369145,
         "center_lat": 43.954127,
         "elevation": 481.0,
-        "land": true
+        "land": true,
+        "light_score": 0.050286751452390324
     },
     "613": {
         "lat_min": 43.931932,
@@ -6137,7 +6495,8 @@
         "center_long": -80.306855,
         "center_lat": 43.954127,
         "elevation": 484.0,
-        "land": true
+        "land": true,
+        "light_score": 0.05763304275192062
     },
     "614": {
         "lat_min": 43.931932,
@@ -6147,7 +6506,8 @@
         "center_long": -80.244566,
         "center_lat": 43.954127,
         "elevation": 493.0,
-        "land": true
+        "land": true,
+        "light_score": 0.06691903924928519
     },
     "615": {
         "lat_min": 43.931932,
@@ -6157,7 +6517,8 @@
         "center_long": -80.182277,
         "center_lat": 43.954127,
         "elevation": 492.0,
-        "land": true
+        "land": true,
+        "light_score": 0.08033849915169988
     },
     "616": {
         "lat_min": 43.931932,
@@ -6167,7 +6528,8 @@
         "center_long": -80.119989,
         "center_lat": 43.954127,
         "elevation": 445.0,
-        "land": true
+        "land": true,
+        "light_score": 0.5105970185117431
     },
     "617": {
         "lat_min": 43.931932,
@@ -6177,7 +6539,8 @@
         "center_long": -80.057699,
         "center_lat": 43.954127,
         "elevation": 432.0,
-        "land": true
+        "land": true,
+        "light_score": 0.12445471904683048
     },
     "618": {
         "lat_min": 43.931932,
@@ -6187,7 +6550,8 @@
         "center_long": -79.99541,
         "center_lat": 43.954127,
         "elevation": 445.0,
-        "land": true
+        "land": true,
+        "light_score": 0.12488165146247403
     },
     "619": {
         "lat_min": 43.931932,
@@ -6197,7 +6561,8 @@
         "center_long": -79.933121,
         "center_lat": 43.954127,
         "elevation": 334.0,
-        "land": true
+        "land": true,
+        "light_score": 0.1456833649989722
     },
     "620": {
         "lat_min": 43.931932,
@@ -6207,7 +6572,8 @@
         "center_long": -79.870833,
         "center_lat": 43.954127,
         "elevation": 289.0,
-        "land": true
+        "land": true,
+        "light_score": 0.20320998831653503
     },
     "621": {
         "lat_min": 43.931932,
@@ -6217,7 +6583,8 @@
         "center_long": -79.808543,
         "center_lat": 43.954127,
         "elevation": 306.0,
-        "land": true
+        "land": true,
+        "light_score": 0.3107080245136374
     },
     "622": {
         "lat_min": 43.931932,
@@ -6227,7 +6594,8 @@
         "center_long": -79.746254,
         "center_lat": 43.954127,
         "elevation": 298.0,
-        "land": true
+        "land": true,
+        "light_score": 0.23996230828112697
     },
     "623": {
         "lat_min": 43.931932,
@@ -6237,7 +6605,8 @@
         "center_long": -79.683965,
         "center_lat": 43.954127,
         "elevation": 308.0,
-        "land": true
+        "land": true,
+        "light_score": 0.2798460452708289
     },
     "624": {
         "lat_min": 43.931932,
@@ -6247,7 +6616,8 @@
         "center_long": -79.621677,
         "center_lat": 43.954127,
         "elevation": 333.0,
-        "land": true
+        "land": true,
+        "light_score": 0.32970053470252464
     },
     "625": {
         "lat_min": 43.931932,
@@ -6257,7 +6627,8 @@
         "center_long": -79.559387,
         "center_lat": 43.954127,
         "elevation": 316.0,
-        "land": true
+        "land": true,
+        "light_score": 0.46792527980288573
     },
     "626": {
         "lat_min": 43.931932,
@@ -6267,7 +6638,8 @@
         "center_long": -79.497098,
         "center_lat": 43.954127,
         "elevation": 299.0,
-        "land": true
+        "land": true,
+        "light_score": 0.6384813806298102
     },
     "627": {
         "lat_min": 43.931932,
@@ -6277,7 +6649,8 @@
         "center_long": -79.43481,
         "center_lat": 43.954127,
         "elevation": 301.0,
-        "land": true
+        "land": true,
+        "light_score": 0.6363494808587797
     },
     "628": {
         "lat_min": 43.931932,
@@ -6287,7 +6660,8 @@
         "center_long": -79.372521,
         "center_lat": 43.954127,
         "elevation": 265.0,
-        "land": true
+        "land": true,
+        "light_score": 0.5540861997279825
     },
     "629": {
         "lat_min": 43.931932,
@@ -6297,7 +6671,8 @@
         "center_long": -79.310231,
         "center_lat": 43.954127,
         "elevation": 244.0,
-        "land": true
+        "land": true,
+        "light_score": 0.49777509551800897
     },
     "630": {
         "lat_min": 43.931932,
@@ -6307,7 +6682,8 @@
         "center_long": -79.247942,
         "center_lat": 43.954127,
         "elevation": 255.0,
-        "land": true
+        "land": true,
+        "light_score": 1.682313677810453
     },
     "631": {
         "lat_min": 43.931932,
@@ -6317,7 +6693,8 @@
         "center_long": -79.185654,
         "center_lat": 43.954127,
         "elevation": 237.0,
-        "land": true
+        "land": true,
+        "light_score": 0.35134043168539864
     },
     "632": {
         "lat_min": 43.931932,
@@ -6327,7 +6704,8 @@
         "center_long": -79.123365,
         "center_lat": 43.954127,
         "elevation": 253.0,
-        "land": true
+        "land": true,
+        "light_score": 0.4375712555328551
     },
     "633": {
         "lat_min": 43.931932,
@@ -6337,7 +6715,8 @@
         "center_long": -79.061075,
         "center_lat": 43.954127,
         "elevation": 186.0,
-        "land": true
+        "land": true,
+        "light_score": 0.2635245731009327
     },
     "634": {
         "lat_min": 43.931932,
@@ -6347,7 +6726,8 @@
         "center_long": -78.998786,
         "center_lat": 43.954127,
         "elevation": 176.0,
-        "land": true
+        "land": true,
+        "light_score": 0.2812017261420509
     },
     "635": {
         "lat_min": 43.931932,
@@ -6357,7 +6737,8 @@
         "center_long": -78.936498,
         "center_lat": 43.954127,
         "elevation": 169.0,
-        "land": true
+        "land": true,
+        "light_score": 0.4160290346117321
     },
     "636": {
         "lat_min": 43.931932,
@@ -6367,7 +6748,8 @@
         "center_long": -78.874209,
         "center_lat": 43.954127,
         "elevation": 159.0,
-        "land": true
+        "land": true,
+        "light_score": 0.7951495125060487
     },
     "637": {
         "lat_min": 43.931932,
@@ -6377,7 +6759,8 @@
         "center_long": -78.811919,
         "center_lat": 43.954127,
         "elevation": 184.0,
-        "land": true
+        "land": true,
+        "light_score": 0.41198049930914243
     },
     "638": {
         "lat_min": 43.931932,
@@ -6387,7 +6770,8 @@
         "center_long": -78.74963,
         "center_lat": 43.954127,
         "elevation": 157.0,
-        "land": true
+        "land": true,
+        "light_score": 0.3404245593590395
     },
     "639": {
         "lat_min": 43.931932,
@@ -6397,7 +6781,8 @@
         "center_long": -78.687342,
         "center_lat": 43.954127,
         "elevation": 145.0,
-        "land": true
+        "land": true,
+        "light_score": 0.13606352426452192
     },
     "640": {
         "lat_min": 43.931932,
@@ -6407,7 +6792,8 @@
         "center_long": -78.625053,
         "center_lat": 43.954127,
         "elevation": 127.0,
-        "land": true
+        "land": true,
+        "light_score": 0.17264903335602672
     },
     "641": {
         "lat_min": 43.931932,
@@ -6417,7 +6803,8 @@
         "center_long": -78.562763,
         "center_lat": 43.954127,
         "elevation": 157.0,
-        "land": true
+        "land": true,
+        "light_score": 0.0909433309016632
     },
     "642": {
         "lat_min": 43.931932,
@@ -6427,7 +6814,8 @@
         "center_long": -78.500474,
         "center_lat": 43.954127,
         "elevation": 162.0,
-        "land": true
+        "land": true,
+        "light_score": 0.2948329807454074
     },
     "643": {
         "lat_min": 43.931932,
@@ -6437,7 +6825,8 @@
         "center_long": -78.438186,
         "center_lat": 43.954127,
         "elevation": 176.0,
-        "land": true
+        "land": true,
+        "light_score": 0.04648260650473298
     },
     "644": {
         "lat_min": 43.931932,
@@ -6447,7 +6836,8 @@
         "center_long": -78.375897,
         "center_lat": 43.954127,
         "elevation": 106.0,
-        "land": true
+        "land": true,
+        "light_score": 0.04362522326582142
     },
     "645": {
         "lat_min": 43.931932,
@@ -6457,7 +6847,8 @@
         "center_long": -78.313607,
         "center_lat": 43.954127,
         "elevation": 137.0,
-        "land": true
+        "land": true,
+        "light_score": 1.74516316648835
     },
     "646": {
         "lat_min": 43.976321,
@@ -6467,7 +6858,8 @@
         "center_long": -80.618301,
         "center_lat": 43.998515,
         "elevation": 465.0,
-        "land": true
+        "land": true,
+        "light_score": 0.03156391464253217
     },
     "647": {
         "lat_min": 43.976321,
@@ -6477,7 +6869,8 @@
         "center_long": -80.556011,
         "center_lat": 43.998515,
         "elevation": 475.0,
-        "land": true
+        "land": true,
+        "light_score": 0.0335279349321742
     },
     "648": {
         "lat_min": 43.976321,
@@ -6487,7 +6880,8 @@
         "center_long": -80.493722,
         "center_lat": 43.998515,
         "elevation": 486.0,
-        "land": true
+        "land": true,
+        "light_score": 0.03695770955245748
     },
     "649": {
         "lat_min": 43.976321,
@@ -6497,7 +6891,8 @@
         "center_long": -80.431433,
         "center_lat": 43.998515,
         "elevation": 488.0,
-        "land": true
+        "land": true,
+        "light_score": 0.04130554252562934
     },
     "650": {
         "lat_min": 43.976321,
@@ -6507,7 +6902,8 @@
         "center_long": -80.369145,
         "center_lat": 43.998515,
         "elevation": 477.0,
-        "land": true
+        "land": true,
+        "light_score": 0.046676997908104166
     },
     "651": {
         "lat_min": 43.976321,
@@ -6517,7 +6913,8 @@
         "center_long": -80.306855,
         "center_lat": 43.998515,
         "elevation": 485.0,
-        "land": true
+        "land": true,
+        "light_score": 0.053415749999751225
     },
     "652": {
         "lat_min": 43.976321,
@@ -6527,7 +6924,8 @@
         "center_long": -80.244566,
         "center_lat": 43.998515,
         "elevation": 486.0,
-        "land": true
+        "land": true,
+        "light_score": 0.06194361300910651
     },
     "653": {
         "lat_min": 43.976321,
@@ -6537,7 +6935,8 @@
         "center_long": -80.182277,
         "center_lat": 43.998515,
         "elevation": 486.0,
-        "land": true
+        "land": true,
+        "light_score": 0.07183872761140803
     },
     "654": {
         "lat_min": 43.976321,
@@ -6547,7 +6946,8 @@
         "center_long": -80.119989,
         "center_lat": 43.998515,
         "elevation": 481.0,
-        "land": true
+        "land": true,
+        "light_score": 0.08298765637044381
     },
     "655": {
         "lat_min": 43.976321,
@@ -6557,7 +6957,8 @@
         "center_long": -80.057699,
         "center_lat": 43.998515,
         "elevation": 395.0,
-        "land": true
+        "land": true,
+        "light_score": 0.09421100601387876
     },
     "656": {
         "lat_min": 43.976321,
@@ -6567,7 +6968,8 @@
         "center_long": -79.99541,
         "center_lat": 43.998515,
         "elevation": 334.0,
-        "land": true
+        "land": true,
+        "light_score": 0.10725880787909975
     },
     "657": {
         "lat_min": 43.976321,
@@ -6577,7 +6979,8 @@
         "center_long": -79.933121,
         "center_lat": 43.998515,
         "elevation": 327.0,
-        "land": true
+        "land": true,
+        "light_score": 0.1244526874436922
     },
     "658": {
         "lat_min": 43.976321,
@@ -6587,7 +6990,8 @@
         "center_long": -79.870833,
         "center_lat": 43.998515,
         "elevation": 278.0,
-        "land": true
+        "land": true,
+        "light_score": 0.14961334030665566
     },
     "659": {
         "lat_min": 43.976321,
@@ -6597,7 +7001,8 @@
         "center_long": -79.808543,
         "center_lat": 43.998515,
         "elevation": 273.0,
-        "land": true
+        "land": true,
+        "light_score": 0.7064145722097079
     },
     "660": {
         "lat_min": 43.976321,
@@ -6607,7 +7012,8 @@
         "center_long": -79.746254,
         "center_lat": 43.998515,
         "elevation": 290.0,
-        "land": true
+        "land": true,
+        "light_score": 0.20038956828257548
     },
     "661": {
         "lat_min": 43.976321,
@@ -6617,7 +7023,8 @@
         "center_long": -79.683965,
         "center_lat": 43.998515,
         "elevation": 238.0,
-        "land": true
+        "land": true,
+        "light_score": 1.253403324782788
     },
     "662": {
         "lat_min": 43.976321,
@@ -6627,7 +7034,8 @@
         "center_long": -79.621677,
         "center_lat": 43.998515,
         "elevation": 241.0,
-        "land": true
+        "land": true,
+        "light_score": 0.2572052784827424
     },
     "663": {
         "lat_min": 43.976321,
@@ -6637,7 +7045,8 @@
         "center_long": -79.559387,
         "center_lat": 43.998515,
         "elevation": 279.0,
-        "land": true
+        "land": true,
+        "light_score": 0.7580117478865024
     },
     "664": {
         "lat_min": 43.976321,
@@ -6647,7 +7056,8 @@
         "center_long": -79.497098,
         "center_lat": 43.998515,
         "elevation": 309.0,
-        "land": true
+        "land": true,
+        "light_score": 1.4436936038289359
     },
     "665": {
         "lat_min": 43.976321,
@@ -6657,7 +7067,8 @@
         "center_long": -79.43481,
         "center_lat": 43.998515,
         "elevation": 271.0,
-        "land": true
+        "land": true,
+        "light_score": 1.3239275126185395
     },
     "666": {
         "lat_min": 43.976321,
@@ -6667,7 +7078,8 @@
         "center_long": -79.372521,
         "center_lat": 43.998515,
         "elevation": 319.0,
-        "land": true
+        "land": true,
+        "light_score": 0.38296289441380815
     },
     "667": {
         "lat_min": 43.976321,
@@ -6677,7 +7089,8 @@
         "center_long": -79.310231,
         "center_lat": 43.998515,
         "elevation": 332.0,
-        "land": true
+        "land": true,
+        "light_score": 0.33360627532264997
     },
     "668": {
         "lat_min": 43.976321,
@@ -6687,7 +7100,8 @@
         "center_long": -79.247942,
         "center_lat": 43.998515,
         "elevation": 309.0,
-        "land": true
+        "land": true,
+        "light_score": 0.6686966867167913
     },
     "669": {
         "lat_min": 43.976321,
@@ -6697,7 +7111,8 @@
         "center_long": -79.185654,
         "center_lat": 43.998515,
         "elevation": 299.0,
-        "land": true
+        "land": true,
+        "light_score": 0.263482272842542
     },
     "670": {
         "lat_min": 43.976321,
@@ -6707,7 +7122,8 @@
         "center_long": -79.123365,
         "center_lat": 43.998515,
         "elevation": 313.0,
-        "land": true
+        "land": true,
+        "light_score": 0.24203190507757974
     },
     "671": {
         "lat_min": 43.976321,
@@ -6717,7 +7133,8 @@
         "center_long": -79.061075,
         "center_lat": 43.998515,
         "elevation": 270.0,
-        "land": true
+        "land": true,
+        "light_score": 0.1991931352299658
     },
     "672": {
         "lat_min": 43.976321,
@@ -6727,7 +7144,8 @@
         "center_long": -78.998786,
         "center_lat": 43.998515,
         "elevation": 247.0,
-        "land": true
+        "land": true,
+        "light_score": 0.18352797983402933
     },
     "673": {
         "lat_min": 43.976321,
@@ -6737,7 +7155,8 @@
         "center_long": -78.936498,
         "center_lat": 43.998515,
         "elevation": 226.0,
-        "land": true
+        "land": true,
+        "light_score": 0.17306018926388994
     },
     "674": {
         "lat_min": 43.976321,
@@ -6747,7 +7166,8 @@
         "center_long": -78.874209,
         "center_lat": 43.998515,
         "elevation": 229.0,
-        "land": true
+        "land": true,
+        "light_score": 0.16134360826174976
     },
     "675": {
         "lat_min": 43.976321,
@@ -6757,7 +7177,8 @@
         "center_long": -78.811919,
         "center_lat": 43.998515,
         "elevation": 260.0,
-        "land": true
+        "land": true,
+        "light_score": 0.14121014718865685
     },
     "676": {
         "lat_min": 43.976321,
@@ -6767,7 +7188,8 @@
         "center_long": -78.74963,
         "center_lat": 43.998515,
         "elevation": 194.0,
-        "land": true
+        "land": true,
+        "light_score": 0.2730293917098467
     },
     "677": {
         "lat_min": 43.976321,
@@ -6777,7 +7199,8 @@
         "center_long": -78.687342,
         "center_lat": 43.998515,
         "elevation": 196.0,
-        "land": true
+        "land": true,
+        "light_score": 0.1571671117244349
     },
     "678": {
         "lat_min": 43.976321,
@@ -6787,7 +7210,8 @@
         "center_long": -78.625053,
         "center_lat": 43.998515,
         "elevation": 209.0,
-        "land": true
+        "land": true,
+        "light_score": 0.11172045842017149
     },
     "679": {
         "lat_min": 43.976321,
@@ -6797,7 +7221,8 @@
         "center_long": -78.562763,
         "center_lat": 43.998515,
         "elevation": 273.0,
-        "land": true
+        "land": true,
+        "light_score": 0.06059113175676926
     },
     "680": {
         "lat_min": 43.976321,
@@ -6807,7 +7232,8 @@
         "center_long": -78.500474,
         "center_lat": 43.998515,
         "elevation": 184.0,
-        "land": true
+        "land": true,
+        "light_score": 0.05059180750748286
     },
     "681": {
         "lat_min": 43.976321,
@@ -6817,7 +7243,8 @@
         "center_long": -78.438186,
         "center_lat": 43.998515,
         "elevation": 172.0,
-        "land": true
+        "land": true,
+        "light_score": 0.04347751640520947
     },
     "682": {
         "lat_min": 43.976321,
@@ -6827,7 +7254,8 @@
         "center_long": -78.375897,
         "center_lat": 43.998515,
         "elevation": 131.0,
-        "land": true
+        "land": true,
+        "light_score": 0.03968722500829518
     },
     "683": {
         "lat_min": 43.976321,
@@ -6837,7 +7265,8 @@
         "center_long": -78.313607,
         "center_lat": 43.998515,
         "elevation": 113.0,
-        "land": true
+        "land": true,
+        "light_score": 0.04238132561128478
     },
     "684": {
         "lat_min": 44.02071,
@@ -6847,7 +7276,8 @@
         "center_long": -80.618301,
         "center_lat": 44.042905,
         "elevation": 474.0,
-        "land": true
+        "land": true,
+        "light_score": 0.029096868577785543
     },
     "685": {
         "lat_min": 44.02071,
@@ -6857,7 +7287,8 @@
         "center_long": -80.556011,
         "center_lat": 44.042905,
         "elevation": 476.0,
-        "land": true
+        "land": true,
+        "light_score": 0.03133528495089403
     },
     "686": {
         "lat_min": 44.02071,
@@ -6867,7 +7298,8 @@
         "center_long": -80.493722,
         "center_lat": 44.042905,
         "elevation": 499.0,
-        "land": true
+        "land": true,
+        "light_score": 0.03449834134790437
     },
     "687": {
         "lat_min": 44.02071,
@@ -6877,7 +7309,8 @@
         "center_long": -80.431433,
         "center_lat": 44.042905,
         "elevation": 491.0,
-        "land": true
+        "land": true,
+        "light_score": 0.03845319980874561
     },
     "688": {
         "lat_min": 44.02071,
@@ -6887,7 +7320,8 @@
         "center_long": -80.369145,
         "center_lat": 44.042905,
         "elevation": 481.0,
-        "land": true
+        "land": true,
+        "light_score": 0.043380623321129755
     },
     "689": {
         "lat_min": 44.02071,
@@ -6897,7 +7331,8 @@
         "center_long": -80.306855,
         "center_lat": 44.042905,
         "elevation": 490.0,
-        "land": true
+        "land": true,
+        "light_score": 0.05009430697523714
     },
     "690": {
         "lat_min": 44.02071,
@@ -6907,7 +7342,8 @@
         "center_long": -80.244566,
         "center_lat": 44.042905,
         "elevation": 490.0,
-        "land": true
+        "land": true,
+        "light_score": 0.06707257128884744
     },
     "691": {
         "lat_min": 44.02071,
@@ -6917,7 +7353,8 @@
         "center_long": -80.182277,
         "center_lat": 44.042905,
         "elevation": 486.0,
-        "land": true
+        "land": true,
+        "light_score": 0.10474850694606766
     },
     "692": {
         "lat_min": 44.02071,
@@ -6927,7 +7364,8 @@
         "center_long": -80.119989,
         "center_lat": 44.042905,
         "elevation": 475.0,
-        "land": true
+        "land": true,
+        "light_score": 0.07404465550656848
     },
     "693": {
         "lat_min": 44.02071,
@@ -6937,7 +7375,8 @@
         "center_long": -80.057699,
         "center_lat": 44.042905,
         "elevation": 428.0,
-        "land": true
+        "land": true,
+        "light_score": 0.08199145440177807
     },
     "694": {
         "lat_min": 44.02071,
@@ -6947,7 +7386,8 @@
         "center_long": -79.99541,
         "center_lat": 44.042905,
         "elevation": 334.0,
-        "land": true
+        "land": true,
+        "light_score": 0.09317306758991471
     },
     "695": {
         "lat_min": 44.02071,
@@ -6957,7 +7397,8 @@
         "center_long": -79.933121,
         "center_lat": 44.042905,
         "elevation": 256.0,
-        "land": true
+        "land": true,
+        "light_score": 0.10744551505667381
     },
     "696": {
         "lat_min": 44.02071,
@@ -6967,7 +7408,8 @@
         "center_long": -79.870833,
         "center_lat": 44.042905,
         "elevation": 243.0,
-        "land": true
+        "land": true,
+        "light_score": 0.13025441889256337
     },
     "697": {
         "lat_min": 44.02071,
@@ -6977,7 +7419,8 @@
         "center_long": -79.808543,
         "center_lat": 44.042905,
         "elevation": 234.0,
-        "land": true
+        "land": true,
+        "light_score": 1.0456451164026141
     },
     "698": {
         "lat_min": 44.02071,
@@ -6987,7 +7430,8 @@
         "center_long": -79.746254,
         "center_lat": 44.042905,
         "elevation": 257.0,
-        "land": true
+        "land": true,
+        "light_score": 0.17978512563629115
     },
     "699": {
         "lat_min": 44.02071,
@@ -6997,7 +7441,8 @@
         "center_long": -79.683965,
         "center_lat": 44.042905,
         "elevation": 240.0,
-        "land": true
+        "land": true,
+        "light_score": 0.1802166968678964
     },
     "700": {
         "lat_min": 44.02071,
@@ -7007,7 +7452,8 @@
         "center_long": -79.621677,
         "center_lat": 44.042905,
         "elevation": 217.0,
-        "land": true
+        "land": true,
+        "light_score": 0.20677175402377834
     },
     "701": {
         "lat_min": 44.02071,
@@ -7017,7 +7463,8 @@
         "center_long": -79.559387,
         "center_lat": 44.042905,
         "elevation": 238.0,
-        "land": true
+        "land": true,
+        "light_score": 0.3789773069640543
     },
     "702": {
         "lat_min": 44.02071,
@@ -7027,7 +7474,8 @@
         "center_long": -79.497098,
         "center_lat": 44.042905,
         "elevation": 286.0,
-        "land": true
+        "land": true,
+        "light_score": 3.791623310531571
     },
     "703": {
         "lat_min": 44.02071,
@@ -7037,7 +7485,8 @@
         "center_long": -79.43481,
         "center_lat": 44.042905,
         "elevation": 266.0,
-        "land": true
+        "land": true,
+        "light_score": 4.712067513581963
     },
     "704": {
         "lat_min": 44.02071,
@@ -7047,7 +7496,8 @@
         "center_long": -79.372521,
         "center_lat": 44.042905,
         "elevation": 294.0,
-        "land": true
+        "land": true,
+        "light_score": 0.5161183515231291
     },
     "705": {
         "lat_min": 44.02071,
@@ -7057,7 +7507,8 @@
         "center_long": -79.310231,
         "center_lat": 44.042905,
         "elevation": 339.0,
-        "land": true
+        "land": true,
+        "light_score": 0.7884304252909916
     },
     "706": {
         "lat_min": 44.02071,
@@ -7067,7 +7518,8 @@
         "center_long": -79.247942,
         "center_lat": 44.042905,
         "elevation": 328.0,
-        "land": true
+        "land": true,
+        "light_score": 0.2211206138594899
     },
     "707": {
         "lat_min": 44.02071,
@@ -7077,7 +7529,8 @@
         "center_long": -79.185654,
         "center_lat": 44.042905,
         "elevation": 344.0,
-        "land": true
+        "land": true,
+        "light_score": 0.8173046086278982
     },
     "708": {
         "lat_min": 44.02071,
@@ -7087,7 +7540,8 @@
         "center_long": -79.123365,
         "center_lat": 44.042905,
         "elevation": 356.0,
-        "land": true
+        "land": true,
+        "light_score": 0.17719783544129256
     },
     "709": {
         "lat_min": 44.02071,
@@ -7097,7 +7551,8 @@
         "center_long": -79.061075,
         "center_lat": 44.042905,
         "elevation": 340.0,
-        "land": true
+        "land": true,
+        "light_score": 0.15875123892313606
     },
     "710": {
         "lat_min": 44.02071,
@@ -7107,7 +7562,8 @@
         "center_long": -78.998786,
         "center_lat": 44.042905,
         "elevation": 312.0,
-        "land": true
+        "land": true,
+        "light_score": 0.14446639674906078
     },
     "711": {
         "lat_min": 44.02071,
@@ -7117,7 +7573,8 @@
         "center_long": -78.936498,
         "center_lat": 44.042905,
         "elevation": 276.0,
-        "land": true
+        "land": true,
+        "light_score": 0.1325777686919671
     },
     "712": {
         "lat_min": 44.02071,
@@ -7127,7 +7584,8 @@
         "center_long": -78.874209,
         "center_lat": 44.042905,
         "elevation": 332.0,
-        "land": true
+        "land": true,
+        "light_score": 0.11756559260844972
     },
     "713": {
         "lat_min": 44.02071,
@@ -7137,7 +7595,8 @@
         "center_long": -78.811919,
         "center_lat": 44.042905,
         "elevation": 324.0,
-        "land": true
+        "land": true,
+        "light_score": 0.28360477221658137
     },
     "714": {
         "lat_min": 44.02071,
@@ -7147,7 +7606,8 @@
         "center_long": -78.74963,
         "center_lat": 44.042905,
         "elevation": 282.0,
-        "land": true
+        "land": true,
+        "light_score": 0.15769425296599937
     },
     "715": {
         "lat_min": 44.02071,
@@ -7157,7 +7617,8 @@
         "center_long": -78.687342,
         "center_lat": 44.042905,
         "elevation": 317.0,
-        "land": true
+        "land": true,
+        "light_score": 0.07370005570649127
     },
     "716": {
         "lat_min": 44.02071,
@@ -7167,7 +7628,8 @@
         "center_long": -78.625053,
         "center_lat": 44.042905,
         "elevation": 308.0,
-        "land": true
+        "land": true,
+        "light_score": 0.06217101510464879
     },
     "717": {
         "lat_min": 44.02071,
@@ -7177,7 +7639,8 @@
         "center_long": -78.562763,
         "center_lat": 44.042905,
         "elevation": 276.0,
-        "land": true
+        "land": true,
+        "light_score": 0.09424627206248914
     },
     "718": {
         "lat_min": 44.02071,
@@ -7187,7 +7650,8 @@
         "center_long": -78.500474,
         "center_lat": 44.042905,
         "elevation": 195.0,
-        "land": true
+        "land": true,
+        "light_score": 0.0608515292253187
     },
     "719": {
         "lat_min": 44.02071,
@@ -7197,7 +7661,8 @@
         "center_long": -78.438186,
         "center_lat": 44.042905,
         "elevation": 234.0,
-        "land": true
+        "land": true,
+        "light_score": 0.046780443452730074
     },
     "720": {
         "lat_min": 44.02071,
@@ -7207,7 +7672,8 @@
         "center_long": -78.375897,
         "center_lat": 44.042905,
         "elevation": 241.0,
-        "land": true
+        "land": true,
+        "light_score": 0.11093388019537045
     },
     "721": {
         "lat_min": 44.02071,
@@ -7217,7 +7683,8 @@
         "center_long": -78.313607,
         "center_lat": 44.042905,
         "elevation": 191.0,
-        "land": true
+        "land": true,
+        "light_score": 0.03326995475430089
     },
     "722": {
         "lat_min": 44.065099,
@@ -7227,7 +7694,8 @@
         "center_long": -80.618301,
         "center_lat": 44.087294,
         "elevation": 470.0,
-        "land": true
+        "land": true,
+        "light_score": 0.027000834205476044
     },
     "723": {
         "lat_min": 44.065099,
@@ -7237,7 +7705,8 @@
         "center_long": -80.556011,
         "center_lat": 44.087294,
         "elevation": 476.0,
-        "land": true
+        "land": true,
+        "light_score": 0.029294270713869502
     },
     "724": {
         "lat_min": 44.065099,
@@ -7247,7 +7716,8 @@
         "center_long": -80.493722,
         "center_lat": 44.087294,
         "elevation": 471.0,
-        "land": true
+        "land": true,
+        "light_score": 0.03220541021290253
     },
     "725": {
         "lat_min": 44.065099,
@@ -7257,7 +7727,8 @@
         "center_long": -80.431433,
         "center_lat": 44.087294,
         "elevation": 495.0,
-        "land": true
+        "land": true,
+        "light_score": 0.035774534244264695
     },
     "726": {
         "lat_min": 44.065099,
@@ -7267,7 +7738,8 @@
         "center_long": -80.369145,
         "center_lat": 44.087294,
         "elevation": 492.0,
-        "land": true
+        "land": true,
+        "light_score": 0.040211544348156734
     },
     "727": {
         "lat_min": 44.065099,
@@ -7277,7 +7749,8 @@
         "center_long": -80.306855,
         "center_lat": 44.087294,
         "elevation": 499.0,
-        "land": true
+        "land": true,
+        "light_score": 0.04666371566051157
     },
     "728": {
         "lat_min": 44.065099,
@@ -7287,7 +7760,8 @@
         "center_long": -80.244566,
         "center_lat": 44.087294,
         "elevation": 495.0,
-        "land": true
+        "land": true,
+        "light_score": 0.2310265417970792
     },
     "729": {
         "lat_min": 44.065099,
@@ -7297,7 +7771,8 @@
         "center_long": -80.182277,
         "center_lat": 44.087294,
         "elevation": 484.0,
-        "land": true
+        "land": true,
+        "light_score": 1.2934666752053874
     },
     "730": {
         "lat_min": 44.065099,
@@ -7307,7 +7782,8 @@
         "center_long": -80.119989,
         "center_lat": 44.087294,
         "elevation": 480.0,
-        "land": true
+        "land": true,
+        "light_score": 0.06750119743194677
     },
     "731": {
         "lat_min": 44.065099,
@@ -7317,7 +7793,8 @@
         "center_long": -80.057699,
         "center_lat": 44.087294,
         "elevation": 429.0,
-        "land": true
+        "land": true,
+        "light_score": 0.0725756786952857
     },
     "732": {
         "lat_min": 44.065099,
@@ -7327,7 +7804,8 @@
         "center_long": -79.99541,
         "center_lat": 44.087294,
         "elevation": 322.0,
-        "land": true
+        "land": true,
+        "light_score": 0.08184289804484708
     },
     "733": {
         "lat_min": 44.065099,
@@ -7337,7 +7815,8 @@
         "center_long": -79.933121,
         "center_lat": 44.087294,
         "elevation": 262.0,
-        "land": true
+        "land": true,
+        "light_score": 0.09408987766813634
     },
     "734": {
         "lat_min": 44.065099,
@@ -7347,7 +7826,8 @@
         "center_long": -79.870833,
         "center_lat": 44.087294,
         "elevation": 222.0,
-        "land": true
+        "land": true,
+        "light_score": 0.11096443240995468
     },
     "735": {
         "lat_min": 44.065099,
@@ -7357,7 +7837,8 @@
         "center_long": -79.808543,
         "center_lat": 44.087294,
         "elevation": 228.0,
-        "land": true
+        "land": true,
+        "light_score": 1.1550329224372784
     },
     "736": {
         "lat_min": 44.065099,
@@ -7367,7 +7848,8 @@
         "center_long": -79.746254,
         "center_lat": 44.087294,
         "elevation": 236.0,
-        "land": true
+        "land": true,
+        "light_score": 0.3912531715197233
     },
     "737": {
         "lat_min": 44.065099,
@@ -7377,7 +7859,8 @@
         "center_long": -79.683965,
         "center_lat": 44.087294,
         "elevation": 242.0,
-        "land": true
+        "land": true,
+        "light_score": 0.1487409785426541
     },
     "738": {
         "lat_min": 44.065099,
@@ -7387,7 +7870,8 @@
         "center_long": -79.621677,
         "center_lat": 44.087294,
         "elevation": 225.0,
-        "land": true
+        "land": true,
+        "light_score": 0.17424324984821357
     },
     "739": {
         "lat_min": 44.065099,
@@ -7397,7 +7881,8 @@
         "center_long": -79.559387,
         "center_lat": 44.087294,
         "elevation": 217.0,
-        "land": true
+        "land": true,
+        "light_score": 0.5984639709795175
     },
     "740": {
         "lat_min": 44.065099,
@@ -7407,7 +7892,8 @@
         "center_long": -79.497098,
         "center_lat": 44.087294,
         "elevation": 274.0,
-        "land": true
+        "land": true,
+        "light_score": 2.4064499254612683
     },
     "741": {
         "lat_min": 44.065099,
@@ -7417,7 +7903,8 @@
         "center_long": -79.43481,
         "center_lat": 44.087294,
         "elevation": 267.0,
-        "land": true
+        "land": true,
+        "light_score": 2.840650297173353
     },
     "742": {
         "lat_min": 44.065099,
@@ -7427,7 +7914,8 @@
         "center_long": -79.372521,
         "center_lat": 44.087294,
         "elevation": 275.0,
-        "land": true
+        "land": true,
+        "light_score": 0.3468279629406083
     },
     "743": {
         "lat_min": 44.065099,
@@ -7437,7 +7925,8 @@
         "center_long": -79.310231,
         "center_lat": 44.087294,
         "elevation": 329.0,
-        "land": true
+        "land": true,
+        "light_score": 0.18650719283446482
     },
     "744": {
         "lat_min": 44.065099,
@@ -7447,7 +7936,8 @@
         "center_long": -79.247942,
         "center_lat": 44.087294,
         "elevation": 312.0,
-        "land": true
+        "land": true,
+        "light_score": 0.16872646075326594
     },
     "745": {
         "lat_min": 44.065099,
@@ -7457,7 +7947,8 @@
         "center_long": -79.185654,
         "center_lat": 44.087294,
         "elevation": 303.0,
-        "land": true
+        "land": true,
+        "light_score": 0.1606622047902638
     },
     "746": {
         "lat_min": 44.065099,
@@ -7467,7 +7958,8 @@
         "center_long": -79.123365,
         "center_lat": 44.087294,
         "elevation": 312.0,
-        "land": true
+        "land": true,
+        "light_score": 0.9039172708382728
     },
     "747": {
         "lat_min": 44.065099,
@@ -7477,7 +7969,8 @@
         "center_long": -79.061075,
         "center_lat": 44.087294,
         "elevation": 328.0,
-        "land": true
+        "land": true,
+        "light_score": 0.1360369579862613
     },
     "748": {
         "lat_min": 44.065099,
@@ -7487,7 +7980,8 @@
         "center_long": -78.998786,
         "center_lat": 44.087294,
         "elevation": 263.0,
-        "land": true
+        "land": true,
+        "light_score": 0.13173525871843716
     },
     "749": {
         "lat_min": 44.065099,
@@ -7497,7 +7991,8 @@
         "center_long": -78.936498,
         "center_lat": 44.087294,
         "elevation": 250.0,
-        "land": true
+        "land": true,
+        "light_score": 1.202449564353254
     },
     "750": {
         "lat_min": 44.065099,
@@ -7507,7 +8002,8 @@
         "center_long": -78.874209,
         "center_lat": 44.087294,
         "elevation": 273.0,
-        "land": true
+        "land": true,
+        "light_score": 0.09998353323166732
     },
     "751": {
         "lat_min": 44.065099,
@@ -7517,7 +8013,8 @@
         "center_long": -78.811919,
         "center_lat": 44.087294,
         "elevation": 306.0,
-        "land": true
+        "land": true,
+        "light_score": 0.17697745245579852
     },
     "752": {
         "lat_min": 44.065099,
@@ -7527,7 +8024,8 @@
         "center_long": -78.74963,
         "center_lat": 44.087294,
         "elevation": 301.0,
-        "land": true
+        "land": true,
+        "light_score": 0.07304704598506548
     },
     "753": {
         "lat_min": 44.065099,
@@ -7537,7 +8035,8 @@
         "center_long": -78.687342,
         "center_lat": 44.087294,
         "elevation": 334.0,
-        "land": true
+        "land": true,
+        "light_score": 0.06345222426426744
     },
     "754": {
         "lat_min": 44.065099,
@@ -7547,7 +8046,8 @@
         "center_long": -78.625053,
         "center_lat": 44.087294,
         "elevation": 347.0,
-        "land": true
+        "land": true,
+        "light_score": 0.34640669290951953
     },
     "755": {
         "lat_min": 44.065099,
@@ -7557,7 +8057,8 @@
         "center_long": -78.562763,
         "center_lat": 44.087294,
         "elevation": 359.0,
-        "land": true
+        "land": true,
+        "light_score": 0.0483340325695723
     },
     "756": {
         "lat_min": 44.065099,
@@ -7567,7 +8068,8 @@
         "center_long": -78.500474,
         "center_lat": 44.087294,
         "elevation": 313.0,
-        "land": true
+        "land": true,
+        "light_score": 0.04258595308652918
     },
     "757": {
         "lat_min": 44.065099,
@@ -7577,7 +8079,8 @@
         "center_long": -78.438186,
         "center_lat": 44.087294,
         "elevation": 248.0,
-        "land": true
+        "land": true,
+        "light_score": 0.03814294591991768
     },
     "758": {
         "lat_min": 44.065099,
@@ -7587,7 +8090,8 @@
         "center_long": -78.375897,
         "center_lat": 44.087294,
         "elevation": 242.0,
-        "land": true
+        "land": true,
+        "light_score": 0.03566342748928219
     },
     "759": {
         "lat_min": 44.065099,
@@ -7597,7 +8101,8 @@
         "center_long": -78.313607,
         "center_lat": 44.087294,
         "elevation": 185.0,
-        "land": true
+        "land": true,
+        "light_score": 0.901823089984561
     },
     "760": {
         "lat_min": 44.109488,
@@ -7607,7 +8112,8 @@
         "center_long": -80.618301,
         "center_lat": 44.131682,
         "elevation": 483.0,
-        "land": true
+        "land": true,
+        "light_score": 0.025338670224166016
     },
     "761": {
         "lat_min": 44.109488,
@@ -7617,7 +8123,8 @@
         "center_long": -80.556011,
         "center_lat": 44.131682,
         "elevation": 487.0,
-        "land": true
+        "land": true,
+        "light_score": 0.02743437985716439
     },
     "762": {
         "lat_min": 44.109488,
@@ -7627,7 +8134,8 @@
         "center_long": -80.493722,
         "center_lat": 44.131682,
         "elevation": 495.0,
-        "land": true
+        "land": true,
+        "light_score": 0.030067286051877747
     },
     "763": {
         "lat_min": 44.109488,
@@ -7637,7 +8145,8 @@
         "center_long": -80.431433,
         "center_lat": 44.131682,
         "elevation": 503.0,
-        "land": true
+        "land": true,
+        "light_score": 0.033354012466006826
     },
     "764": {
         "lat_min": 44.109488,
@@ -7647,7 +8156,8 @@
         "center_long": -80.369145,
         "center_lat": 44.131682,
         "elevation": 499.0,
-        "land": true
+        "land": true,
+        "light_score": 0.03724731884368439
     },
     "765": {
         "lat_min": 44.109488,
@@ -7657,7 +8167,8 @@
         "center_long": -80.306855,
         "center_lat": 44.131682,
         "elevation": 508.0,
-        "land": true
+        "land": true,
+        "light_score": 0.04202287216116238
     },
     "766": {
         "lat_min": 44.109488,
@@ -7667,7 +8178,8 @@
         "center_long": -80.244566,
         "center_lat": 44.131682,
         "elevation": 510.0,
-        "land": true
+        "land": true,
+        "light_score": 0.049447840506262365
     },
     "767": {
         "lat_min": 44.109488,
@@ -7677,7 +8189,8 @@
         "center_long": -80.182277,
         "center_lat": 44.131682,
         "elevation": 473.0,
-        "land": true
+        "land": true,
+        "light_score": 0.056127402819306574
     },
     "768": {
         "lat_min": 44.109488,
@@ -7687,7 +8200,8 @@
         "center_long": -80.119989,
         "center_lat": 44.131682,
         "elevation": 449.0,
-        "land": true
+        "land": true,
+        "light_score": 0.058706580333087725
     },
     "769": {
         "lat_min": 44.109488,
@@ -7697,7 +8211,8 @@
         "center_long": -80.057699,
         "center_lat": 44.131682,
         "elevation": 383.0,
-        "land": true
+        "land": true,
+        "light_score": 0.06471196317875288
     },
     "770": {
         "lat_min": 44.109488,
@@ -7707,7 +8222,8 @@
         "center_long": -79.99541,
         "center_lat": 44.131682,
         "elevation": 296.0,
-        "land": true
+        "land": true,
+        "light_score": 0.07269126356955213
     },
     "771": {
         "lat_min": 44.109488,
@@ -7717,7 +8233,8 @@
         "center_long": -79.933121,
         "center_lat": 44.131682,
         "elevation": 275.0,
-        "land": true
+        "land": true,
+        "light_score": 0.08752672791187588
     },
     "772": {
         "lat_min": 44.109488,
@@ -7727,7 +8244,8 @@
         "center_long": -79.870833,
         "center_lat": 44.131682,
         "elevation": 237.0,
-        "land": true
+        "land": true,
+        "light_score": 0.7853850561422889
     },
     "773": {
         "lat_min": 44.109488,
@@ -7737,7 +8255,8 @@
         "center_long": -79.808543,
         "center_lat": 44.131682,
         "elevation": 220.0,
-        "land": true
+        "land": true,
+        "light_score": 0.11325481335873402
     },
     "774": {
         "lat_min": 44.109488,
@@ -7747,7 +8266,8 @@
         "center_long": -79.746254,
         "center_lat": 44.131682,
         "elevation": 213.0,
-        "land": true
+        "land": true,
+        "light_score": 0.11504782537582783
     },
     "775": {
         "lat_min": 44.109488,
@@ -7757,7 +8277,8 @@
         "center_long": -79.683965,
         "center_lat": 44.131682,
         "elevation": 255.0,
-        "land": true
+        "land": true,
+        "light_score": 0.1231686711279598
     },
     "776": {
         "lat_min": 44.109488,
@@ -7767,7 +8288,8 @@
         "center_long": -79.621677,
         "center_lat": 44.131682,
         "elevation": 305.0,
-        "land": true
+        "land": true,
+        "light_score": 0.149309974747773
     },
     "777": {
         "lat_min": 44.109488,
@@ -7777,7 +8299,8 @@
         "center_long": -79.559387,
         "center_lat": 44.131682,
         "elevation": 233.0,
-        "land": true
+        "land": true,
+        "light_score": 1.3634236764626972
     },
     "778": {
         "lat_min": 44.109488,
@@ -7787,7 +8310,8 @@
         "center_long": -79.497098,
         "center_lat": 44.131682,
         "elevation": 240.0,
-        "land": true
+        "land": true,
+        "light_score": 0.2338911536689995
     },
     "779": {
         "lat_min": 44.109488,
@@ -7797,7 +8321,8 @@
         "center_long": -79.43481,
         "center_lat": 44.131682,
         "elevation": 265.0,
-        "land": true
+        "land": true,
+        "light_score": 0.2452933499845376
     },
     "780": {
         "lat_min": 44.109488,
@@ -7807,7 +8332,8 @@
         "center_long": -79.372521,
         "center_lat": 44.131682,
         "elevation": 249.0,
-        "land": true
+        "land": true,
+        "light_score": 0.16345460308536425
     },
     "781": {
         "lat_min": 44.109488,
@@ -7817,7 +8343,8 @@
         "center_long": -79.310231,
         "center_lat": 44.131682,
         "elevation": 255.0,
-        "land": true
+        "land": true,
+        "light_score": 1.0284121357279847
     },
     "782": {
         "lat_min": 44.109488,
@@ -7827,7 +8354,8 @@
         "center_long": -79.247942,
         "center_lat": 44.131682,
         "elevation": 248.0,
-        "land": true
+        "land": true,
+        "light_score": 0.15423583777490182
     },
     "783": {
         "lat_min": 44.109488,
@@ -7837,7 +8365,8 @@
         "center_long": -79.185654,
         "center_lat": 44.131682,
         "elevation": 291.0,
-        "land": true
+        "land": true,
+        "light_score": 0.28213386182348366
     },
     "784": {
         "lat_min": 44.109488,
@@ -7847,7 +8376,8 @@
         "center_long": -79.123365,
         "center_lat": 44.131682,
         "elevation": 256.0,
-        "land": true
+        "land": true,
+        "light_score": 0.7572084161147873
     },
     "785": {
         "lat_min": 44.109488,
@@ -7857,7 +8387,8 @@
         "center_long": -79.061075,
         "center_lat": 44.131682,
         "elevation": 317.0,
-        "land": true
+        "land": true,
+        "light_score": 0.11353107251938932
     },
     "786": {
         "lat_min": 44.109488,
@@ -7867,7 +8398,8 @@
         "center_long": -78.998786,
         "center_lat": 44.131682,
         "elevation": 269.0,
-        "land": true
+        "land": true,
+        "light_score": 0.1539950819682306
     },
     "787": {
         "lat_min": 44.109488,
@@ -7877,7 +8409,8 @@
         "center_long": -78.936498,
         "center_lat": 44.131682,
         "elevation": 248.0,
-        "land": true
+        "land": true,
+        "light_score": 0.4543663710713213
     },
     "788": {
         "lat_min": 44.109488,
@@ -7887,7 +8420,8 @@
         "center_long": -78.874209,
         "center_lat": 44.131682,
         "elevation": 248.0,
-        "land": true
+        "land": true,
+        "light_score": 0.08406184282858274
     },
     "789": {
         "lat_min": 44.109488,
@@ -7897,7 +8431,8 @@
         "center_long": -78.811919,
         "center_lat": 44.131682,
         "elevation": 277.0,
-        "land": true
+        "land": true,
+        "light_score": 0.4228135584204863
     },
     "790": {
         "lat_min": 44.109488,
@@ -7907,7 +8442,8 @@
         "center_long": -78.74963,
         "center_lat": 44.131682,
         "elevation": 300.0,
-        "land": true
+        "land": true,
+        "light_score": 0.06647647574222461
     },
     "791": {
         "lat_min": 44.109488,
@@ -7917,7 +8453,8 @@
         "center_long": -78.687342,
         "center_lat": 44.131682,
         "elevation": 282.0,
-        "land": true
+        "land": true,
+        "light_score": 0.05608562988791152
     },
     "792": {
         "lat_min": 44.109488,
@@ -7927,7 +8464,8 @@
         "center_long": -78.625053,
         "center_lat": 44.131682,
         "elevation": 357.0,
-        "land": true
+        "land": true,
+        "light_score": 0.056684583082797245
     },
     "793": {
         "lat_min": 44.109488,
@@ -7937,7 +8475,8 @@
         "center_long": -78.562763,
         "center_lat": 44.131682,
         "elevation": 300.0,
-        "land": true
+        "land": true,
+        "light_score": 0.044346702177613224
     },
     "794": {
         "lat_min": 44.109488,
@@ -7947,7 +8486,8 @@
         "center_long": -78.500474,
         "center_lat": 44.131682,
         "elevation": 316.0,
-        "land": true
+        "land": true,
+        "light_score": 0.039811559339758454
     },
     "795": {
         "lat_min": 44.109488,
@@ -7957,7 +8497,8 @@
         "center_long": -78.438186,
         "center_lat": 44.131682,
         "elevation": 287.0,
-        "land": true
+        "land": true,
+        "light_score": 0.13361433569693607
     },
     "796": {
         "lat_min": 44.109488,
@@ -7967,7 +8508,8 @@
         "center_long": -78.375897,
         "center_lat": 44.131682,
         "elevation": 195.0,
-        "land": true
+        "land": true,
+        "light_score": 0.03286546521209164
     },
     "797": {
         "lat_min": 44.109488,
@@ -7977,7 +8519,8 @@
         "center_long": -78.313607,
         "center_lat": 44.131682,
         "elevation": 237.0,
-        "land": true
+        "land": true,
+        "light_score": 0.030106479013766858
     },
     "798": {
         "lat_min": 44.153877,
@@ -7987,7 +8530,8 @@
         "center_long": -80.618301,
         "center_lat": 44.176072,
         "elevation": 492.0,
-        "land": true
+        "land": true,
+        "light_score": 0.030151364397731705
     },
     "799": {
         "lat_min": 44.153877,
@@ -7997,7 +8541,8 @@
         "center_long": -80.556011,
         "center_lat": 44.176072,
         "elevation": 480.0,
-        "land": true
+        "land": true,
+        "light_score": 0.025761183715411886
     },
     "800": {
         "lat_min": 44.153877,
@@ -8007,7 +8552,8 @@
         "center_long": -80.493722,
         "center_lat": 44.176072,
         "elevation": 485.0,
-        "land": true
+        "land": true,
+        "light_score": 0.028072625283769585
     },
     "801": {
         "lat_min": 44.153877,
@@ -8017,7 +8563,8 @@
         "center_long": -80.431433,
         "center_lat": 44.176072,
         "elevation": 512.0,
-        "land": true
+        "land": true,
+        "light_score": 0.05620494430458166
     },
     "802": {
         "lat_min": 44.153877,
@@ -8027,7 +8574,8 @@
         "center_long": -80.369145,
         "center_lat": 44.176072,
         "elevation": 517.0,
-        "land": true
+        "land": true,
+        "light_score": 0.1267623012182086
     },
     "803": {
         "lat_min": 44.153877,
@@ -8037,7 +8585,8 @@
         "center_long": -80.306855,
         "center_lat": 44.176072,
         "elevation": 516.0,
-        "land": true
+        "land": true,
+        "light_score": 0.0379208336242831
     },
     "804": {
         "lat_min": 44.153877,
@@ -8047,7 +8596,8 @@
         "center_long": -80.244566,
         "center_lat": 44.176072,
         "elevation": 520.0,
-        "land": true
+        "land": true,
+        "light_score": 0.04231786683171631
     },
     "805": {
         "lat_min": 44.153877,
@@ -8057,7 +8607,8 @@
         "center_long": -80.182277,
         "center_lat": 44.176072,
         "elevation": 476.0,
-        "land": true
+        "land": true,
+        "light_score": 0.04696301547619334
     },
     "806": {
         "lat_min": 44.153877,
@@ -8067,7 +8618,8 @@
         "center_long": -80.119989,
         "center_lat": 44.176072,
         "elevation": 421.0,
-        "land": true
+        "land": true,
+        "light_score": 0.05180256076159821
     },
     "807": {
         "lat_min": 44.153877,
@@ -8077,7 +8629,8 @@
         "center_long": -80.057699,
         "center_lat": 44.176072,
         "elevation": 380.0,
-        "land": true
+        "land": true,
+        "light_score": 0.3676274837719484
     },
     "808": {
         "lat_min": 44.153877,
@@ -8087,7 +8640,8 @@
         "center_long": -79.99541,
         "center_lat": 44.176072,
         "elevation": 263.0,
-        "land": true
+        "land": true,
+        "light_score": 0.06839630965958192
     },
     "809": {
         "lat_min": 44.153877,
@@ -8097,7 +8651,8 @@
         "center_long": -79.933121,
         "center_lat": 44.176072,
         "elevation": 242.0,
-        "land": true
+        "land": true,
+        "light_score": 0.07794592163184742
     },
     "810": {
         "lat_min": 44.153877,
@@ -8107,7 +8662,8 @@
         "center_long": -79.870833,
         "center_lat": 44.176072,
         "elevation": 269.0,
-        "land": true
+        "land": true,
+        "light_score": 0.784518371603442
     },
     "811": {
         "lat_min": 44.153877,
@@ -8117,7 +8673,8 @@
         "center_long": -79.808543,
         "center_lat": 44.176072,
         "elevation": 241.0,
-        "land": true
+        "land": true,
+        "light_score": 0.09616077016687535
     },
     "812": {
         "lat_min": 44.153877,
@@ -8127,7 +8684,8 @@
         "center_long": -79.746254,
         "center_lat": 44.176072,
         "elevation": 278.0,
-        "land": true
+        "land": true,
+        "light_score": 0.09834355032038224
     },
     "813": {
         "lat_min": 44.153877,
@@ -8137,7 +8695,8 @@
         "center_long": -79.683965,
         "center_lat": 44.176072,
         "elevation": 224.0,
-        "land": true
+        "land": true,
+        "light_score": 0.2524470928124402
     },
     "814": {
         "lat_min": 44.153877,
@@ -8147,7 +8706,8 @@
         "center_long": -79.621677,
         "center_lat": 44.176072,
         "elevation": 255.0,
-        "land": true
+        "land": true,
+        "light_score": 0.11329744898021554
     },
     "815": {
         "lat_min": 44.153877,
@@ -8157,7 +8717,8 @@
         "center_long": -79.559387,
         "center_lat": 44.176072,
         "elevation": 262.0,
-        "land": true
+        "land": true,
+        "light_score": 0.12316076046716354
     },
     "816": {
         "lat_min": 44.153877,
@@ -8167,7 +8728,8 @@
         "center_long": -79.497098,
         "center_lat": 44.176072,
         "elevation": 218.0,
-        "land": true
+        "land": true,
+        "light_score": 0.12928471867948257
     },
     "817": {
         "lat_min": 44.153877,
@@ -8177,7 +8739,8 @@
         "center_long": -79.43481,
         "center_lat": 44.176072,
         "elevation": 245.0,
-        "land": true
+        "land": true,
+        "light_score": 0.12879771837458268
     },
     "818": {
         "lat_min": 44.153877,
@@ -8187,7 +8750,8 @@
         "center_long": -79.372521,
         "center_lat": 44.176072,
         "elevation": 241.0,
-        "land": true
+        "land": true,
+        "light_score": 0.1219198528094651
     },
     "819": {
         "lat_min": 44.153877,
@@ -8197,7 +8761,8 @@
         "center_long": -79.310231,
         "center_lat": 44.176072,
         "elevation": 239.0,
-        "land": true
+        "land": true,
+        "light_score": 0.11483077006262167
     },
     "820": {
         "lat_min": 44.153877,
@@ -8207,7 +8772,8 @@
         "center_long": -79.247942,
         "center_lat": 44.176072,
         "elevation": 250.0,
-        "land": true
+        "land": true,
+        "light_score": 0.10784614443499663
     },
     "821": {
         "lat_min": 44.153877,
@@ -8217,7 +8783,8 @@
         "center_long": -79.185654,
         "center_lat": 44.176072,
         "elevation": 288.0,
-        "land": true
+        "land": true,
+        "light_score": 0.10211169743706928
     },
     "822": {
         "lat_min": 44.153877,
@@ -8227,7 +8794,8 @@
         "center_long": -79.123365,
         "center_lat": 44.176072,
         "elevation": 254.0,
-        "land": true
+        "land": true,
+        "light_score": 0.09654728454096019
     },
     "823": {
         "lat_min": 44.153877,
@@ -8237,7 +8805,8 @@
         "center_long": -79.061075,
         "center_lat": 44.176072,
         "elevation": 271.0,
-        "land": true
+        "land": true,
+        "light_score": 0.08928635181186774
     },
     "824": {
         "lat_min": 44.153877,
@@ -8247,7 +8816,8 @@
         "center_long": -78.998786,
         "center_lat": 44.176072,
         "elevation": 287.0,
-        "land": true
+        "land": true,
+        "light_score": 0.10378064010890141
     },
     "825": {
         "lat_min": 44.153877,
@@ -8257,7 +8827,8 @@
         "center_long": -78.936498,
         "center_lat": 44.176072,
         "elevation": 253.0,
-        "land": true
+        "land": true,
+        "light_score": 0.1095561877214128
     },
     "826": {
         "lat_min": 44.153877,
@@ -8267,7 +8838,8 @@
         "center_long": -78.874209,
         "center_lat": 44.176072,
         "elevation": 269.0,
-        "land": true
+        "land": true,
+        "light_score": 0.06961791258605694
     },
     "827": {
         "lat_min": 44.153877,
@@ -8277,7 +8849,8 @@
         "center_long": -78.811919,
         "center_lat": 44.176072,
         "elevation": 248.0,
-        "land": true
+        "land": true,
+        "light_score": 0.12053235044737756
     },
     "828": {
         "lat_min": 44.153877,
@@ -8287,7 +8860,8 @@
         "center_long": -78.74963,
         "center_lat": 44.176072,
         "elevation": 280.0,
-        "land": true
+        "land": true,
+        "light_score": 0.05654940912283795
     },
     "829": {
         "lat_min": 44.153877,
@@ -8297,7 +8871,8 @@
         "center_long": -78.687342,
         "center_lat": 44.176072,
         "elevation": 263.0,
-        "land": true
+        "land": true,
+        "light_score": 0.05072683809305042
     },
     "830": {
         "lat_min": 44.153877,
@@ -8307,7 +8882,8 @@
         "center_long": -78.625053,
         "center_lat": 44.176072,
         "elevation": 378.0,
-        "land": true
+        "land": true,
+        "light_score": 0.045694736351377635
     },
     "831": {
         "lat_min": 44.153877,
@@ -8317,7 +8893,8 @@
         "center_long": -78.562763,
         "center_lat": 44.176072,
         "elevation": 284.0,
-        "land": true
+        "land": true,
+        "light_score": 0.8125679975495917
     },
     "832": {
         "lat_min": 44.153877,
@@ -8327,7 +8904,8 @@
         "center_long": -78.500474,
         "center_lat": 44.176072,
         "elevation": 265.0,
-        "land": true
+        "land": true,
+        "light_score": 0.037778231353347895
     },
     "833": {
         "lat_min": 44.153877,
@@ -8337,7 +8915,8 @@
         "center_long": -78.438186,
         "center_lat": 44.176072,
         "elevation": 245.0,
-        "land": true
+        "land": true,
+        "light_score": 0.06093779171544928
     },
     "834": {
         "lat_min": 44.153877,
@@ -8347,7 +8926,8 @@
         "center_long": -78.375897,
         "center_lat": 44.176072,
         "elevation": 194.0,
-        "land": true
+        "land": true,
+        "light_score": 0.03310929366142032
     },
     "835": {
         "lat_min": 44.153877,
@@ -8357,7 +8937,8 @@
         "center_long": -78.313607,
         "center_lat": 44.176072,
         "elevation": 198.0,
-        "land": true
+        "land": true,
+        "light_score": 0.030901913645007047
     },
     "836": {
         "lat_min": 44.198266,
@@ -8367,7 +8948,8 @@
         "center_long": -80.618301,
         "center_lat": 44.220461,
         "elevation": 482.0,
-        "land": true
+        "land": true,
+        "light_score": 0.2931649673077759
     },
     "837": {
         "lat_min": 44.198266,
@@ -8377,7 +8959,8 @@
         "center_long": -80.556011,
         "center_lat": 44.220461,
         "elevation": 480.0,
-        "land": true
+        "land": true,
+        "light_score": 0.024404277275821742
     },
     "838": {
         "lat_min": 44.198266,
@@ -8387,7 +8970,8 @@
         "center_long": -80.493722,
         "center_lat": 44.220461,
         "elevation": 484.0,
-        "land": true
+        "land": true,
+        "light_score": 0.026236399824791232
     },
     "839": {
         "lat_min": 44.198266,
@@ -8397,7 +8981,8 @@
         "center_long": -80.431433,
         "center_lat": 44.220461,
         "elevation": 506.0,
-        "land": true
+        "land": true,
+        "light_score": 0.028657296616884955
     },
     "840": {
         "lat_min": 44.198266,
@@ -8407,7 +8992,8 @@
         "center_long": -80.369145,
         "center_lat": 44.220461,
         "elevation": 525.0,
-        "land": true
+        "land": true,
+        "light_score": 0.03144959554317432
     },
     "841": {
         "lat_min": 44.198266,
@@ -8417,7 +9003,8 @@
         "center_long": -80.306855,
         "center_lat": 44.220461,
         "elevation": 524.0,
-        "land": true
+        "land": true,
+        "light_score": 0.03456438821979235
     },
     "842": {
         "lat_min": 44.198266,
@@ -8427,7 +9014,8 @@
         "center_long": -80.244566,
         "center_lat": 44.220461,
         "elevation": 517.0,
-        "land": true
+        "land": true,
+        "light_score": 0.03812096370370731
     },
     "843": {
         "lat_min": 44.198266,
@@ -8437,7 +9025,8 @@
         "center_long": -80.182277,
         "center_lat": 44.220461,
         "elevation": 495.0,
-        "land": true
+        "land": true,
+        "light_score": 0.04206387558533108
     },
     "844": {
         "lat_min": 44.198266,
@@ -8447,7 +9036,8 @@
         "center_long": -80.119989,
         "center_lat": 44.220461,
         "elevation": 331.0,
-        "land": true
+        "land": true,
+        "light_score": 0.046456205739824195
     },
     "845": {
         "lat_min": 44.198266,
@@ -8457,7 +9047,8 @@
         "center_long": -80.057699,
         "center_lat": 44.220461,
         "elevation": 310.0,
-        "land": true
+        "land": true,
+        "light_score": 0.051546461163961145
     },
     "846": {
         "lat_min": 44.198266,
@@ -8467,7 +9058,8 @@
         "center_long": -79.99541,
         "center_lat": 44.220461,
         "elevation": 264.0,
-        "land": true
+        "land": true,
+        "light_score": 0.05754800673807305
     },
     "847": {
         "lat_min": 44.198266,
@@ -8477,7 +9069,8 @@
         "center_long": -79.933121,
         "center_lat": 44.220461,
         "elevation": 232.0,
-        "land": true
+        "land": true,
+        "light_score": 0.06510490796621844
     },
     "848": {
         "lat_min": 44.198266,
@@ -8487,7 +9080,8 @@
         "center_long": -79.870833,
         "center_lat": 44.220461,
         "elevation": 262.0,
-        "land": true
+        "land": true,
+        "light_score": 0.07367152542283645
     },
     "849": {
         "lat_min": 44.198266,
@@ -8497,7 +9091,8 @@
         "center_long": -79.808543,
         "center_lat": 44.220461,
         "elevation": 222.0,
-        "land": true
+        "land": true,
+        "light_score": 0.08029980102427982
     },
     "850": {
         "lat_min": 44.198266,
@@ -8507,7 +9102,8 @@
         "center_long": -79.746254,
         "center_lat": 44.220461,
         "elevation": 269.0,
-        "land": true
+        "land": true,
+        "light_score": 0.08713453607241714
     },
     "851": {
         "lat_min": 44.198266,
@@ -8517,7 +9113,8 @@
         "center_long": -79.683965,
         "center_lat": 44.220461,
         "elevation": 272.0,
-        "land": true
+        "land": true,
+        "light_score": 0.09599657519281589
     },
     "852": {
         "lat_min": 44.198266,
@@ -8527,7 +9124,8 @@
         "center_long": -79.621677,
         "center_lat": 44.220461,
         "elevation": 233.0,
-        "land": true
+        "land": true,
+        "light_score": 0.1003642466720453
     },
     "853": {
         "lat_min": 44.198266,
@@ -8537,7 +9135,8 @@
         "center_long": -79.559387,
         "center_lat": 44.220461,
         "elevation": 245.0,
-        "land": true
+        "land": true,
+        "light_score": 0.10445993561184697
     },
     "854": {
         "lat_min": 44.198266,
@@ -8547,7 +9146,8 @@
         "center_long": -79.497098,
         "center_lat": 44.220461,
         "elevation": 218.0,
-        "land": true
+        "land": true,
+        "light_score": 0.39764139498344386
     },
     "855": {
         "lat_min": 44.198266,
@@ -8557,7 +9157,8 @@
         "center_long": -79.43481,
         "center_lat": 44.220461,
         "elevation": 230.0,
-        "land": true
+        "land": true,
+        "light_score": 0.2795964324265729
     },
     "856": {
         "lat_min": 44.198266,
@@ -8567,7 +9168,8 @@
         "center_long": -79.372521,
         "center_lat": 44.220461,
         "elevation": 243.0,
-        "land": true
+        "land": true,
+        "light_score": 0.10039280469330505
     },
     "857": {
         "lat_min": 44.198266,
@@ -8577,7 +9179,8 @@
         "center_long": -79.310231,
         "center_lat": 44.220461,
         "elevation": 230.0,
-        "land": true
+        "land": true,
+        "light_score": 0.09411211209601722
     },
     "858": {
         "lat_min": 44.198266,
@@ -8587,7 +9190,8 @@
         "center_long": -79.247942,
         "center_lat": 44.220461,
         "elevation": 247.0,
-        "land": true
+        "land": true,
+        "light_score": 0.08879914882389753
     },
     "859": {
         "lat_min": 44.198266,
@@ -8597,7 +9201,8 @@
         "center_long": -79.185654,
         "center_lat": 44.220461,
         "elevation": 256.0,
-        "land": true
+        "land": true,
+        "light_score": 0.08437876664540256
     },
     "860": {
         "lat_min": 44.198266,
@@ -8607,7 +9212,8 @@
         "center_long": -79.123365,
         "center_lat": 44.220461,
         "elevation": 301.0,
-        "land": true
+        "land": true,
+        "light_score": 0.0790610144937188
     },
     "861": {
         "lat_min": 44.198266,
@@ -8617,7 +9223,8 @@
         "center_long": -79.061075,
         "center_lat": 44.220461,
         "elevation": 260.0,
-        "land": true
+        "land": true,
+        "light_score": 0.07420698843603035
     },
     "862": {
         "lat_min": 44.198266,
@@ -8627,7 +9234,8 @@
         "center_long": -78.998786,
         "center_lat": 44.220461,
         "elevation": 313.0,
-        "land": true
+        "land": true,
+        "light_score": 0.06934503707690612
     },
     "863": {
         "lat_min": 44.198266,
@@ -8637,7 +9245,8 @@
         "center_long": -78.936498,
         "center_lat": 44.220461,
         "elevation": 264.0,
-        "land": true
+        "land": true,
+        "light_score": 0.15098637105917598
     },
     "864": {
         "lat_min": 44.198266,
@@ -8647,7 +9256,8 @@
         "center_long": -78.874209,
         "center_lat": 44.220461,
         "elevation": 248.0,
-        "land": true
+        "land": true,
+        "light_score": 0.060166961586295524
     },
     "865": {
         "lat_min": 44.198266,
@@ -8657,7 +9267,8 @@
         "center_long": -78.811919,
         "center_lat": 44.220461,
         "elevation": 261.0,
-        "land": true
+        "land": true,
+        "light_score": 0.056111698031607614
     },
     "866": {
         "lat_min": 44.198266,
@@ -8667,7 +9278,8 @@
         "center_long": -78.74963,
         "center_lat": 44.220461,
         "elevation": 260.0,
-        "land": true
+        "land": true,
+        "light_score": 0.1889601311253436
     },
     "867": {
         "lat_min": 44.198266,
@@ -8677,7 +9289,8 @@
         "center_long": -78.687342,
         "center_lat": 44.220461,
         "elevation": 296.0,
-        "land": true
+        "land": true,
+        "light_score": 0.0648544892875859
     },
     "868": {
         "lat_min": 44.198266,
@@ -8687,7 +9300,8 @@
         "center_long": -78.625053,
         "center_lat": 44.220461,
         "elevation": 312.0,
-        "land": true
+        "land": true,
+        "light_score": 0.04269718763874753
     },
     "869": {
         "lat_min": 44.198266,
@@ -8697,7 +9311,8 @@
         "center_long": -78.562763,
         "center_lat": 44.220461,
         "elevation": 347.0,
-        "land": true
+        "land": true,
+        "light_score": 0.03933834435950395
     },
     "870": {
         "lat_min": 44.198266,
@@ -8707,7 +9322,8 @@
         "center_long": -78.500474,
         "center_lat": 44.220461,
         "elevation": 257.0,
-        "land": true
+        "land": true,
+        "light_score": 0.28030500007867315
     },
     "871": {
         "lat_min": 44.198266,
@@ -8717,7 +9333,8 @@
         "center_long": -78.438186,
         "center_lat": 44.220461,
         "elevation": 221.0,
-        "land": true
+        "land": true,
+        "light_score": 0.04517913153507548
     },
     "872": {
         "lat_min": 44.198266,
@@ -8727,7 +9344,8 @@
         "center_long": -78.375897,
         "center_lat": 44.220461,
         "elevation": 195.0,
-        "land": true
+        "land": true,
+        "light_score": 0.045352476174530365
     },
     "873": {
         "lat_min": 44.198266,
@@ -8737,7 +9355,8 @@
         "center_long": -78.313607,
         "center_lat": 44.220461,
         "elevation": 201.0,
-        "land": true
+        "land": true,
+        "light_score": 0.06318974141709817
     },
     "874": {
         "lat_min": 44.242655,
@@ -8747,7 +9366,8 @@
         "center_long": -80.618301,
         "center_lat": 44.264849,
         "elevation": 485.0,
-        "land": true
+        "land": true,
+        "light_score": 0.0211109034140474
     },
     "875": {
         "lat_min": 44.242655,
@@ -8757,7 +9377,8 @@
         "center_long": -80.556011,
         "center_lat": 44.264849,
         "elevation": 442.0,
-        "land": true
+        "land": true,
+        "light_score": 0.7200275131077003
     },
     "876": {
         "lat_min": 44.242655,
@@ -8767,7 +9388,8 @@
         "center_long": -80.493722,
         "center_lat": 44.264849,
         "elevation": 461.0,
-        "land": true
+        "land": true,
+        "light_score": 0.025095267798032422
     },
     "877": {
         "lat_min": 44.242655,
@@ -8777,7 +9399,8 @@
         "center_long": -80.431433,
         "center_lat": 44.264849,
         "elevation": 501.0,
-        "land": true
+        "land": true,
+        "light_score": 0.026661538815683
     },
     "878": {
         "lat_min": 44.242655,
@@ -8787,7 +9410,8 @@
         "center_long": -80.369145,
         "center_lat": 44.264849,
         "elevation": 532.0,
-        "land": true
+        "land": true,
+        "light_score": 0.02910551523590776
     },
     "879": {
         "lat_min": 44.242655,
@@ -8797,7 +9421,8 @@
         "center_long": -80.306855,
         "center_lat": 44.264849,
         "elevation": 523.0,
-        "land": true
+        "land": true,
+        "light_score": 0.03176801381975765
     },
     "880": {
         "lat_min": 44.242655,
@@ -8807,7 +9432,8 @@
         "center_long": -80.244566,
         "center_lat": 44.264849,
         "elevation": 511.0,
-        "land": true
+        "land": true,
+        "light_score": 0.034838630383401285
     },
     "881": {
         "lat_min": 44.242655,
@@ -8817,7 +9443,8 @@
         "center_long": -80.182277,
         "center_lat": 44.264849,
         "elevation": 480.0,
-        "land": true
+        "land": true,
+        "light_score": 0.03828025882520341
     },
     "882": {
         "lat_min": 44.242655,
@@ -8827,7 +9454,8 @@
         "center_long": -80.119989,
         "center_lat": 44.264849,
         "elevation": 474.0,
-        "land": true
+        "land": true,
+        "light_score": 0.04215911799128085
     },
     "883": {
         "lat_min": 44.242655,
@@ -8837,7 +9465,8 @@
         "center_long": -80.057699,
         "center_lat": 44.264849,
         "elevation": 255.0,
-        "land": true
+        "land": true,
+        "light_score": 0.046643726987621786
     },
     "884": {
         "lat_min": 44.242655,
@@ -8847,7 +9476,8 @@
         "center_long": -79.99541,
         "center_lat": 44.264849,
         "elevation": 231.0,
-        "land": true
+        "land": true,
+        "light_score": 0.05209357696165664
     },
     "885": {
         "lat_min": 44.242655,
@@ -8857,7 +9487,8 @@
         "center_long": -79.933121,
         "center_lat": 44.264849,
         "elevation": 227.0,
-        "land": true
+        "land": true,
+        "light_score": 0.0591152892207669
     },
     "886": {
         "lat_min": 44.242655,
@@ -8867,7 +9498,8 @@
         "center_long": -79.870833,
         "center_lat": 44.264849,
         "elevation": 233.0,
-        "land": true
+        "land": true,
+        "light_score": 0.06746783976336475
     },
     "887": {
         "lat_min": 44.242655,
@@ -8877,7 +9509,8 @@
         "center_long": -79.808543,
         "center_lat": 44.264849,
         "elevation": 223.0,
-        "land": true
+        "land": true,
+        "light_score": 0.07674597894295673
     },
     "888": {
         "lat_min": 44.242655,
@@ -8887,7 +9520,8 @@
         "center_long": -79.746254,
         "center_lat": 44.264849,
         "elevation": 267.0,
-        "land": true
+        "land": true,
+        "light_score": 0.24803624336223656
     },
     "889": {
         "lat_min": 44.242655,
@@ -8897,7 +9531,8 @@
         "center_long": -79.683965,
         "center_lat": 44.264849,
         "elevation": 296.0,
-        "land": true
+        "land": true,
+        "light_score": 0.10931058977901446
     },
     "890": {
         "lat_min": 44.242655,
@@ -8907,7 +9542,8 @@
         "center_long": -79.621677,
         "center_lat": 44.264849,
         "elevation": 248.0,
-        "land": true
+        "land": true,
+        "light_score": 0.2194110582887422
     },
     "891": {
         "lat_min": 44.242655,
@@ -8917,7 +9553,8 @@
         "center_long": -79.559387,
         "center_lat": 44.264849,
         "elevation": 235.0,
-        "land": true
+        "land": true,
+        "light_score": 0.10839277728796308
     },
     "892": {
         "lat_min": 44.242655,
@@ -8927,7 +9564,8 @@
         "center_long": -79.497098,
         "center_lat": 44.264849,
         "elevation": 218.0,
-        "land": true
+        "land": true,
+        "light_score": 0.23003918603030507
     },
     "893": {
         "lat_min": 44.242655,
@@ -8937,7 +9575,8 @@
         "center_long": -79.43481,
         "center_lat": 44.264849,
         "elevation": 250.0,
-        "land": true
+        "land": true,
+        "light_score": 0.1726101998353468
     },
     "894": {
         "lat_min": 44.242655,
@@ -8947,7 +9586,8 @@
         "center_long": -79.372521,
         "center_lat": 44.264849,
         "elevation": 237.0,
-        "land": true
+        "land": true,
+        "light_score": 0.09611379304175718
     },
     "895": {
         "lat_min": 44.242655,
@@ -8957,7 +9597,8 @@
         "center_long": -79.310231,
         "center_lat": 44.264849,
         "elevation": 232.0,
-        "land": true
+        "land": true,
+        "light_score": 0.0819187730108051
     },
     "896": {
         "lat_min": 44.242655,
@@ -8967,7 +9608,8 @@
         "center_long": -79.247942,
         "center_lat": 44.264849,
         "elevation": 243.0,
-        "land": true
+        "land": true,
+        "light_score": 0.07510812516206687
     },
     "897": {
         "lat_min": 44.242655,
@@ -8977,7 +9619,8 @@
         "center_long": -79.185654,
         "center_lat": 44.264849,
         "elevation": 236.0,
-        "land": true
+        "land": true,
+        "light_score": 0.8275985657805752
     },
     "898": {
         "lat_min": 44.242655,
@@ -8987,7 +9630,8 @@
         "center_long": -79.123365,
         "center_lat": 44.264849,
         "elevation": 273.0,
-        "land": true
+        "land": true,
+        "light_score": 0.06703975459531795
     },
     "899": {
         "lat_min": 44.242655,
@@ -8997,7 +9641,8 @@
         "center_long": -79.061075,
         "center_lat": 44.264849,
         "elevation": 264.0,
-        "land": true
+        "land": true,
+        "light_score": 1.03303163076405
     },
     "900": {
         "lat_min": 44.242655,
@@ -9007,7 +9652,8 @@
         "center_long": -78.998786,
         "center_lat": 44.264849,
         "elevation": 287.0,
-        "land": true
+        "land": true,
+        "light_score": 0.05961313087605625
     },
     "901": {
         "lat_min": 44.242655,
@@ -9017,7 +9663,8 @@
         "center_long": -78.936498,
         "center_lat": 44.264849,
         "elevation": 287.0,
-        "land": true
+        "land": true,
+        "light_score": 0.05653110140932024
     },
     "902": {
         "lat_min": 44.242655,
@@ -9027,7 +9674,8 @@
         "center_long": -78.874209,
         "center_lat": 44.264849,
         "elevation": 272.0,
-        "land": true
+        "land": true,
+        "light_score": 0.054586392929380806
     },
     "903": {
         "lat_min": 44.242655,
@@ -9037,7 +9685,8 @@
         "center_long": -78.811919,
         "center_lat": 44.264849,
         "elevation": 264.0,
-        "land": true
+        "land": true,
+        "light_score": 0.05512132198471796
     },
     "904": {
         "lat_min": 44.242655,
@@ -9047,7 +9696,8 @@
         "center_long": -78.74963,
         "center_lat": 44.264849,
         "elevation": 256.0,
-        "land": true
+        "land": true,
+        "light_score": 0.05934438348589778
     },
     "905": {
         "lat_min": 44.242655,
@@ -9057,7 +9707,8 @@
         "center_long": -78.687342,
         "center_lat": 44.264849,
         "elevation": 257.0,
-        "land": true
+        "land": true,
+        "light_score": 0.050179491441329604
     },
     "906": {
         "lat_min": 44.242655,
@@ -9067,7 +9718,8 @@
         "center_long": -78.625053,
         "center_lat": 44.264849,
         "elevation": 250.0,
-        "land": true
+        "land": true,
+        "light_score": 0.04175542838768747
     },
     "907": {
         "lat_min": 44.242655,
@@ -9077,7 +9729,8 @@
         "center_long": -78.562763,
         "center_lat": 44.264849,
         "elevation": 313.0,
-        "land": true
+        "land": true,
+        "light_score": 0.03886010139256372
     },
     "908": {
         "lat_min": 44.242655,
@@ -9087,7 +9740,8 @@
         "center_long": -78.500474,
         "center_lat": 44.264849,
         "elevation": 265.0,
-        "land": true
+        "land": true,
+        "light_score": 0.035655853499693434
     },
     "909": {
         "lat_min": 44.242655,
@@ -9097,7 +9751,8 @@
         "center_long": -78.438186,
         "center_lat": 44.264849,
         "elevation": 268.0,
-        "land": true
+        "land": true,
+        "light_score": 0.0461529680420783
     },
     "910": {
         "lat_min": 44.242655,
@@ -9107,7 +9762,8 @@
         "center_long": -78.375897,
         "center_lat": 44.264849,
         "elevation": 261.0,
-        "land": true
+        "land": true,
+        "light_score": 0.5702780787550794
     },
     "911": {
         "lat_min": 44.242655,
@@ -9117,7 +9773,8 @@
         "center_long": -78.313607,
         "center_lat": 44.264849,
         "elevation": 202.0,
-        "land": true
+        "land": true,
+        "light_score": 1.8300473040596272
     },
     "912": {
         "lat_min": 44.287044,
@@ -9127,7 +9784,8 @@
         "center_long": -80.618301,
         "center_lat": 44.309239,
         "elevation": 445.0,
-        "land": true
+        "land": true,
+        "light_score": 0.06686394265840143
     },
     "913": {
         "lat_min": 44.287044,
@@ -9137,7 +9795,8 @@
         "center_long": -80.556011,
         "center_lat": 44.309239,
         "elevation": 427.0,
-        "land": true
+        "land": true,
+        "light_score": 0.021229777715022297
     },
     "914": {
         "lat_min": 44.287044,
@@ -9147,7 +9806,8 @@
         "center_long": -80.493722,
         "center_lat": 44.309239,
         "elevation": 433.0,
-        "land": true
+        "land": true,
+        "light_score": 0.02287321834665687
     },
     "915": {
         "lat_min": 44.287044,
@@ -9157,7 +9817,8 @@
         "center_long": -80.431433,
         "center_lat": 44.309239,
         "elevation": 459.0,
-        "land": true
+        "land": true,
+        "light_score": 0.05954513772598593
     },
     "916": {
         "lat_min": 44.287044,
@@ -9167,7 +9828,8 @@
         "center_long": -80.369145,
         "center_lat": 44.309239,
         "elevation": 510.0,
-        "land": true
+        "land": true,
+        "light_score": 0.14455604923493082
     },
     "917": {
         "lat_min": 44.287044,
@@ -9177,7 +9839,8 @@
         "center_long": -80.306855,
         "center_lat": 44.309239,
         "elevation": 521.0,
-        "land": true
+        "land": true,
+        "light_score": 0.02945048338544146
     },
     "918": {
         "lat_min": 44.287044,
@@ -9187,7 +9850,8 @@
         "center_long": -80.244566,
         "center_lat": 44.309239,
         "elevation": 518.0,
-        "land": true
+        "land": true,
+        "light_score": 0.03242454882280331
     },
     "919": {
         "lat_min": 44.287044,
@@ -9197,7 +9861,8 @@
         "center_long": -80.182277,
         "center_lat": 44.309239,
         "elevation": 417.0,
-        "land": true
+        "land": true,
+        "light_score": 0.03541770383521936
     },
     "920": {
         "lat_min": 44.287044,
@@ -9207,7 +9872,8 @@
         "center_long": -80.119989,
         "center_lat": 44.309239,
         "elevation": 374.0,
-        "land": true
+        "land": true,
+        "light_score": 0.1578004176928841
     },
     "921": {
         "lat_min": 44.287044,
@@ -9217,7 +9883,8 @@
         "center_long": -80.057699,
         "center_lat": 44.309239,
         "elevation": 234.0,
-        "land": true
+        "land": true,
+        "light_score": 0.042954470164826085
     },
     "922": {
         "lat_min": 44.287044,
@@ -9227,7 +9894,8 @@
         "center_long": -79.99541,
         "center_lat": 44.309239,
         "elevation": 229.0,
-        "land": true
+        "land": true,
+        "light_score": 0.048158707000677016
     },
     "923": {
         "lat_min": 44.287044,
@@ -9237,7 +9905,8 @@
         "center_long": -79.933121,
         "center_lat": 44.309239,
         "elevation": 209.0,
-        "land": true
+        "land": true,
+        "light_score": 0.11790155169805948
     },
     "924": {
         "lat_min": 44.287044,
@@ -9247,7 +9916,8 @@
         "center_long": -79.870833,
         "center_lat": 44.309239,
         "elevation": 197.0,
-        "land": true
+        "land": true,
+        "light_score": 0.9686073807039567
     },
     "925": {
         "lat_min": 44.287044,
@@ -9257,7 +9927,8 @@
         "center_long": -79.808543,
         "center_lat": 44.309239,
         "elevation": 219.0,
-        "land": true
+        "land": true,
+        "light_score": 0.08412947496844923
     },
     "926": {
         "lat_min": 44.287044,
@@ -9267,7 +9938,8 @@
         "center_long": -79.746254,
         "center_lat": 44.309239,
         "elevation": 301.0,
-        "land": true
+        "land": true,
+        "light_score": 0.1264610524766162
     },
     "927": {
         "lat_min": 44.287044,
@@ -9277,7 +9949,8 @@
         "center_long": -79.683965,
         "center_lat": 44.309239,
         "elevation": 307.0,
-        "land": true
+        "land": true,
+        "light_score": 0.17786321515434206
     },
     "928": {
         "lat_min": 44.287044,
@@ -9287,7 +9960,8 @@
         "center_long": -79.621677,
         "center_lat": 44.309239,
         "elevation": 277.0,
-        "land": true
+        "land": true,
+        "light_score": 0.41091271811184166
     },
     "929": {
         "lat_min": 44.287044,
@@ -9297,7 +9971,8 @@
         "center_long": -79.559387,
         "center_lat": 44.309239,
         "elevation": 241.0,
-        "land": true
+        "land": true,
+        "light_score": 2.4682307147427838
     },
     "930": {
         "lat_min": 44.287044,
@@ -9307,7 +9982,8 @@
         "center_long": -79.497098,
         "center_lat": 44.309239,
         "elevation": 218.0,
-        "land": true
+        "land": true,
+        "light_score": 0.17159215271690656
     },
     "931": {
         "lat_min": 44.287044,
@@ -9317,7 +9993,8 @@
         "center_long": -79.43481,
         "center_lat": 44.309239,
         "elevation": 222.0,
-        "land": true
+        "land": true,
+        "light_score": 0.08603305698778803
     },
     "932": {
         "lat_min": 44.287044,
@@ -9327,7 +10004,8 @@
         "center_long": -79.372521,
         "center_lat": 44.309239,
         "elevation": 240.0,
-        "land": true
+        "land": true,
+        "light_score": 3.376833541590683
     },
     "933": {
         "lat_min": 44.287044,
@@ -9337,7 +10015,8 @@
         "center_long": -79.310231,
         "center_lat": 44.309239,
         "elevation": 235.0,
-        "land": true
+        "land": true,
+        "light_score": 0.10287470333789019
     },
     "934": {
         "lat_min": 44.287044,
@@ -9347,7 +10026,8 @@
         "center_long": -79.247942,
         "center_lat": 44.309239,
         "elevation": 226.0,
-        "land": true
+        "land": true,
+        "light_score": 0.06764888209196004
     },
     "935": {
         "lat_min": 44.287044,
@@ -9357,7 +10037,8 @@
         "center_long": -79.185654,
         "center_lat": 44.309239,
         "elevation": 233.0,
-        "land": true
+        "land": true,
+        "light_score": 0.4339835992643439
     },
     "936": {
         "lat_min": 44.287044,
@@ -9367,7 +10048,8 @@
         "center_long": -79.123365,
         "center_lat": 44.309239,
         "elevation": 273.0,
-        "land": true
+        "land": true,
+        "light_score": 0.05734776384942206
     },
     "937": {
         "lat_min": 44.287044,
@@ -9377,7 +10059,8 @@
         "center_long": -79.061075,
         "center_lat": 44.309239,
         "elevation": 281.0,
-        "land": true
+        "land": true,
+        "light_score": 0.05470290251132326
     },
     "938": {
         "lat_min": 44.287044,
@@ -9387,7 +10070,8 @@
         "center_long": -78.998786,
         "center_lat": 44.309239,
         "elevation": 283.0,
-        "land": true
+        "land": true,
+        "light_score": 0.05211644750575249
     },
     "939": {
         "lat_min": 44.287044,
@@ -9397,7 +10081,8 @@
         "center_long": -78.936498,
         "center_lat": 44.309239,
         "elevation": 295.0,
-        "land": true
+        "land": true,
+        "light_score": 0.05064649223446934
     },
     "940": {
         "lat_min": 44.287044,
@@ -9407,7 +10092,8 @@
         "center_long": -78.874209,
         "center_lat": 44.309239,
         "elevation": 263.0,
-        "land": true
+        "land": true,
+        "light_score": 0.09419926094018277
     },
     "941": {
         "lat_min": 44.287044,
@@ -9417,7 +10103,8 @@
         "center_long": -78.811919,
         "center_lat": 44.309239,
         "elevation": 261.0,
-        "land": true
+        "land": true,
+        "light_score": 0.18653803650581496
     },
     "942": {
         "lat_min": 44.287044,
@@ -9427,7 +10114,8 @@
         "center_long": -78.74963,
         "center_lat": 44.309239,
         "elevation": 258.0,
-        "land": true
+        "land": true,
+        "light_score": 0.9161974852889821
     },
     "943": {
         "lat_min": 44.287044,
@@ -9437,7 +10125,8 @@
         "center_long": -78.687342,
         "center_lat": 44.309239,
         "elevation": 261.0,
-        "land": true
+        "land": true,
+        "light_score": 0.3219098766470825
     },
     "944": {
         "lat_min": 44.287044,
@@ -9447,7 +10136,8 @@
         "center_long": -78.625053,
         "center_lat": 44.309239,
         "elevation": 266.0,
-        "land": true
+        "land": true,
+        "light_score": 0.047402330760751926
     },
     "945": {
         "lat_min": 44.287044,
@@ -9457,7 +10147,8 @@
         "center_long": -78.562763,
         "center_lat": 44.309239,
         "elevation": 257.0,
-        "land": true
+        "land": true,
+        "light_score": 0.5921225519584978
     },
     "946": {
         "lat_min": 44.287044,
@@ -9467,7 +10158,8 @@
         "center_long": -78.500474,
         "center_lat": 44.309239,
         "elevation": 290.0,
-        "land": true
+        "land": true,
+        "light_score": 0.03439496483861363
     },
     "947": {
         "lat_min": 44.287044,
@@ -9477,7 +10169,8 @@
         "center_long": -78.438186,
         "center_lat": 44.309239,
         "elevation": 286.0,
-        "land": true
+        "land": true,
+        "light_score": 0.06416083797416168
     },
     "948": {
         "lat_min": 44.287044,
@@ -9487,7 +10180,8 @@
         "center_long": -78.375897,
         "center_lat": 44.309239,
         "elevation": 241.0,
-        "land": true
+        "land": true,
+        "light_score": 1.8229021269847614
     },
     "949": {
         "lat_min": 44.287044,
@@ -9497,7 +10191,8 @@
         "center_long": -78.313607,
         "center_lat": 44.309239,
         "elevation": 199.0,
-        "land": true
+        "land": true,
+        "light_score": 7.146219511629858
     },
     "950": {
         "lat_min": 44.331433,
@@ -9507,7 +10202,8 @@
         "center_long": -80.618301,
         "center_lat": 44.353628,
         "elevation": 421.0,
-        "land": true
+        "land": true,
+        "light_score": 0.018669787206440372
     },
     "951": {
         "lat_min": 44.331433,
@@ -9517,7 +10213,8 @@
         "center_long": -80.556011,
         "center_lat": 44.353628,
         "elevation": 409.0,
-        "land": true
+        "land": true,
+        "light_score": 0.01982249641995069
     },
     "952": {
         "lat_min": 44.331433,
@@ -9527,7 +10224,8 @@
         "center_long": -80.493722,
         "center_lat": 44.353628,
         "elevation": 450.0,
-        "land": true
+        "land": true,
+        "light_score": 0.021374682830153934
     },
     "953": {
         "lat_min": 44.331433,
@@ -9537,7 +10235,8 @@
         "center_long": -80.431433,
         "center_lat": 44.353628,
         "elevation": 461.0,
-        "land": true
+        "land": true,
+        "light_score": 0.023198496541926454
     },
     "954": {
         "lat_min": 44.331433,
@@ -9547,7 +10246,8 @@
         "center_long": -80.369145,
         "center_lat": 44.353628,
         "elevation": 482.0,
-        "land": true
+        "land": true,
+        "light_score": 0.02519584100731171
     },
     "955": {
         "lat_min": 44.331433,
@@ -9557,7 +10257,8 @@
         "center_long": -80.306855,
         "center_lat": 44.353628,
         "elevation": 514.0,
-        "land": true
+        "land": true,
+        "light_score": 0.02780937402550415
     },
     "956": {
         "lat_min": 44.331433,
@@ -9567,7 +10268,8 @@
         "center_long": -80.244566,
         "center_lat": 44.353628,
         "elevation": 510.0,
-        "land": true
+        "land": true,
+        "light_score": 0.7908771427145147
     },
     "957": {
         "lat_min": 44.331433,
@@ -9577,7 +10279,8 @@
         "center_long": -80.182277,
         "center_lat": 44.353628,
         "elevation": 361.0,
-        "land": true
+        "land": true,
+        "light_score": 1.1697841241312155
     },
     "958": {
         "lat_min": 44.331433,
@@ -9587,7 +10290,8 @@
         "center_long": -80.119989,
         "center_lat": 44.353628,
         "elevation": 394.0,
-        "land": true
+        "land": true,
+        "light_score": 0.05116529236806289
     },
     "959": {
         "lat_min": 44.331433,
@@ -9597,7 +10301,8 @@
         "center_long": -80.057699,
         "center_lat": 44.353628,
         "elevation": 261.0,
-        "land": true
+        "land": true,
+        "light_score": 0.0402100039750733
     },
     "960": {
         "lat_min": 44.331433,
@@ -9607,7 +10312,8 @@
         "center_long": -79.99541,
         "center_lat": 44.353628,
         "elevation": 219.0,
-        "land": true
+        "land": true,
+        "light_score": 0.21085093946287506
     },
     "961": {
         "lat_min": 44.331433,
@@ -9617,7 +10323,8 @@
         "center_long": -79.933121,
         "center_lat": 44.353628,
         "elevation": 198.0,
-        "land": true
+        "land": true,
+        "light_score": 0.07875664086645766
     },
     "962": {
         "lat_min": 44.331433,
@@ -9627,7 +10334,8 @@
         "center_long": -79.870833,
         "center_lat": 44.353628,
         "elevation": 205.0,
-        "land": true
+        "land": true,
+        "light_score": 0.21209870558280328
     },
     "963": {
         "lat_min": 44.331433,
@@ -9637,7 +10345,8 @@
         "center_long": -79.808543,
         "center_lat": 44.353628,
         "elevation": 223.0,
-        "land": true
+        "land": true,
+        "light_score": 0.11025494043015786
     },
     "964": {
         "lat_min": 44.331433,
@@ -9647,7 +10356,8 @@
         "center_long": -79.746254,
         "center_lat": 44.353628,
         "elevation": 245.0,
-        "land": true
+        "land": true,
+        "light_score": 0.8862239929548072
     },
     "965": {
         "lat_min": 44.331433,
@@ -9657,7 +10367,8 @@
         "center_long": -79.683965,
         "center_lat": 44.353628,
         "elevation": 278.0,
-        "land": true
+        "land": true,
+        "light_score": 2.6997089446036115
     },
     "966": {
         "lat_min": 44.331433,
@@ -9667,7 +10378,8 @@
         "center_long": -79.621677,
         "center_lat": 44.353628,
         "elevation": 255.0,
-        "land": true
+        "land": true,
+        "light_score": 0.5663137419996239
     },
     "967": {
         "lat_min": 44.331433,
@@ -9677,7 +10389,8 @@
         "center_long": -79.559387,
         "center_lat": 44.353628,
         "elevation": 243.0,
-        "land": true
+        "land": true,
+        "light_score": 0.1472811284705924
     },
     "968": {
         "lat_min": 44.331433,
@@ -9687,7 +10400,8 @@
         "center_long": -79.497098,
         "center_lat": 44.353628,
         "elevation": 218.0,
-        "land": true
+        "land": true,
+        "light_score": 0.0862643772117649
     },
     "969": {
         "lat_min": 44.331433,
@@ -9697,7 +10411,8 @@
         "center_long": -79.43481,
         "center_lat": 44.353628,
         "elevation": 218.0,
-        "land": true
+        "land": true,
+        "light_score": 0.07011192690938486
     },
     "970": {
         "lat_min": 44.331433,
@@ -9707,7 +10422,8 @@
         "center_long": -79.372521,
         "center_lat": 44.353628,
         "elevation": 218.0,
-        "land": true
+        "land": true,
+        "light_score": 0.07824560699193392
     },
     "971": {
         "lat_min": 44.331433,
@@ -9717,7 +10433,8 @@
         "center_long": -79.310231,
         "center_lat": 44.353628,
         "elevation": 218.0,
-        "land": true
+        "land": true,
+        "light_score": 0.06128955750308914
     },
     "972": {
         "lat_min": 44.331433,
@@ -9727,7 +10444,8 @@
         "center_long": -79.247942,
         "center_lat": 44.353628,
         "elevation": 218.0,
-        "land": true
+        "land": true,
+        "light_score": 0.055309361938640965
     },
     "973": {
         "lat_min": 44.331433,
@@ -9737,7 +10455,8 @@
         "center_long": -79.185654,
         "center_lat": 44.353628,
         "elevation": 236.0,
-        "land": true
+        "land": true,
+        "light_score": 0.05232147322594719
     },
     "974": {
         "lat_min": 44.331433,
@@ -9747,7 +10466,8 @@
         "center_long": -79.123365,
         "center_lat": 44.353628,
         "elevation": 251.0,
-        "land": true
+        "land": true,
+        "light_score": 0.04965921254735027
     },
     "975": {
         "lat_min": 44.331433,
@@ -9757,7 +10477,8 @@
         "center_long": -79.061075,
         "center_lat": 44.353628,
         "elevation": 254.0,
-        "land": true
+        "land": true,
+        "light_score": 0.2771024608519835
     },
     "976": {
         "lat_min": 44.331433,
@@ -9767,7 +10488,8 @@
         "center_long": -78.998786,
         "center_lat": 44.353628,
         "elevation": 265.0,
-        "land": true
+        "land": true,
+        "light_score": 0.05724609036884901
     },
     "977": {
         "lat_min": 44.331433,
@@ -9777,7 +10499,8 @@
         "center_long": -78.936498,
         "center_lat": 44.353628,
         "elevation": 276.0,
-        "land": true
+        "land": true,
+        "light_score": 0.04562290230480747
     },
     "978": {
         "lat_min": 44.331433,
@@ -9787,7 +10510,8 @@
         "center_long": -78.874209,
         "center_lat": 44.353628,
         "elevation": 269.0,
-        "land": true
+        "land": true,
+        "light_score": 0.1448108648028623
     },
     "979": {
         "lat_min": 44.331433,
@@ -9797,7 +10521,8 @@
         "center_long": -78.811919,
         "center_lat": 44.353628,
         "elevation": 278.0,
-        "land": true
+        "land": true,
+        "light_score": 0.942386500524745
     },
     "980": {
         "lat_min": 44.331433,
@@ -9807,7 +10532,8 @@
         "center_long": -78.74963,
         "center_lat": 44.353628,
         "elevation": 274.0,
-        "land": true
+        "land": true,
+        "light_score": 9.40160923902399
     },
     "981": {
         "lat_min": 44.331433,
@@ -9817,7 +10543,8 @@
         "center_long": -78.687342,
         "center_lat": 44.353628,
         "elevation": 278.0,
-        "land": true
+        "land": true,
+        "light_score": 1.9670045848133257
     },
     "982": {
         "lat_min": 44.331433,
@@ -9827,7 +10554,8 @@
         "center_long": -78.625053,
         "center_lat": 44.353628,
         "elevation": 261.0,
-        "land": true
+        "land": true,
+        "light_score": 0.07149082565405815
     },
     "983": {
         "lat_min": 44.331433,
@@ -9837,7 +10565,8 @@
         "center_long": -78.562763,
         "center_lat": 44.353628,
         "elevation": 262.0,
-        "land": true
+        "land": true,
+        "light_score": 0.034372815560542266
     },
     "984": {
         "lat_min": 44.331433,
@@ -9847,7 +10576,8 @@
         "center_long": -78.500474,
         "center_lat": 44.353628,
         "elevation": 258.0,
-        "land": true
+        "land": true,
+        "light_score": 0.0317433199600272
     },
     "985": {
         "lat_min": 44.331433,
@@ -9857,7 +10587,8 @@
         "center_long": -78.438186,
         "center_lat": 44.353628,
         "elevation": 265.0,
-        "land": true
+        "land": true,
+        "light_score": 0.03891382230066317
     },
     "986": {
         "lat_min": 44.331433,
@@ -9867,7 +10598,8 @@
         "center_long": -78.375897,
         "center_lat": 44.353628,
         "elevation": 282.0,
-        "land": true
+        "land": true,
+        "light_score": 0.35043349848603167
     },
     "987": {
         "lat_min": 44.331433,
@@ -9877,6 +10609,7 @@
         "center_long": -78.313607,
         "center_lat": 44.353628,
         "elevation": 256.0,
-        "land": true
+        "land": true,
+        "light_score": 1.0131475003055908
     }
 }

@@ -2,6 +2,7 @@
 import json
 import folium
 import branca.colormap as cm
+import math
 
 start_lat = 43.221708
 start_long = -80.649445
@@ -27,6 +28,17 @@ m.fit_bounds(bounds)
 with open("elevations.json", "r") as f:
     regions = json.load(f)
 
+log_scores = [math.log(r["light_score"]) for r in regions.values() if r["land"]]
+min_light, max_light = min(log_scores), max(log_scores)
+
+lightmap = cm.LinearColormap(
+    colors=["#0d0826", "#4b0c6b", "#a52c60", "#ed6925", "#f7d13d"],
+    vmin=min_light,
+    vmax=max_light,
+    caption="Light Pollution",
+)
+lightmap.add_to(m)
+
 land_elevs = [r["elevation"] for r in regions.values() if r["land"]]
 min_elev, max_elev = min(land_elevs), max(land_elevs)
 
@@ -38,9 +50,12 @@ colormap = cm.LinearColormap(
 )
 colormap.add_to(m)
 
-fg_mask = folium.FeatureGroup(name="Lake Mask", show=True)
+
+
+fg_mask = folium.FeatureGroup(name="Lake Mask", show=False)
 fg_elev = folium.FeatureGroup(name="Elevation", show=False)
 fg_labels = folium.FeatureGroup(name="Region IDs", show=False)
+fg_light = folium.FeatureGroup(name="Light Levels", show=True)
 
 
 for region, info in regions.items():
@@ -73,6 +88,24 @@ for region, info in regions.items():
         tooltip=tooltip_text,
     ).add_to(fg_elev)
 
+    if is_land:
+        raw_light = info['light_score']
+        color_val = lightmap(math.log(raw_light))
+        tooltip = f"ID: {region} | Light: {raw_light:.4f} | Elev: {info['elevation']} m"
+    else:
+        color_val = "#999999"
+        tooltip = f"ID: {region} | Lake"
+
+    folium.Rectangle(
+        bounds=rect_bounds,
+        color="#222222" if is_land else "#888888",
+        weight=0.2,
+        fill=True,
+        fill_color=color_val,
+        fill_opacity=0.65 if is_land else 0.15,
+        tooltip=tooltip,
+    ).add_to(fg_light)
+
     folium.Marker(
         location=center,
         icon=folium.DivIcon(
@@ -97,6 +130,7 @@ for region, info in regions.items():
 fg_mask.add_to(m)
 fg_elev.add_to(m)
 fg_labels.add_to(m)
+fg_light.add_to(m)
 
 
 # %%
@@ -110,7 +144,7 @@ fg_village = folium.FeatureGroup(name="Villages", show=False)
 for place in places:
     marker = folium.Circle(
         location = [place['lat'], place['lon']],
-        radius = 500,
+        radius = place['radius_km']/1000,
         color = "crimson",
         weight = 3,
         fill = True,
@@ -133,5 +167,4 @@ fg_village.add_to(m)
 # %%
 folium.LayerControl(collapsed=False).add_to(m)
 m # type: ignore
-
 # %%

@@ -1,7 +1,6 @@
 # %%
 import requests
 import json
-import math
 import time
 
 
@@ -125,7 +124,20 @@ for element in raw_elements:
         continue
 
     raw_pop = tags.get("population")
-    population = int(raw_pop) if raw_pop and raw_pop.isdigit() else None
+
+    if not (raw_pop and raw_pop.isdigit()):
+        if tags['place'] == 'city':
+            population = 135000
+        elif tags['place'] == 'town':
+            population = 25000
+        elif tags['place'] == 'village':
+            population = 2500
+        else:
+            population = None
+    else:
+        population = int(raw_pop)
+
+
 
     places.append({
         "id": element["id"],
@@ -140,6 +152,58 @@ with open("places.json", "w") as f:
     json.dump(places, f, indent=4)
     
 # %%
+import math
+
 with open("places.json", "r") as f:
     places = json.load(f)
 
+max_pop = max(place["population"] for place in places)
+
+for place in places:
+    place["peak_light"] = 10 * (place['population'] / max_pop) ** 0.5
+
+    place['radius_km'] = math.sqrt(place['population'])*5 / 1000
+
+with open("places.json", "w") as f:
+    json.dump(places, f, indent=4)
+
+# %%
+def distance(lat_start, long_start, lat_end, long_end):
+    phi1, lam1 = math.radians(lat_start), math.radians(long_start)
+    phi2, lam2 = math.radians(lat_end), math.radians(long_end)
+
+    d_lam = lam2 - lam1
+    d_lam = (d_lam + math.pi) % (2 * math.pi) - math.pi
+
+    x = d_lam * math.cos((phi1 + phi2)/2)
+    y = phi1 - phi2
+
+    return 6371 * math.hypot(x, y)
+
+for region in regions.values():
+    if not region["land"]:
+        continue
+
+    total_light = 0
+    reg_lat = region['center_lat']
+    reg_long = region['center_long']
+
+    for place in places:
+        dist = distance(reg_lat, reg_long, place['lat'], place['lon'])
+        A = place['peak_light']
+        radius = place['radius_km']
+
+        regional_glow = A * (radius / math.sqrt(dist**2 + radius**2)) ** 2.5
+
+        local_peak = {"city": 6, "town": 3, "village": 1}[place["place"]]
+        local_radius = {"city": 4, "town": 2, "village": 1.5}[place["place"]]
+        local_glow = local_peak * math.exp(-(dist / local_radius) ** 2)
+
+        total_light += local_glow + regional_glow
+
+    region['light_score'] = total_light
+
+with open("elevations.json", "w") as f:
+    json.dump(regions, f, indent=4)
+
+# %%
