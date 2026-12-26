@@ -111,7 +111,7 @@ for element in raw_elements:
         elif tags["place"] == "town":
             population = 25000
         else:
-            population = 2500
+            population = 1000
     else:
         population = int(raw_pop)
 
@@ -124,7 +124,7 @@ for element in raw_elements:
             "place": tags["place"],
             "population": population,
             "peak_light": 10 * math.sqrt(population / max_pop),
-            "radius_km": math.sqrt(population * 0.005),
+            "radius_km": math.sqrt(population)* 0.005,
         }
     )
 

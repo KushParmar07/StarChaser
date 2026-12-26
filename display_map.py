@@ -170,9 +170,48 @@ fg_city.add_to(m, name="fg_city")
 fg_town.add_to(m, name="fg_town")
 fg_village.add_to(m, name="fg_village")
 
+
+# %%
+# Adds stargazing suitability scores to the map
+with open("scored_regions.json", "r") as f:
+    scored_regions = json.load(f)
+
+scores = [r["overall_score"] for r in scored_regions.values()]
+min_score, max_score = min(scores), max(scores)
+
+scoremap = cm.LinearColormap(
+    colors=["#440154", "#3b528b", "#21918c", "#5ec962", "#fde725"],
+    vmin=min_score,
+    vmax=max_score,
+    caption="Stargazing Suitability Score",
+)
+scoremap.add_to(m, name="scoremap")
+
+fg_score = folium.FeatureGroup(name="Suitability Score", show=True)
+
+for region, info in scored_regions.items():
+    rect_bounds = [
+        [info["lat_min"], info["long_min"]],
+        [info["lat_max"], info["long_max"]],
+    ]
+    score = info["overall_score"]
+
+    folium.Rectangle(
+        bounds=rect_bounds,
+        color="#222222",
+        weight=0.2,
+        fill=True,
+        fill_color=scoremap(score),
+        fill_opacity=0.65,
+        tooltip=f"ID: {region} | Score: {score:.4f}",
+    ).add_to(fg_score)
+
+fg_score.add_to(m, name="fg_score")
+
 # %%
 # Adds the layer control and displays the map
 layer_control = folium.LayerControl(collapsed=False).add_to(
     m, name="layer_control"
 )
 m # type: ignore
+# %%
