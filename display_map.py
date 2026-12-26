@@ -2,21 +2,14 @@
 # Creates the map and adds the bounding box
 import json
 import math
-
+from constants import START_LAT, START_LONG, END_LAT, END_LONG, CENTER_LAT, CENTER_LONG
 import branca.colormap as cm
 import folium
 
-start_lat = 43.221708
-start_long = -80.649445
-end_lat = 44.375833
-end_long = -78.282458
 
-center_lat = 43.7987705
-center_long = -79.4659515
+m = folium.Map(location=[CENTER_LAT, CENTER_LONG], zoom_start=8)
 
-m = folium.Map(location=[center_lat, center_long], zoom_start=8)
-
-bounds = [[start_lat, start_long], [end_lat, end_long]]
+bounds = [[START_LAT, START_LONG], [END_LAT, END_LONG]]
 folium.Rectangle(
     bounds=bounds,
     color="blue",
