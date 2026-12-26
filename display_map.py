@@ -1,8 +1,10 @@
-#%%
+# %%
+# Creates the map and adds the bounding box
 import json
-import folium
-import branca.colormap as cm
 import math
+
+import branca.colormap as cm
+import folium
 
 start_lat = 43.221708
 start_long = -80.649445
@@ -24,8 +26,9 @@ folium.Rectangle(
 
 m.fit_bounds(bounds)
 
-#%%
-with open("elevations.json", "r") as f:
+# %%
+# Adds region information to the map
+with open("regions.json", "r") as f:
     regions = json.load(f)
 
 log_scores = [math.log(r["light_score"]) for r in regions.values() if r["land"]]
@@ -37,7 +40,7 @@ lightmap = cm.LinearColormap(
     vmax=max_light,
     caption="Light Pollution",
 )
-lightmap.add_to(m)
+lightmap.add_to(m, name="lightmap")
 
 land_elevs = [r["elevation"] for r in regions.values() if r["land"]]
 min_elev, max_elev = min(land_elevs), max(land_elevs)
@@ -46,11 +49,9 @@ colormap = cm.LinearColormap(
     colors=["#2c3e50", "#2980b9", "#27ae60", "#f1c40f", "#e74c3c"],
     vmin=min_elev,
     vmax=max_elev,
-    caption="Elevation (m)"
+    caption="Elevation (m)",
 )
-colormap.add_to(m)
-
-
+colormap.add_to(m, name="colormap")
 
 fg_mask = folium.FeatureGroup(name="Lake Mask", show=False)
 fg_elev = folium.FeatureGroup(name="Elevation", show=False)
@@ -89,9 +90,12 @@ for region, info in regions.items():
     ).add_to(fg_elev)
 
     if is_land:
-        raw_light = info['light_score']
+        raw_light = info["light_score"]
         color_val = lightmap(math.log(raw_light))
-        tooltip = f"ID: {region} | Light: {raw_light:.4f} | Elev: {info['elevation']} m"
+        tooltip = (
+            f"ID: {region} | Light: {raw_light:.4f} | "
+            f"Elev: {info['elevation']} m"
+        )
     else:
         color_val = "#999999"
         tooltip = f"ID: {region} | Lake"
@@ -127,13 +131,15 @@ for region, info in regions.items():
         ),
     ).add_to(fg_labels)
 
-fg_mask.add_to(m)
-fg_elev.add_to(m)
-fg_labels.add_to(m)
-fg_light.add_to(m)
+# Adds each layer with a name so it gets replaced if this cell is rerun
+fg_mask.add_to(m, name="fg_mask")
+fg_elev.add_to(m, name="fg_elev")
+fg_labels.add_to(m, name="fg_labels")
+fg_light.add_to(m, name="fg_light")
 
 
 # %%
+# Adds city, town, and village markers to the map
 with open("places.json", "r") as f:
     places = json.load(f)
 
@@ -143,28 +149,30 @@ fg_village = folium.FeatureGroup(name="Villages", show=False)
 
 for place in places:
     marker = folium.Circle(
-        location = [place['lat'], place['lon']],
-        radius = place['radius_km']/1000,
-        color = "crimson",
-        weight = 3,
-        fill = True,
-        fill_opacity = 0.5,
-        popup = f"{place['name']}\nPop: {place['population']}"
+        location=[place["lat"], place["lon"]],
+        radius=place["radius_km"] / 1000,
+        color="crimson",
+        weight=3,
+        fill=True,
+        fill_opacity=0.5,
+        popup=f"{place['name']}\nPop: {place['population']}",
     )
 
-    match place['place']:
-        case 'city':
+    match place["place"]:
+        case "city":
             marker.add_to(fg_city)
-        case 'town':
+        case "town":
             marker.add_to(fg_town)
-        case 'village':
+        case "village":
             marker.add_to(fg_village)
 
-fg_city.add_to(m)
-fg_town.add_to(m)
-fg_village.add_to(m)
+fg_city.add_to(m, name="fg_city")
+fg_town.add_to(m, name="fg_town")
+fg_village.add_to(m, name="fg_village")
 
 # %%
-folium.LayerControl(collapsed=False).add_to(m)
+# Adds the layer control and displays the map
+layer_control = folium.LayerControl(collapsed=False).add_to(
+    m, name="layer_control"
+)
 m # type: ignore
-# %%
