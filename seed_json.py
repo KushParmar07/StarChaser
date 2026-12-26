@@ -1,7 +1,7 @@
 import json
 import math
 import time
-
+import numpy as np
 import requests
 
 start_lat = 43.221708
@@ -174,6 +174,42 @@ for region in regions.values():
 
     region["light_score"] = total_light
 
-# Stores all regions to json
+
+#Get all weather anchor points
+w_lats = np.linspace(start_lat, end_lat, 5)
+w_longs = np.linspace(start_long, end_long, 8)
+
+weather_points = {}
+i = 0
+for lat in w_lats:
+    for long in w_longs:
+        weather_points[f"w_{i}"] = {"lat": float(lat), "long": float(long)}
+        i += 1
+
+#Link each region to its closest weather anchor point, add weather points to json
+used_weather_ids = set()
+
+for r_id, info in regions.items():
+    if not info["land"]:
+        continue
+    r_lat, r_long = info["center_lat"], info["center_long"]
+
+    closest_w_id = min(
+        weather_points.keys(),
+        key=lambda wid: (weather_points[wid]["lat"] - r_lat) ** 2
+        + ((weather_points[wid]["long"] - r_long) * np.cos(np.radians(r_lat))) ** 2, #using lambda function to calculate min squared distance of keys to region
+    )
+
+    regions[r_id]["weather_id"] = closest_w_id
+    used_weather_ids.add(closest_w_id)
+
+#Stores all regions to json
 with open("regions.json", "w") as f:
     json.dump(regions, f, indent=4)
+
+
+active_weather_points = {
+    wid: coords for wid, coords in weather_points.items() if wid in used_weather_ids #truncate any weather ids that aren't associatd with land region
+}
+with open("weather_points.json", "w") as f:
+    json.dump(active_weather_points, f, indent=4)
