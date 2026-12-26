@@ -172,42 +172,72 @@ fg_village.add_to(m, name="fg_village")
 
 
 # %%
-# Adds stargazing suitability scores to the map
-with open("scored_regions.json", "r") as f:
-    scored_regions = json.load(f)
+# Adds hourly stargazing suitability scores with a time slider
+from folium.plugins import TimestampedGeoJson
 
-scores = [r["overall_score"] for r in scored_regions.values()]
-min_score, max_score = min(scores), max(scores)
+with open("scored_regions.json", "r") as f:
+    scored_data = json.load(f)
+
+hours = scored_data["hours"]
+scored_regions = scored_data["regions"]
 
 scoremap = cm.LinearColormap(
     colors=["#440154", "#3b528b", "#21918c", "#5ec962", "#fde725"],
-    vmin=min_score,
-    vmax=max_score,
+    vmin=0.0,
+    vmax=1.0,
     caption="Stargazing Suitability Score",
 )
 scoremap.add_to(m, name="scoremap")
 
-fg_score = folium.FeatureGroup(name="Suitability Score", show=True)
+features = []
+for h_idx, hour_str in enumerate(hours):
+    for region, info in scored_regions.items():
+        score = info["scores"][h_idx]
+        color = scoremap(score)
+        
+        lat_min, lat_max = info["lat_min"], info["lat_max"]
+        lon_min, lon_max = info["long_min"], info["long_max"]
 
-for region, info in scored_regions.items():
-    rect_bounds = [
-        [info["lat_min"], info["long_min"]],
-        [info["lat_max"], info["long_max"]],
-    ]
-    score = info["overall_score"]
+        features.append({
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [[
+                    [lon_min, lat_min],
+                    [lon_max, lat_min],
+                    [lon_max, lat_max],
+                    [lon_min, lat_max],
+                    [lon_min, lat_min],
+                ]],
+            },
+            "properties": {
+                "time": f"{hour_str}:00",  
+                "tooltip": f"ID: {region} | {hour_str} | Score: {score:.4f}",
+                "style": {
+                    "color": "#222222",
+                    "weight": 0.2,
+                    "fillColor": color,
+                    "fillOpacity": 0.65,
+                },
+            },
+        })
 
-    folium.Rectangle(
-        bounds=rect_bounds,
-        color="#222222",
-        weight=0.2,
-        fill=True,
-        fill_color=scoremap(score),
-        fill_opacity=0.65,
-        tooltip=f"ID: {region} | Score: {score:.4f}",
-    ).add_to(fg_score)
+fg_score = folium.FeatureGroup(name="Suitability Score (Hourly)", show=True)
+
+TimestampedGeoJson(
+    {"type": "FeatureCollection", "features": features},
+    period="PT1H",
+    duration="PT1H",
+    add_last_point=False,
+    auto_play=False,
+    loop=False,
+    max_speed=2,
+    loop_button=True,
+    date_options="YYYY-MM-DD HH:00",
+    time_slider_drag_update=True,
+).add_to(m)
 
 fg_score.add_to(m, name="fg_score")
-
 # %%
 # Adds the layer control and displays the map
 layer_control = folium.LayerControl(collapsed=False).add_to(

@@ -25,7 +25,7 @@ dusk_time = ephem.localtime(obs.next_setting(ephem.Sun(), use_center=True))
 
 
 #Get cloud cover and visibility per weather region and store in weather.json
-start_time = dusk_time.replace(minute=0, second=0, microsecond=0) + timedelta(hours=dusk_time.minute // 30)
+start_time = dusk_time.replace(minute=0, second=0, microsecond=0) - timedelta(hours=dusk_time.minute // 30)
 start_time = start_time.strftime("%Y-%m-%dT%H:00")
 
 with open("weather_points.json", "r") as f:
@@ -52,7 +52,7 @@ response = response.json()
 
 all_times = response[0]['hourly']["time"]
 start_idx = all_times.index(start_time)
-end_idx = start_idx + 8
+end_idx = start_idx + 9
 
 points = {}
 
