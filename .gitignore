@@ -1,2 +1,9 @@
-.vscode/
+__pycache__/
+*.pyc
+.env
+weather.json
+scored_regions.json
 *.json
+!regions.json
+!places.json
+!weather_points.json

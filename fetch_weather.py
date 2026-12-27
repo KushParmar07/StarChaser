@@ -4,6 +4,21 @@ import json
 import requests
 from zoneinfo import ZoneInfo
 from constants import CENTER_LAT, CENTER_LONG
+import time
+
+# Helper function to retry fetch if it fails
+def fetch_with_retry(url, params=None, retries=3, delay=5, timeout=30):
+    for attempt in range(1, retries + 1):
+        try:
+            res = requests.get(url, params=params, timeout=timeout)
+            res.raise_for_status()
+            return res.json()
+        except requests.RequestException as e:
+            print(f"Attempt {attempt}/{retries} failed: {e}")
+            if attempt == retries:
+                raise
+            time.sleep(delay)
+    raise RuntimeError(f"Failed to fetch {url} after {retries} attempts")
 
 # Gets time sun is 18 degrees bellow horizon
 def get_sundown():
@@ -49,10 +64,8 @@ def get_weather(dusk_time):
     "past_days": 1
 }
 
-    response = requests.get(open_meteo_endpoint, params=params, timeout=30)
-    response.raise_for_status()
+    response = fetch_with_retry(open_meteo_endpoint, params=params)
 
-    response = response.json()
 
     all_times = response[0]['hourly']["time"]
     start_idx = all_times.index(start_time)

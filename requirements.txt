@@ -1,0 +1,7 @@
+branca==0.8.1
+folium==0.20.0
+numpy==2.5.5
+pyephem==9.99
+Requests==2.34.2
+boto3==1.45.8
+tzdata==2026.6
