@@ -1,0 +1,1344 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>StarChaser — Observatory Field Atlas</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@300;400;500;600&family=Space+Grotesk:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            serif: ['"Instrument Serif"', 'Georgia', 'serif'],
+            sans: ['"Space Grotesk"', 'system-ui', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          },
+          colors: {
+            obsidian: '#09070F',
+            panel: '#120E1D',
+            borderline: '#271F3A',
+            starlight: '#C8B6FF',
+            silver: '#F3EFFA',
+            slateviolet: '#9488B0',
+            brass: '#E6C77E',
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    :root {
+      color-scheme: dark;
+      --hairline: #271F3A;
+      --hairline-strong: rgba(200, 182, 255, 0.34);
+    }
+
+    * { box-sizing: border-box; }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background-color: #09070F;
+      color: #F3EFFA;
+      font-family: 'Space Grotesk', system-ui, sans-serif;
+      overflow-x: hidden;
+      min-height: 100dvh;
+    }
+
+    .hairline-b { border-bottom: 1px solid var(--hairline); }
+    .hairline-t { border-top: 1px solid var(--hairline); }
+    .hairline-l { border-left: 1px solid var(--hairline); }
+    .hairline-r { border-right: 1px solid var(--hairline); }
+    .hairline-all { border: 1px solid var(--hairline); }
+
+    /* Subtle dark-purple nebula haze on landing */
+    .nebula-haze {
+      background:
+        radial-gradient(ellipse 52% 42% at 50% 48%, rgba(110, 74, 195, 0.14) 0%, rgba(44, 24, 92, 0.08) 45%, transparent 74%),
+        radial-gradient(circle at 20% 78%, rgba(74, 52, 135, 0.08) 0%, transparent 45%),
+        radial-gradient(circle at 82% 24%, rgba(200, 182, 255, 0.06) 0%, transparent 40%),
+        #09070F;
+    }
+
+    /* Sharp editorial buttons */
+    .btn-editorial {
+      border: 1px solid rgba(200, 182, 255, 0.5);
+      background: rgba(200, 182, 255, 0.06);
+      color: #F3EFFA;
+      border-radius: 2px;
+      transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+    }
+    .btn-editorial:hover {
+      background: #F3EFFA;
+      color: #09070F;
+      border-color: #F3EFFA;
+    }
+
+    .btn-ghost {
+      border: 1px solid var(--hairline-strong);
+      background: transparent;
+      color: #C8B6FF;
+      border-radius: 2px;
+      transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+    }
+    .btn-ghost:hover {
+      border-color: rgba(200, 182, 255, 0.65);
+      background: rgba(200, 182, 255, 0.08);
+      color: #F3EFFA;
+    }
+
+    /* Custom sharp range slider */
+    input[type='range'].atlas-slider {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 100%;
+      height: 2px;
+      background: #271F3A;
+      outline: none;
+      cursor: pointer;
+    }
+    input[type='range'].atlas-slider::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 12px;
+      height: 20px;
+      border-radius: 1px;
+      background: #E6C77E;
+      border: 1px solid #09070F;
+      box-shadow: 0 0 12px rgba(230, 199, 126, 0.55);
+      transition: transform 0.12s ease;
+    }
+    input[type='range'].atlas-slider::-webkit-slider-thumb:hover {
+      transform: scaleY(1.12);
+    }
+    input[type='range'].atlas-slider::-moz-range-thumb {
+      width: 12px;
+      height: 20px;
+      border-radius: 1px;
+      background: #E6C77E;
+      border: 1px solid #09070F;
+      box-shadow: 0 0 12px rgba(230, 199, 126, 0.55);
+    }
+
+    .view-enter { animation: viewFade 0.22s ease forwards; }
+    @keyframes viewFade {
+      from { opacity: 0; transform: translateY(3px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Responsive layout (< 900px stacks map on top + panel below) */
+    .workspace-shell {
+      display: flex;
+      flex-direction: column;
+      min-height: calc(100dvh - 2.75rem);
+    }
+    .workspace-map-pane {
+      width: 100%;
+      height: 45dvh;
+      min-height: 280px;
+      border-bottom: 1px solid var(--hairline);
+    }
+    .workspace-side-pane {
+      width: 100%;
+      flex: 1;
+    }
+    @media (min-width: 900px) {
+      .workspace-shell {
+        flex-direction: row;
+        height: calc(100dvh - 2.75rem);
+      }
+      .workspace-map-pane {
+        flex: 1;
+        width: auto;
+        height: 100%;
+        border-bottom: none;
+        border-right: 1px solid var(--hairline);
+      }
+      .workspace-side-pane {
+        width: 100%;
+        max-width: 400px;
+        height: 100%;
+        overflow-y: auto;
+      }
+    }
+
+    /* Spot row hover state */
+    .spot-row {
+      transition: background-color 0.15s ease, border-color 0.15s ease;
+    }
+    .spot-row:hover {
+      background: rgba(200, 182, 255, 0.06);
+      border-color: rgba(200, 182, 255, 0.45);
+    }
+    .spot-row.active-spot {
+      background: rgba(230, 199, 126, 0.08);
+      border-color: rgba(230, 199, 126, 0.65);
+    }
+  </style>
+</head>
+<body class="bg-obsidian text-silver selection:bg-starlight/25 selection:text-silver flex flex-col min-h-[100dvh]">
+
+  <!-- TOP MINIMAL PREVIEW BAR -->
+  <nav class="sticky top-0 z-[1000] h-11 w-full bg-obsidian/95 backdrop-blur-md hairline-b px-4 sm:px-6 flex items-center justify-between shrink-0">
+    <div class="flex items-center gap-2.5">
+      <span class="h-1.5 w-1.5 bg-brass inline-block"></span>
+      <span class="font-mono text-[11px] tracking-[0.18em] uppercase text-silver/90">StarChaser</span>
+    </div>
+
+    <div class="flex items-center gap-1 sm:gap-2 font-mono text-[11px]">
+      <button id="tabLanding" onclick="switchView('landing')" class="px-2 sm:px-2.5 py-1 transition-colors border-b border-transparent text-slateviolet hover:text-silver cursor-pointer">01 Landing</button>
+      <span class="text-slateviolet/30">·</span>
+      <button id="tabSetup" onclick="switchView('setup')" class="px-2 sm:px-2.5 py-1 transition-colors border-b border-transparent text-slateviolet hover:text-silver cursor-pointer">02 Setup</button>
+      <span class="text-slateviolet/30">·</span>
+      <button id="tabResults" onclick="switchView('results')" disabled title="Complete Setup first" class="px-2 sm:px-2.5 py-1 transition-colors border-b border-transparent text-slateviolet/35 cursor-not-allowed">03 Results</button>
+    </div>
+  </nav>
+
+  <!-- ===================================================================== -->
+  <!-- VIEW 01 — LANDING                                                     -->
+  <!-- ===================================================================== -->
+  <section id="viewLanding" class="relative flex-1 min-h-[calc(100dvh-2.75rem)] w-full nebula-haze flex flex-col justify-between overflow-hidden">
+    <canvas id="starfieldCanvas" class="pointer-events-none absolute inset-0 w-full h-full"></canvas>
+
+    <main class="relative z-10 flex-1 flex flex-col items-center justify-center px-6 text-center py-10">
+      <!-- Fancy italic serif epigraph with hairline ticks -->
+      <div class="mb-6 flex items-center justify-center gap-3 sm:gap-4" style="color: #c9b8f5;">
+        <span class="h-[1px] w-6 sm:w-10 bg-starlight/30 inline-block"></span>
+        <span class="font-serif italic text-base sm:text-lg tracking-[0.14em] leading-none" style="text-shadow: 0 0 18px rgba(201, 184, 245, 0.28);">
+          Ad Astra per Aspera
+        </span>
+        <span class="h-[1px] w-6 sm:w-10 bg-starlight/30 inline-block"></span>
+      </div>
+
+      <span class="font-mono text-[10px] sm:text-[11px] tracking-[0.24em] text-slateviolet uppercase mb-4">
+        Serving the Greater GTA
+      </span>
+
+      <h1 class="font-serif text-6xl sm:text-8xl lg:text-[7.2rem] leading-[0.95] tracking-[-0.02em] text-silver font-normal">
+        StarChaser
+      </h1>
+
+      <p class="mt-6 max-w-md text-sm sm:text-[15px] text-slateviolet leading-relaxed tracking-wide">
+        Find the clearest, darkest skies near you tonight.
+      </p>
+
+      <div class="mt-10">
+        <button onclick="switchView('setup')" class="btn-editorial px-8 py-3.5 font-mono text-xs tracking-[0.18em] uppercase inline-flex items-center gap-3 cursor-pointer">
+          <span>Start Chasing</span>
+          <span aria-hidden="true">→</span>
+        </button>
+      </div>
+    </main>
+
+    <footer class="relative z-10 w-full hairline-t bg-obsidian/70 backdrop-blur-sm">
+      <div class="w-full px-6 py-3.5 grid grid-cols-1 sm:grid-cols-3 items-center gap-2 font-mono text-[10px] tracking-[0.14em] text-slateviolet/80 uppercase">
+        <!-- Left spacer (hidden on mobile) -->
+        <div class="hidden sm:block"></div>
+
+        <!-- Center column: GitHub · Kush Parmar · LinkedIn -->
+        <div class="flex items-center justify-center gap-3">
+          <a href="#github" title="Paste your GitHub repository URL here" class="hover:text-brass transition-colors">GitHub</a>
+          <span class="text-slateviolet/40">·</span>
+          <span class="text-silver/90">Kush Parmar</span>
+          <span class="text-slateviolet/40">·</span>
+          <a href="#linkedin" title="Paste your LinkedIn profile URL here" class="hover:text-brass transition-colors">LinkedIn</a>
+        </div>
+
+        <!-- Right column: Data source -->
+        <div class="text-center sm:text-right">
+          <span>Data: <span class="text-silver">Open-Meteo</span></span>
+        </div>
+      </div>
+    </footer>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- VIEW 02 — SETUP (Accurate km Preview Circle + Location Options)       -->
+  <!-- ===================================================================== -->
+  <section id="viewSetup" class="hidden workspace-shell">
+    <div class="workspace-map-pane relative bg-obsidian overflow-hidden">
+      <!--
+        NOTE FOR REACT PRODUCTION:
+        Replace this built-in Canvas dark vector basemap with CARTO Dark Matter tiles
+        (https://basemaps.cartocdn.com/rastertiles/dark_all/{z}/{x}/{y}.png?key=YOUR_KEY)
+        inside Leaflet or MapLibre to avoid OpenStreetMap 403 referer blocks.
+      -->
+      <canvas id="setupCanvas" class="w-full h-full block"></canvas>
+
+      <div class="pointer-events-none absolute top-3 left-3 z-10 bg-obsidian/85 backdrop-blur-sm hairline-all px-3 py-1.5 font-mono text-[10px] tracking-[0.14em] uppercase text-slateviolet flex items-center gap-2">
+        <span class="h-1.5 w-1.5 bg-starlight inline-block"></span>
+        <span id="setupMapTag">Southern Ontario · 50 km radius</span>
+      </div>
+
+      <!-- Loading overlay triggered on "Go →" -->
+      <div id="loadingOverlay" class="hidden absolute inset-0 z-20 bg-obsidian/92 backdrop-blur-sm flex flex-col items-center justify-center gap-4 px-6 text-center">
+        <div class="w-44 h-[2px] bg-borderline overflow-hidden relative">
+          <div id="loadingBar" class="absolute inset-y-0 left-0 bg-brass transition-all duration-500 ease-out" style="width: 15%;"></div>
+        </div>
+        <div>
+          <p class="font-mono text-[11px] tracking-[0.2em] uppercase text-silver">Preparing your sky map...</p>
+          <p class="mt-1 font-mono text-[10px] text-slateviolet">Scoring 26 × 38 grid across 8 hours</p>
+        </div>
+      </div>
+    </div>
+
+    <aside class="workspace-side-pane bg-panel flex flex-col justify-between">
+      <div class="p-5 sm:p-7 flex flex-col gap-6">
+
+        <!-- Step 01: Location -->
+        <div class="pb-6 hairline-b">
+          <div class="flex items-center justify-between mb-3">
+            <span class="font-mono text-[10px] tracking-[0.2em] uppercase text-brass">01 / Starting Point</span>
+            <span id="setupLocStatus" class="font-mono text-[10px] uppercase tracking-[0.12em] text-starlight">Selected</span>
+          </div>
+
+          <h2 class="font-serif text-3xl text-silver font-normal tracking-tight leading-none">Center Your Search</h2>
+          <p class="mt-2 text-xs text-slateviolet leading-relaxed">
+            Share your location to see distances to the darkest spots, or browse all of Southern Ontario freely.
+          </p>
+
+          <div class="mt-4 hairline-all bg-obsidian/80 px-3 py-2 flex items-center justify-between font-mono text-[11px]">
+            <span id="setupCoordsDisplay" class="text-silver">43.8975° N, 78.9429° W</span>
+            <span id="setupPlaceDisplay" class="text-[10px] text-brass uppercase">Whitby</span>
+          </div>
+
+          <div class="mt-3 grid grid-cols-1 sm:grid-cols-2 gap-2">
+            <button id="btnAllowLocation" onclick="requestBrowserLocation()" class="btn-ghost py-2.5 px-3 font-mono text-[10px] tracking-[0.14em] uppercase cursor-pointer flex items-center justify-center gap-1.5">
+              <span>◎</span>
+              <span>Use My Location</span>
+            </button>
+            <button id="btnBrowseNoLoc" onclick="browseWithoutLocation()" class="hairline-all bg-obsidian/60 hover:border-starlight/60 hover:text-silver text-slateviolet py-2.5 px-3 font-mono text-[10px] tracking-[0.14em] uppercase cursor-pointer transition-colors">
+              Browse Without Location
+            </button>
+          </div>
+
+          <!-- Updated City List (no Hamilton, Barrie, or Peterborough) -->
+          <div class="mt-4">
+            <div class="font-mono text-[9.5px] uppercase tracking-[0.16em] text-slateviolet/70 mb-1.5">Or jump to city</div>
+            <div class="grid grid-cols-4 gap-1">
+              <button onclick="selectPresetCity('Toronto')" data-city="Toronto" class="city-btn hairline-all py-1.5 font-mono text-[10px] text-slateviolet hover:text-silver hover:border-starlight/50 transition-colors cursor-pointer">Toronto</button>
+              <button onclick="selectPresetCity('Mississauga')" data-city="Mississauga" class="city-btn hairline-all py-1.5 font-mono text-[10px] text-slateviolet hover:text-silver hover:border-starlight/50 transition-colors cursor-pointer">Mississauga</button>
+              <button onclick="selectPresetCity('Markham')" data-city="Markham" class="city-btn hairline-all py-1.5 font-mono text-[10px] text-slateviolet hover:text-silver hover:border-starlight/50 transition-colors cursor-pointer">Markham</button>
+              <button onclick="selectPresetCity('Orangeville')" data-city="Orangeville" class="city-btn hairline-all py-1.5 font-mono text-[10px] text-slateviolet hover:text-silver hover:border-starlight/50 transition-colors cursor-pointer">Orangeville</button>
+              <button onclick="selectPresetCity('Kitchener')" data-city="Kitchener" class="city-btn hairline-all py-1.5 font-mono text-[10px] text-slateviolet hover:text-silver hover:border-starlight/50 transition-colors cursor-pointer">Kitchener</button>
+              <button onclick="selectPresetCity('Guelph')" data-city="Guelph" class="city-btn hairline-all py-1.5 font-mono text-[10px] text-slateviolet hover:text-silver hover:border-starlight/50 transition-colors cursor-pointer">Guelph</button>
+              <button onclick="selectPresetCity('Whitby')" data-city="Whitby" class="city-btn hairline-all py-1.5 font-mono text-[10px] text-slateviolet hover:text-silver hover:border-starlight/50 transition-colors cursor-pointer">Whitby</button>
+              <button onclick="selectPresetCity('Oshawa')" data-city="Oshawa" class="city-btn hairline-all py-1.5 font-mono text-[10px] text-slateviolet hover:text-silver hover:border-starlight/50 transition-colors cursor-pointer">Oshawa</button>
+            </div>
+          </div>
+
+          <p id="geoFeedback" class="hidden mt-2 font-mono text-[10px] text-brass/90"></p>
+        </div>
+
+        <!-- Step 02: Smooth Magnetic 5–200 km Radius Slider -->
+        <div>
+          <div class="flex items-center justify-between mb-2">
+            <span class="font-mono text-[10px] tracking-[0.2em] uppercase text-brass">02 / Travel Radius</span>
+            <span class="font-mono text-sm text-silver"><span id="setupRadiusReadout">50</span> km</span>
+          </div>
+
+          <p class="text-xs text-slateviolet leading-relaxed mb-4">
+            Drag to choose how far you're willing to drive. Snaps cleanly at key milestones and adjusts live on the Results map.
+          </p>
+
+          <input
+            id="setupRadiusSlider"
+            type="range"
+            min="5"
+            max="200"
+            step="1"
+            value="50"
+            oninput="handleRadiusInput(Number(this.value))"
+            class="atlas-slider"
+          />
+          <div class="mt-2 flex justify-between font-mono text-[9.5px] text-slateviolet/75">
+            <span>5</span>
+            <span>25</span>
+            <span>50</span>
+            <span>75</span>
+            <span>100</span>
+            <span>150</span>
+            <span>200 km</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="p-5 sm:p-7 pt-4 hairline-t bg-obsidian/40 shrink-0">
+        <button onclick="triggerGo()" class="btn-editorial w-full py-3.5 font-mono text-xs tracking-[0.2em] uppercase flex items-center justify-center gap-3 cursor-pointer">
+          <span>Go</span>
+          <span aria-hidden="true">→</span>
+        </button>
+      </div>
+    </aside>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- VIEW 03 — RESULTS (Live Radius Slider + Interactive Map + Top 3)      -->
+  <!-- ===================================================================== -->
+  <section id="viewResults" class="hidden workspace-shell">
+
+    <!-- Map Pane: Interactive Canvas Heatmap + Pan/Zoom + Hourly Slider -->
+    <div class="workspace-map-pane flex flex-col bg-obsidian overflow-hidden">
+      <div class="relative flex-1 w-full min-h-0">
+        <canvas id="resultsCanvas" class="w-full h-full block cursor-grab active:cursor-grabbing"></canvas>
+
+        <!-- Compact Floating Map Controls -->
+        <div class="absolute top-3 right-3 z-10 flex flex-col hairline-all bg-obsidian/90 backdrop-blur-sm">
+          <button onclick="zoomResultsBy(1.3)" title="Zoom in" class="w-9 h-9 flex items-center justify-center font-mono text-sm text-silver hover:text-brass hover:bg-panel transition-colors hairline-b cursor-pointer">+</button>
+          <button onclick="zoomResultsBy(1 / 1.3)" title="Zoom out" class="w-9 h-9 flex items-center justify-center font-mono text-sm text-silver hover:text-brass hover:bg-panel transition-colors hairline-b cursor-pointer">−</button>
+          <button onclick="recenterResults()" title="Recenter map" class="w-9 h-9 flex items-center justify-center font-mono text-xs text-starlight hover:text-brass hover:bg-panel transition-colors cursor-pointer">⌖</button>
+        </div>
+
+        <!-- Subtle floating status chip -->
+        <div class="pointer-events-none absolute top-3 left-3 z-10 bg-obsidian/85 backdrop-blur-sm hairline-all px-3 py-1.5 font-mono text-[10px] tracking-[0.12em] uppercase text-slateviolet flex items-center gap-2">
+          <span class="h-1.5 w-1.5 bg-brass inline-block"></span>
+          <span id="resultsMapStatus">Visible Area · 50 km radius</span>
+        </div>
+      </div>
+
+      <!-- Interactive Hourly Time Slider Bar -->
+      <div class="hairline-t bg-obsidian px-4 sm:px-5 py-3 flex items-center justify-between gap-3 shrink-0">
+        <div class="flex items-center gap-2 font-mono text-[10px] uppercase tracking-[0.14em] text-slateviolet">
+          <span class="h-1.5 w-1.5 bg-brass inline-block"></span>
+          <span>Live View: <span id="mapFooterTime" class="text-silver">7:00 PM EST</span></span>
+        </div>
+        <span class="font-mono text-[9.5px] uppercase tracking-[0.14em] text-slateviolet/70 hidden sm:inline">Scroll to zoom · Drag to pan</span>
+      </div>
+    </div>
+
+    <!-- Side / Bottom Actionable Panel (Clean Hierarchy: Viewing Time -> Best Time -> Top 3 -> Radius) -->
+    <aside class="workspace-side-pane bg-panel flex flex-col justify-between">
+      <div class="flex flex-col">
+
+        <!-- 1. PRIMARY HEADER: Currently Selected Viewing Time + Hourly Slider -->
+        <!-- 1. PRIMARY HEADER: Currently Selected Viewing Time + Best Time Tonight (Radius-Scoped) -->
+        <div class="p-4 sm:p-6 hairline-b bg-obsidian/45">
+          <div class="flex items-start justify-between gap-3">
+            <!-- Left: Play/Pause + Large Active Time -->
+            <div class="flex items-center gap-3 min-w-0">
+              <button id="btnPlay" onclick="togglePlay()" class="btn-ghost min-w-[44px] min-h-[44px] flex items-center justify-center font-mono text-xs cursor-pointer shrink-0" title="Play / Pause hourly forecast" aria-label="Play or Pause">
+                <span id="playSymbol">▶</span>
+              </button>
+              <div class="min-w-0">
+                <span class="font-mono text-[9.5px] tracking-[0.2em] uppercase text-starlight flex items-center gap-1.5">
+                  <span class="h-1.5 w-1.5 bg-starlight inline-block"></span>
+                  Viewing
+                </span>
+                <div class="flex items-baseline gap-1.5 mt-0.5">
+                  <h2 id="sliderTimeLabel" class="font-serif text-4xl sm:text-5xl text-silver font-normal tracking-tight leading-none">7:00 PM</h2>
+                  <span class="font-mono text-[10px] uppercase tracking-[0.12em] text-slateviolet">EST</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right (Next to time in smaller text): Best time tonight for THIS radius -->
+            <div class="text-right shrink-0 hairline-l pl-3 flex flex-col items-end justify-center">
+              <span class="font-mono text-[9px] tracking-[0.14em] uppercase text-brass">Best time tonight</span>
+              <span id="readoutBestHour" class="mt-1 font-mono text-sm text-silver">9:00 PM</span>
+            </div>
+          </div>
+
+          <!-- 2. Hourly Time Slider directly below -->
+          <div class="mt-4">
+            <input id="hourSlider" type="range" min="0" max="7" step="1" value="0" oninput="setHour(Number(this.value))" class="atlas-slider" />
+            <div class="mt-1.5 flex justify-between font-mono text-[9.5px] text-slateviolet/75">
+              <span>19:00</span>
+              <span>20:00</span>
+              <span>21:00</span>
+              <span>22:00</span>
+              <span>23:00</span>
+              <span>00:00</span>
+              <span>01:00</span>
+              <span>02:00</span>
+            </div>
+          </div>
+
+          <!-- 3. Live Search Radius Slider directly underneath hourly time slider -->
+          <div class="mt-5 pt-4 hairline-t">
+            <div class="flex items-center justify-between mb-2">
+              <span class="font-mono text-[10px] tracking-[0.18em] uppercase text-slateviolet">Search Radius</span>
+              <span class="font-mono text-xs text-silver"><span id="resultsRadiusReadout">50</span> km</span>
+            </div>
+            <input
+              id="resultsRadiusSlider"
+              type="range"
+              min="5"
+              max="200"
+              step="1"
+              value="50"
+              oninput="handleRadiusInput(Number(this.value))"
+              class="atlas-slider"
+            />
+            <div class="relative mt-2 h-3 font-mono text-[9px] text-slateviolet/65">
+              <span class="absolute left-0">5</span>
+              <span class="absolute -translate-x-1/2" style="left: 23.08%;">50</span>
+              <span class="absolute -translate-x-1/2" style="left: 48.72%;">100</span>
+              <span class="absolute -translate-x-1/2" style="left: 74.36%;">150</span>
+              <span class="absolute right-0">200 km</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4. Top 3 Spots at [active time] -->
+        <div class="p-4 sm:p-6 hairline-b">
+          <div class="flex items-center justify-between mb-3">
+            <span id="topSpotsHeading" class="font-mono text-[10px] tracking-[0.18em] uppercase text-slateviolet">Top 3 spots at 7:00 PM</span>
+            <span id="activeCellsCount" class="font-mono text-[9.5px] text-slateviolet/70 uppercase">0 in radius</span>
+          </div>
+
+          <div id="topSpotsList" class="flex flex-col gap-2">
+            <!-- Dynamically populated -->
+          </div>
+        </div>
+
+        <!-- Compact Legend -->
+        <div class="px-5 py-4">
+          <div class="flex items-center justify-between font-mono text-[9.5px] uppercase tracking-[0.16em] text-slateviolet mb-2">
+            <span>Sky Quality</span>
+            <span>Overcast → Clear & Dark</span>
+          </div>
+          <div class="h-2 w-full" style="background: linear-gradient(90deg, #1b0b30 0%, #3b1e68 25%, #206187 50%, #1ea695 75%, #e6c77e 100%);"></div>
+        </div>
+      </div>
+
+      <div class="p-4 sm:p-5 hairline-t bg-obsidian/40 flex items-center justify-between shrink-0">
+        <button onclick="switchView('setup')" class="btn-ghost px-3.5 py-2 font-mono text-[10px] tracking-[0.16em] uppercase cursor-pointer">← Change Location</button>
+        <span class="font-mono text-[9.5px] text-slateviolet/70 uppercase">5 km grid</span>
+      </div>
+    </aside>
+  </section>
+
+  <script>
+    // =========================================================================
+    // 1. SOUTHERN ONTARIO GRID & ACCURATE KILOMETER SCALING
+    // =========================================================================
+    const GRID = {
+      latMin: 43.221708,
+      latMax: 44.375833,
+      lonMin: -80.649445,
+      lonMax: -78.282458,
+      rows: 26,
+      cols: 38,
+    };
+
+    const MID_LAT_RAD = (((GRID.latMin + GRID.latMax) / 2) * Math.PI) / 180;
+    const KM_PER_DEG_LAT = 111.132;
+    const KM_PER_DEG_LON = 111.320 * Math.cos(MID_LAT_RAD);
+
+    // True physical box dimensions (~128.3 km tall x ~190.0 km wide)
+    const WORLD_KM_W = (GRID.lonMax - GRID.lonMin) * KM_PER_DEG_LON;
+    const WORLD_KM_H = (GRID.latMax - GRID.latMin) * KM_PER_DEG_LAT;
+
+    const HOURS = ['19:00', '20:00', '21:00', '22:00', '23:00', '00:00', '01:00', '02:00'];
+    const HOURS_12H = ['7:00 PM', '8:00 PM', '9:00 PM', '10:00 PM', '11:00 PM', '12:00 AM', '1:00 AM', '2:00 AM'];
+    const SNAP_POINTS = [10, 25, 50, 75, 100, 150, 200];
+
+    // Updated city list (no Hamilton, Barrie, or Peterborough)
+    const CITIES = {
+      Toronto:     { lat: 43.6532, lon: -79.3832, intensity: 1.00, sigma: 0.24 },
+      Mississauga: { lat: 43.5789, lon: -79.6583, intensity: 0.86, sigma: 0.17 },
+      Markham:     { lat: 43.8668, lon: -79.2663, intensity: 0.72, sigma: 0.14 },
+      Orangeville: { lat: 43.9168, lon: -80.0997, intensity: 0.42, sigma: 0.09 },
+      Kitchener:   { lat: 43.4516, lon: -80.4925, intensity: 0.74, sigma: 0.14 },
+      Guelph:      { lat: 43.5448, lon: -80.2482, intensity: 0.60, sigma: 0.11 },
+      Whitby:      { lat: 43.8975, lon: -78.9429, intensity: 0.56, sigma: 0.11 },
+      Oshawa:      { lat: 43.8971, lon: -78.8658, intensity: 0.66, sigma: 0.13 },
+    };
+
+    // Simplified Lake Ontario shoreline polygon (for water mask & basemap visual)
+    const LAKE_ONTARIO_POLY = [
+      [43.20, -79.79], [43.29, -79.79], [43.37, -79.70], [43.45, -79.65],
+      [43.55, -79.58], [43.62, -79.46], [43.64, -79.35], [43.69, -79.25],
+      [43.76, -79.16], [43.81, -79.08], [43.84, -78.95], [43.86, -78.83],
+      [43.89, -78.68], [43.92, -78.52], [43.94, -78.36], [43.95, -78.20],
+      [43.20, -78.20],
+    ];
+
+    // Subtle highway vector lines (401, 400, 407) for instant geographic orientation
+    const HIGHWAYS = [
+      // Hwy 401
+      [[43.36, -80.62], [43.44, -80.32], [43.54, -79.92], [43.71, -79.55], [43.78, -79.22], [43.88, -78.92], [43.94, -78.40]],
+      // Hwy 400
+      [[43.71, -79.52], [43.92, -79.55], [44.15, -79.60], [44.37, -79.68]],
+      // Hwy 407 / QEW-ish corridor
+      [[43.57, -79.78], [43.77, -79.56], [43.86, -79.28], [43.92, -78.86]],
+    ];
+
+    function haversineKm(lat1, lon1, lat2, lon2) {
+      const R = 6371.0;
+      const dLat = ((lat2 - lat1) * Math.PI) / 180;
+      const dLon = ((lon2 - lon1) * Math.PI) / 180;
+      const a =
+        Math.sin(dLat / 2) * Math.sin(dLat / 2) +
+        Math.cos((lat1 * Math.PI) / 180) *
+          Math.cos((lat2 * Math.PI) / 180) *
+          Math.sin(dLon / 2) *
+          Math.sin(dLon / 2);
+      return R * 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
+    }
+
+    function latLonToKm(lat, lon) {
+      return {
+        x: (lon - GRID.lonMin) * KM_PER_DEG_LON,
+        y: (GRID.latMax - lat) * KM_PER_DEG_LAT, // y increases downward
+      };
+    }
+
+    function pointInPoly(lat, lon, poly) {
+      let inside = false;
+      for (let i = 0, j = poly.length - 1; i < poly.length; j = i++) {
+        const yi = poly[i][0], xi = poly[i][1];
+        const yj = poly[j][0], xj = poly[j][1];
+        const intersect = yi > lat !== yj > lat && lon < ((xj - xi) * (lat - yi)) / (yj - yi + 1e-12) + xi;
+        if (intersect) inside = !inside;
+      }
+      return inside;
+    }
+
+    function scoreToColor(score) {
+      const s = Math.max(0, Math.min(1, score));
+      const stops = [
+        { t: 0.00, r: 27,  g: 11,  b: 48  },
+        { t: 0.25, r: 59,  g: 30,  b: 104 },
+        { t: 0.50, r: 32,  g: 97,  b: 135 },
+        { t: 0.75, r: 30,  g: 166, b: 149 },
+        { t: 1.00, r: 230, g: 199, b: 126 },
+      ];
+      for (let i = 0; i < stops.length - 1; i++) {
+        const a = stops[i], b = stops[i + 1];
+        if (s >= a.t && s <= b.t) {
+          const u = (s - a.t) / (b.t - a.t);
+          return `rgb(${Math.round(a.r + (b.r - a.r) * u)},${Math.round(a.g + (b.g - a.g) * u)},${Math.round(a.b + (b.b - a.b) * u)})`;
+        }
+      }
+      return 'rgb(230,199,126)';
+    }
+
+    function skyRatingLabel(score) {
+      if (score >= 0.74) return { label: 'Prime', cls: 'text-brass border-brass/50 bg-brass/10' };
+      if (score >= 0.58) return { label: 'Good',  cls: 'text-[#5cd6c6] border-[#5cd6c6]/45 bg-[#5cd6c6]/10' };
+      if (score >= 0.42) return { label: 'Fair',  cls: 'text-starlight border-starlight/40 bg-starlight/10' };
+      return { label: 'Poor', cls: 'text-slateviolet border-borderline bg-obsidian/60' };
+    }
+
+    function formatCoords(lat, lon) {
+      return `${Math.abs(lat).toFixed(4)}° ${lat >= 0 ? 'N' : 'S'}, ${Math.abs(lon).toFixed(4)}° ${lon >= 0 ? 'E' : 'W'}`;
+    }
+
+    function googleMapsUrl(lat, lon) {
+      return `https://www.google.com/maps/search/?api=1&query=${lat.toFixed(5)},${lon.toFixed(5)}`;
+    }
+
+    // =========================================================================
+    // 2. PRECOMPUTE 26 x 38 LAND CELLS WITH 4D MODEL [0.35, 0.05, 0.45, 0.15]
+    // =========================================================================
+    const LAND_CELLS = [];
+
+    function buildGrid() {
+      const dLat = (GRID.latMax - GRID.latMin) / GRID.rows;
+      const dLon = (GRID.lonMax - GRID.lonMin) / GRID.cols;
+
+      for (let r = 0; r < GRID.rows; r++) {
+        const latMin = GRID.latMin + r * dLat;
+        const latMax = latMin + dLat;
+        const cLat = (latMin + latMax) / 2;
+
+        for (let c = 0; c < GRID.cols; c++) {
+          const lonMin = GRID.lonMin + c * dLon;
+          const lonMax = lonMin + dLon;
+          const cLon = (lonMin + lonMax) / 2;
+
+          if (pointInPoly(cLat, cLon, LAKE_ONTARIO_POLY)) continue;
+
+          // Static light quality
+          let pollution = 0;
+          Object.values(CITIES).forEach((src) => {
+            const dy = src.lat - cLat;
+            const dx = (src.lon - cLon) * Math.cos(MID_LAT_RAD);
+            pollution += src.intensity * Math.exp(-(dx * dx + dy * dy) / (2 * src.sigma * src.sigma));
+          });
+          const lightScore = Math.max(0, Math.min(1, 1 - Math.min(1.0, pollution * 0.9)));
+
+          // Static elevation (Oak Ridges Moraine & Niagara Escarpment feel)
+          const moraine = Math.exp(-Math.pow((cLat - 44.02) / 0.16, 2));
+          const westHigh = Math.max(0, (cLon - -79.2) * -0.45);
+          const elevScore = Math.max(0, Math.min(1, (120 + moraine * 210 + westHigh * 220 - 75) / 425));
+
+          // 8-hour moving cloud front (west -> east)
+          const scores = [];
+          for (let h = 0; h < HOURS.length; h++) {
+            const frontLon = -80.85 + h * 0.34;
+            const wave = Math.sin((cLat - 43.2) * 4.5 + h * 0.35) * 0.18;
+            const cloudBand = 1 / (1 + Math.exp(-((frontLon + wave) - cLon) * 3.1));
+            const baseCloud = 0.08 + 0.72 * cloudBand * (0.45 + h * 0.085);
+            const cloudPct = Math.max(4, Math.min(96, baseCloud * 100));
+            const cloudScore = 1 - cloudPct / 100;
+            const visKm = Math.max(6.5, Math.min(22.0, 21.2 - cloudPct * 0.13 + elevScore * 1.4));
+            const visScore = Math.max(0, Math.min(1, visKm / 20.0));
+            scores.push(0.35 * lightScore + 0.05 * elevScore + 0.45 * cloudScore + 0.15 * visScore);
+          }
+
+          const p0 = latLonToKm(latMax, lonMin);
+          const p1 = latLonToKm(latMin, lonMax);
+          const pc = latLonToKm(cLat, cLon);
+
+          LAND_CELLS.push({
+            id: r * GRID.cols + c,
+            lat: cLat,
+            lon: cLon,
+            kmX: p0.x,
+            kmY: p0.y,
+            kmW: p1.x - p0.x,
+            kmH: p1.y - p0.y,
+            kmCX: pc.x,
+            kmCY: pc.y,
+            scores,
+          });
+        }
+      }
+    }
+
+    // =========================================================================
+    // 3. APP STATE
+    // =========================================================================
+    let hasLocation = true;
+    let userLocation = { lat: CITIES.Whitby.lat, lon: CITIES.Whitby.lon, name: 'Whitby' };
+    let selectedRadiusKm = 50;
+    let currentHourIdx = 0;
+    let bestHourIdx = 0;
+    let bestOverallSpot = LAND_CELLS[0];
+    let selectedSpotId = null;
+    let playTimer = null;
+    let setupCompleted = false;
+
+    // Results camera (in km world coordinates)
+    const camera = {
+      centerX: WORLD_KM_W / 2,
+      centerY: WORLD_KM_H / 2,
+      pxPerKm: 4,
+    };
+
+    // =========================================================================
+    // 4. VIEW SWITCHING (Sequential gating: Results locked until Setup done)
+    // =========================================================================
+    function switchView(view) {
+      if (view === 'results' && !setupCompleted) return;
+      stopPlay();
+      const views = {
+        landing: document.getElementById('viewLanding'),
+        setup: document.getElementById('viewSetup'),
+        results: document.getElementById('viewResults'),
+      };
+      const tabs = {
+        landing: document.getElementById('tabLanding'),
+        setup: document.getElementById('tabSetup'),
+        results: document.getElementById('tabResults'),
+      };
+      Object.keys(views).forEach((k) => {
+        const isLocked = k === 'results' && !setupCompleted;
+        tabs[k].disabled = isLocked;
+        if (k === view) {
+          views[k].classList.remove('hidden');
+          views[k].classList.add('view-enter');
+          tabs[k].className = 'px-2 sm:px-2.5 py-1 transition-colors border-b border-brass text-silver cursor-pointer';
+        } else {
+          views[k].classList.add('hidden');
+          views[k].classList.remove('view-enter');
+          tabs[k].className = isLocked
+            ? 'px-2 sm:px-2.5 py-1 transition-colors border-b border-transparent text-slateviolet/35 cursor-not-allowed'
+            : 'px-2 sm:px-2.5 py-1 transition-colors border-b border-transparent text-slateviolet hover:text-silver cursor-pointer';
+        }
+      });
+
+      if (view === 'setup') {
+        requestAnimationFrame(drawSetupCanvas);
+      } else if (view === 'results') {
+        requestAnimationFrame(() => {
+          recenterResults(false);
+          updateResultsPanels();
+          drawResultsCanvas();
+        });
+      }
+    }
+
+    // =========================================================================
+    // 5. LOCATION & MAGNETIC 5–200 KM RADIUS SLIDER
+    // =========================================================================
+    function applyMagneticSnap(val) {
+      for (const s of SNAP_POINTS) {
+        if (Math.abs(val - s) <= 4) return s;
+      }
+      return val;
+    }
+
+    function handleRadiusInput(rawVal) {
+      const snapped = applyMagneticSnap(rawVal);
+      selectedRadiusKm = snapped;
+      document.getElementById('setupRadiusSlider').value = snapped;
+      document.getElementById('resultsRadiusSlider').value = snapped;
+      document.getElementById('setupRadiusReadout').textContent = snapped;
+      document.getElementById('resultsRadiusReadout').textContent = snapped;
+      document.getElementById('setupMapTag').textContent = hasLocation
+        ? `${userLocation.name} · ${snapped} km radius`
+        : `Southern Ontario · ${snapped} km radius`;
+
+      drawSetupCanvas();
+      if (!document.getElementById('viewResults').classList.contains('hidden')) {
+        updateResultsPanels();
+        drawResultsCanvas();
+      }
+    }
+
+    function requestBrowserLocation() {
+      const fb = document.getElementById('geoFeedback');
+      const status = document.getElementById('setupLocStatus');
+      fb.classList.add('hidden');
+
+      if (!navigator.geolocation) {
+        fb.textContent = 'Geolocation unavailable — pick a city or browse without location.';
+        fb.classList.remove('hidden');
+        return;
+      }
+
+      status.textContent = 'Locating...';
+      navigator.geolocation.getCurrentPosition(
+        (pos) => {
+          hasLocation = true;
+          userLocation = { lat: pos.coords.latitude, lon: pos.coords.longitude, name: 'My Location' };
+          status.textContent = 'GPS Active';
+          status.className = 'font-mono text-[10px] uppercase tracking-[0.12em] text-brass';
+          document.getElementById('setupCoordsDisplay').textContent = formatCoords(userLocation.lat, userLocation.lon);
+          document.getElementById('setupPlaceDisplay').textContent = 'GPS';
+          highlightCityButton(null);
+          document.getElementById('setupMapTag').textContent = `My Location · ${selectedRadiusKm} km radius`;
+          drawSetupCanvas();
+        },
+        () => {
+          status.textContent = 'Permission Denied';
+          fb.textContent = 'Could not access GPS — pick a city or browse without location.';
+          fb.classList.remove('hidden');
+        },
+        { timeout: 6000 }
+      );
+    }
+
+    function browseWithoutLocation() {
+      hasLocation = false;
+      userLocation = { lat: (GRID.latMin + GRID.latMax) / 2, lon: (GRID.lonMin + GRID.lonMax) / 2, name: 'Southern Ontario' };
+      document.getElementById('geoFeedback').classList.add('hidden');
+      document.getElementById('setupLocStatus').textContent = 'No Location';
+      document.getElementById('setupLocStatus').className = 'font-mono text-[10px] uppercase tracking-[0.12em] text-slateviolet';
+      document.getElementById('setupCoordsDisplay').textContent = 'Full 26 × 38 sector';
+      document.getElementById('setupPlaceDisplay').textContent = 'All ON-S';
+      highlightCityButton(null);
+      document.getElementById('setupMapTag').textContent = `Southern Ontario · Full Region`;
+      drawSetupCanvas();
+    }
+
+    function selectPresetCity(name) {
+      const c = CITIES[name];
+      if (!c) return;
+      hasLocation = true;
+      userLocation = { lat: c.lat, lon: c.lon, name };
+      document.getElementById('geoFeedback').classList.add('hidden');
+      document.getElementById('setupLocStatus').textContent = 'Selected';
+      document.getElementById('setupLocStatus').className = 'font-mono text-[10px] uppercase tracking-[0.12em] text-starlight';
+      document.getElementById('setupCoordsDisplay').textContent = formatCoords(c.lat, c.lon);
+      document.getElementById('setupPlaceDisplay').textContent = name;
+      highlightCityButton(name);
+      document.getElementById('setupMapTag').textContent = `${name} · ${selectedRadiusKm} km radius`;
+      drawSetupCanvas();
+    }
+
+    function highlightCityButton(activeName) {
+      document.querySelectorAll('.city-btn').forEach((btn) => {
+        if (btn.dataset.city === activeName) {
+          btn.classList.add('bg-starlight/15', 'text-silver', 'border-starlight/60');
+          btn.classList.remove('text-slateviolet');
+        } else {
+          btn.classList.remove('bg-starlight/15', 'text-silver', 'border-starlight/60');
+          btn.classList.add('text-slateviolet');
+        }
+      });
+    }
+
+    function triggerGo() {
+      const overlay = document.getElementById('loadingOverlay');
+      const bar = document.getElementById('loadingBar');
+      overlay.classList.remove('hidden');
+      bar.style.width = '15%';
+      requestAnimationFrame(() => { bar.style.width = '100%'; });
+      setTimeout(() => {
+        overlay.classList.add('hidden');
+        setupCompleted = true;
+        switchView('results');
+      }, 520);
+    }
+
+    // =========================================================================
+    // 6. SHARED BASEMAP VECTOR DRAWING (Lake Ontario, Highways, Cities)
+    // =========================================================================
+    function drawBasemapVectors(ctx, worldToScreen, pxPerKm) {
+      // Lake Ontario subtle fill & coastline
+      ctx.save();
+      ctx.beginPath();
+      LAKE_ONTARIO_POLY.forEach(([lat, lon], i) => {
+        const km = latLonToKm(lat, lon);
+        const s = worldToScreen(km.x, km.y);
+        if (i === 0) ctx.moveTo(s.x, s.y);
+        else ctx.lineTo(s.x, s.y);
+      });
+      ctx.closePath();
+      ctx.fillStyle = '#0f0c1e';
+      ctx.fill();
+      ctx.strokeStyle = 'rgba(200, 182, 255, 0.22)';
+      ctx.lineWidth = 1;
+      ctx.stroke();
+
+      // Highways
+      ctx.strokeStyle = 'rgba(148, 136, 176, 0.2)';
+      ctx.lineWidth = 1;
+      HIGHWAYS.forEach((line) => {
+        ctx.beginPath();
+        line.forEach(([lat, lon], i) => {
+          const km = latLonToKm(lat, lon);
+          const s = worldToScreen(km.x, km.y);
+          if (i === 0) ctx.moveTo(s.x, s.y);
+          else ctx.lineTo(s.x, s.y);
+        });
+        ctx.stroke();
+      });
+
+      // City markers & labels
+      ctx.font = '10px "JetBrains Mono", monospace';
+      ctx.textBaseline = 'middle';
+      Object.entries(CITIES).forEach(([name, c]) => {
+        const km = latLonToKm(c.lat, c.lon);
+        const s = worldToScreen(km.x, km.y);
+        ctx.fillStyle = 'rgba(243, 239, 250, 0.65)';
+        ctx.fillRect(s.x - 1.5, s.y - 1.5, 3, 3);
+        ctx.fillStyle = 'rgba(243, 239, 250, 0.72)';
+        ctx.fillText(name, s.x + 6, s.y);
+      });
+      ctx.restore();
+    }
+
+    // =========================================================================
+    // 7. SETUP CANVAS (Accurate km preview circle over Southern Ontario)
+    // =========================================================================
+    function drawSetupCanvas() {
+      const canvas = document.getElementById('setupCanvas');
+      if (!canvas) return;
+      const dpr = window.devicePixelRatio || 1;
+      const w = canvas.clientWidth || 640;
+      const h = canvas.clientHeight || 400;
+      canvas.width = w * dpr;
+      canvas.height = h * dpr;
+
+      const ctx = canvas.getContext('2d');
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      ctx.fillStyle = '#09070F';
+      ctx.fillRect(0, 0, w, h);
+
+      const pad = 28;
+      const pxPerKm = Math.min((w - pad * 2) / WORLD_KM_W, (h - pad * 2) / WORLD_KM_H);
+      const offsetX = (w - WORLD_KM_W * pxPerKm) / 2;
+      const offsetY = (h - WORLD_KM_H * pxPerKm) / 2;
+
+      const worldToScreen = (kx, ky) => ({ x: offsetX + kx * pxPerKm, y: offsetY + ky * pxPerKm });
+
+      // Subtle sector frame
+      ctx.strokeStyle = 'rgba(39, 31, 58, 0.9)';
+      ctx.lineWidth = 1;
+      ctx.strokeRect(offsetX, offsetY, WORLD_KM_W * pxPerKm, WORLD_KM_H * pxPerKm);
+
+      drawBasemapVectors(ctx, worldToScreen, pxPerKm);
+
+      // Accurate km radius preview circle when location is set
+      if (hasLocation) {
+        const uk = latLonToKm(userLocation.lat, userLocation.lon);
+        const us = worldToScreen(uk.x, uk.y);
+        const radiusPx = selectedRadiusKm * pxPerKm;
+
+        ctx.save();
+        ctx.beginPath();
+        ctx.arc(us.x, us.y, radiusPx, 0, Math.PI * 2);
+        ctx.fillStyle = 'rgba(200, 182, 255, 0.08)';
+        ctx.fill();
+        ctx.strokeStyle = 'rgba(230, 199, 126, 0.85)';
+        ctx.setLineDash([4, 4]);
+        ctx.lineWidth = 1.2;
+        ctx.stroke();
+        ctx.setLineDash([]);
+
+        // User pin
+        ctx.fillStyle = '#E6C77E';
+        ctx.fillRect(us.x - 3.5, us.y - 3.5, 7, 7);
+        ctx.restore();
+      }
+    }
+
+    // =========================================================================
+    // 8. RESULTS CANVAS (Interactive Pan/Zoom + Borderless Heatmap + Reticle)
+    // =========================================================================
+    function getResultsTransform() {
+      const canvas = document.getElementById('resultsCanvas');
+      const w = canvas.clientWidth || 640;
+      const h = canvas.clientHeight || 400;
+      const worldToScreen = (kx, ky) => ({
+        x: w / 2 + (kx - camera.centerX) * camera.pxPerKm,
+        y: h / 2 + (ky - camera.centerY) * camera.pxPerKm,
+      });
+      return { w, h, worldToScreen };
+    }
+
+    function recenterResults(redraw = true) {
+      const canvas = document.getElementById('resultsCanvas');
+      if (!canvas) return;
+      const w = canvas.clientWidth || 640;
+      const h = canvas.clientHeight || 400;
+      const pad = 28;
+      if (hasLocation) {
+        const uk = latLonToKm(userLocation.lat, userLocation.lon);
+        camera.centerX = uk.x;
+        camera.centerY = uk.y;
+        const spanKm = Math.min(220, selectedRadiusKm * 2.4);
+        camera.pxPerKm = Math.min((w - pad * 2) / spanKm, (h - pad * 2) / spanKm);
+      } else {
+        camera.centerX = WORLD_KM_W / 2;
+        camera.centerY = WORLD_KM_H / 2;
+        camera.pxPerKm = Math.min((w - pad * 2) / WORLD_KM_W, (h - pad * 2) / WORLD_KM_H);
+      }
+      if (redraw) {
+        updateResultsPanels();
+        drawResultsCanvas();
+      }
+    }
+
+    function zoomResultsBy(factor) {
+      camera.pxPerKm = Math.max(1.8, Math.min(26, camera.pxPerKm * factor));
+      updateResultsPanels();
+      drawResultsCanvas();
+    }
+
+    function getRadiusCells() {
+      if (!hasLocation) return LAND_CELLS;
+      return LAND_CELLS.filter(
+        (cell) => haversineKm(userLocation.lat, userLocation.lon, cell.lat, cell.lon) <= selectedRadiusKm
+      );
+    }
+
+    function getActiveCells() {
+      return getRadiusCells();
+    }
+
+    function drawResultsCanvas() {
+      const canvas = document.getElementById('resultsCanvas');
+      if (!canvas) return;
+      const dpr = window.devicePixelRatio || 1;
+      const { w, h, worldToScreen } = getResultsTransform();
+      canvas.width = w * dpr;
+      canvas.height = h * dpr;
+
+      const ctx = canvas.getContext('2d');
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      ctx.fillStyle = '#09070F';
+      ctx.fillRect(0, 0, w, h);
+
+      // Draw borderless 26 x 38 suitability heatmap
+      LAND_CELLS.forEach((cell) => {
+        const s = worldToScreen(cell.kmX, cell.kmY);
+        const cw = cell.kmW * camera.pxPerKm;
+        const ch = cell.kmH * camera.pxPerKm;
+        const inRadius = !hasLocation || haversineKm(userLocation.lat, userLocation.lon, cell.lat, cell.lon) <= selectedRadiusKm;
+        ctx.globalAlpha = inRadius ? 0.68 : 0.16;
+        ctx.fillStyle = scoreToColor(cell.scores[currentHourIdx]);
+        ctx.fillRect(s.x, s.y, cw + 0.6, ch + 0.6); // tiny overlap prevents hairline gaps
+      });
+      ctx.globalAlpha = 1;
+
+      // Subtle basemap vectors on top for clear readability
+      drawBasemapVectors(ctx, worldToScreen, camera.pxPerKm);
+
+      // User pin + subtle active radius circle when hasLocation is true
+      if (hasLocation) {
+        const uk = latLonToKm(userLocation.lat, userLocation.lon);
+        const us = worldToScreen(uk.x, uk.y);
+        ctx.save();
+        ctx.beginPath();
+        ctx.arc(us.x, us.y, selectedRadiusKm * camera.pxPerKm, 0, Math.PI * 2);
+        ctx.strokeStyle = 'rgba(200, 182, 255, 0.35)';
+        ctx.setLineDash([4, 4]);
+        ctx.lineWidth = 1;
+        ctx.stroke();
+        ctx.setLineDash([]);
+
+        ctx.fillStyle = '#C8B6FF';
+        ctx.fillRect(us.x - 3, us.y - 3, 6, 6);
+        ctx.restore();
+      }
+
+      // Highlight selected / top spot with glowing brass reticle
+      const targetCell = LAND_CELLS.find((c) => c.id === selectedSpotId);
+      if (targetCell) {
+        const ts = worldToScreen(targetCell.kmCX, targetCell.kmCY);
+        ctx.save();
+        ctx.strokeStyle = '#E6C77E';
+        ctx.lineWidth = 1.4;
+        ctx.beginPath();
+        ctx.arc(ts.x, ts.y, 12, 0, Math.PI * 2);
+        ctx.stroke();
+        ctx.beginPath();
+        ctx.moveTo(ts.x - 20, ts.y); ctx.lineTo(ts.x - 8, ts.y);
+        ctx.moveTo(ts.x + 8, ts.y);  ctx.lineTo(ts.x + 20, ts.y);
+        ctx.moveTo(ts.x, ts.y - 20); ctx.lineTo(ts.x, ts.y - 8);
+        ctx.moveTo(ts.x, ts.y + 8);  ctx.lineTo(ts.x, ts.y + 20);
+        ctx.stroke();
+        ctx.fillStyle = '#E6C77E';
+        ctx.beginPath();
+        ctx.arc(ts.x, ts.y, 2.2, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.restore();
+      }
+    }
+
+    function updateResultsPanels() {
+      const radiusCells = getRadiusCells();
+      const pool = radiusCells.length > 0 ? radiusCells : LAND_CELLS;
+
+      document.getElementById('resultsMapStatus').textContent = hasLocation
+        ? `${userLocation.name} · ${selectedRadiusKm} km radius`
+        : 'Southern Ontario · Full Region';
+      document.getElementById('activeCellsCount').textContent = `${radiusCells.length} in radius`;
+      document.getElementById('topSpotsHeading').textContent = `Top 3 spots at ${HOURS_12H[currentHourIdx]}`;
+      const footerTime = document.getElementById('mapFooterTime');
+      if (footerTime) footerTime.textContent = `${HOURS_12H[currentHourIdx]} EST`;
+
+      // 1) Compute "Best time tonight" STRICTLY over cells inside the user's current radius
+      let topScoreAll = -1;
+      bestHourIdx = 0;
+      bestOverallSpot = pool[0];
+      for (let h = 0; h < HOURS.length; h++) {
+        for (const cell of pool) {
+          if (cell.scores[h] > topScoreAll) {
+            topScoreAll = cell.scores[h];
+            bestHourIdx = h;
+            bestOverallSpot = cell;
+          }
+        }
+      }
+
+      const bestRating = skyRatingLabel(topScoreAll);
+      document.getElementById('readoutBestHour').textContent = HOURS_12H[bestHourIdx];
+
+      // 2) Compute "Top 3 spots at [selected time]" strictly within the current radius
+      const ranked = [...pool]
+        .sort((a, b) => b.scores[currentHourIdx] - a.scores[currentHourIdx])
+        .slice(0, 3);
+
+      if (!selectedSpotId || !ranked.some((r) => r.id === selectedSpotId)) {
+        selectedSpotId = ranked[0]?.id ?? null;
+      }
+
+      const listEl = document.getElementById('topSpotsList');
+      listEl.innerHTML = ranked
+        .map((cell, i) => {
+          const rating = skyRatingLabel(cell.scores[currentHourIdx]);
+          const distHtml = hasLocation
+            ? `<span class="font-mono text-[10px] text-starlight">${Math.round(haversineKm(userLocation.lat, userLocation.lon, cell.lat, cell.lon))} km away</span>`
+            : '';
+          const isActive = cell.id === selectedSpotId ? 'active-spot' : '';
+          return `
+            <div onclick="focusSpot(${cell.id})" class="spot-row ${isActive} hairline-all bg-obsidian/65 px-3 py-2.5 cursor-pointer flex items-center justify-between gap-2 min-h-[48px]">
+              <div class="min-w-0">
+                <div class="flex items-center gap-2">
+                  <span class="font-mono text-[10px] text-brass">#${i + 1}</span>
+                  <span class="font-mono text-[10px] uppercase tracking-[0.12em] ${rating.cls} px-1.5 py-0.5 hairline-all">${rating.label}</span>
+                  ${distHtml}
+                </div>
+                <div class="mt-1 font-mono text-[10.5px] text-silver truncate">${formatCoords(cell.lat, cell.lon)}</div>
+              </div>
+              <a
+                href="${googleMapsUrl(cell.lat, cell.lon)}"
+                target="_blank"
+                rel="noopener noreferrer"
+                onclick="event.stopPropagation()"
+                class="shrink-0 btn-ghost px-2.5 py-2 min-h-[36px] flex items-center font-mono text-[9.5px] uppercase tracking-[0.1em]"
+              >
+                Maps ↗
+              </a>
+            </div>
+          `;
+        })
+        .join('');
+    }
+
+    function focusSpot(cellId) {
+      const cell = LAND_CELLS.find((c) => c.id === cellId);
+      if (!cell) return;
+      selectedSpotId = cell.id;
+      camera.centerX = cell.kmCX;
+      camera.centerY = cell.kmCY;
+      camera.pxPerKm = Math.max(camera.pxPerKm, 7.5);
+      updateResultsPanels();
+      drawResultsCanvas();
+    }
+
+    function setHour(idx) {
+      currentHourIdx = idx;
+      document.getElementById('hourSlider').value = idx;
+      document.getElementById('sliderTimeLabel').textContent = HOURS_12H[idx];
+      const footerTime = document.getElementById('mapFooterTime');
+      if (footerTime) footerTime.textContent = `${HOURS_12H[idx]} EST`;
+      selectedSpotId = null;
+      updateResultsPanels();
+      drawResultsCanvas();
+    }
+
+    function jumpToPeakHour() {
+      stopPlay();
+      selectedSpotId = bestOverallSpot.id;
+      camera.centerX = bestOverallSpot.kmCX;
+      camera.centerY = bestOverallSpot.kmCY;
+      camera.pxPerKm = Math.max(camera.pxPerKm, 7);
+      setHour(bestHourIdx);
+    }
+
+    function togglePlay() {
+      if (playTimer) stopPlay();
+      else {
+        document.getElementById('playSymbol').textContent = '❚❚';
+        const lbl = document.getElementById('playLabel');
+        if (lbl) lbl.textContent = 'Pause';
+        playTimer = setInterval(() => setHour((currentHourIdx + 1) % HOURS.length), 1100);
+      }
+    }
+
+    function stopPlay() {
+      if (playTimer) {
+        clearInterval(playTimer);
+        playTimer = null;
+      }
+      document.getElementById('playSymbol').textContent = '▶';
+      const lbl = document.getElementById('playLabel');
+      if (lbl) lbl.textContent = 'Play';
+    }
+
+    function copyCoords(lat, lon, btnId) {
+      const ta = document.createElement('textarea');
+      ta.value = `${lat.toFixed(5)}, ${lon.toFixed(5)}`;
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand('copy');
+      document.body.removeChild(ta);
+      const btn = document.getElementById(btnId);
+      const orig = btn.textContent;
+      btn.textContent = 'Copied';
+      setTimeout(() => (btn.textContent = orig), 1400);
+    }
+
+    // Pan & wheel-zoom listeners on Results Canvas
+    function bindResultsInteractions() {
+      const canvas = document.getElementById('resultsCanvas');
+      let dragging = false;
+      let lastX = 0;
+      let lastY = 0;
+
+      canvas.addEventListener('pointerdown', (e) => {
+        dragging = true;
+        lastX = e.clientX;
+        lastY = e.clientY;
+        canvas.setPointerCapture(e.pointerId);
+      });
+
+      canvas.addEventListener('pointermove', (e) => {
+        if (!dragging) return;
+        const dx = e.clientX - lastX;
+        const dy = e.clientY - lastY;
+        lastX = e.clientX;
+        lastY = e.clientY;
+        camera.centerX -= dx / camera.pxPerKm;
+        camera.centerY -= dy / camera.pxPerKm;
+        updateResultsPanels();
+        drawResultsCanvas();
+      });
+
+      const endDrag = () => { dragging = false; };
+      canvas.addEventListener('pointerup', endDrag);
+      canvas.addEventListener('pointercancel', endDrag);
+
+      canvas.addEventListener('wheel', (e) => {
+        e.preventDefault();
+        zoomResultsBy(e.deltaY < 0 ? 1.15 : 1 / 1.15);
+      }, { passive: false });
+    }
+
+    // =========================================================================
+    // 9. SUBTLE LANDING STARFIELD
+    // =========================================================================
+    function initStarfield() {
+      const canvas = document.getElementById('starfieldCanvas');
+      if (!canvas) return;
+      const ctx = canvas.getContext('2d');
+      let stars = [];
+
+      function resize() {
+        canvas.width = canvas.offsetWidth || window.innerWidth;
+        canvas.height = canvas.offsetHeight || window.innerHeight;
+        stars = Array.from({ length: 90 }, () => ({
+          x: Math.random() * canvas.width,
+          y: Math.random() * canvas.height,
+          r: Math.random() * 1.15 + 0.3,
+          a: Math.random() * 0.55 + 0.25,
+          phase: Math.random() * Math.PI * 2,
+          speed: Math.random() * 0.008 + 0.003,
+        }));
+      }
+
+      function draw() {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        stars.forEach((s) => {
+          s.phase += s.speed;
+          ctx.fillStyle = `rgba(235, 228, 250, ${(s.a * (0.65 + 0.35 * Math.sin(s.phase))).toFixed(3)})`;
+          ctx.beginPath();
+          ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
+          ctx.fill();
+        });
+        requestAnimationFrame(draw);
+      }
+
+      resize();
+      window.addEventListener('resize', () => {
+        resize();
+        drawSetupCanvas();
+        drawResultsCanvas();
+      });
+      draw();
+    }
+
+    // Boot
+    window.addEventListener('DOMContentLoaded', () => {
+      buildGrid();
+      initStarfield();
+      bindResultsInteractions();
+      highlightCityButton('Whitby');
+      handleRadiusInput(50);
+      switchView('landing');
+    });
+  </script>
+</body>
+</html>
