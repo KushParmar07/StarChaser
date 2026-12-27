@@ -2,7 +2,7 @@ name: Update StarChaser Data
 
 on:
   schedule:
-    - cron: "0 * * * *" # Runs every hour on the hour (UTC)
+    - cron: "17  * * * *" # Runs at 17 minutes past the hour    
   workflow_dispatch:     # Lets you trigger a run manually from GitHub
 
 jobs:
